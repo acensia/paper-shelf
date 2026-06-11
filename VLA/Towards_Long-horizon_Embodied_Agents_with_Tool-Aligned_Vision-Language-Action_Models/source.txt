@@ -1,0 +1,4 @@
+Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models
+arXiv preprint (May 2026)
+arXiv: https://arxiv.org/abs/2605.13119
+PDF: https://arxiv.org/pdf/2605.13119

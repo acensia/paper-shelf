@@ -1,0 +1,4 @@
+Continuum Memory Architectures for Long-Horizon LLM Agents
+arXiv preprint (Jan 2026)
+arXiv: https://arxiv.org/abs/2601.09913
+PDF: https://arxiv.org/pdf/2601.09913

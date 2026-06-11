@@ -1,0 +1,4 @@
+The Y-Combinator for LLMs: Solving Long-Context Rot with Lambda-Calculus
+arXiv preprint (Mar 2026)
+arXiv: https://arxiv.org/abs/2603.20105
+PDF: https://arxiv.org/pdf/2603.20105

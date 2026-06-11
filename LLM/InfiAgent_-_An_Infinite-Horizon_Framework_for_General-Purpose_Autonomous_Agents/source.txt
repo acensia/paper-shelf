@@ -1,0 +1,4 @@
+InfiAgent: An Infinite-Horizon Framework for General-Purpose Autonomous Agents
+arXiv preprint (Jan 2026)
+arXiv: https://arxiv.org/abs/2601.03204
+PDF: https://arxiv.org/pdf/2601.03204

@@ -1,0 +1,4 @@
+Goal2Skill: Long-Horizon Manipulation with Adaptive Planning and Reflection
+arXiv preprint (Apr 2026)
+arXiv: https://arxiv.org/abs/2604.13942
+PDF: https://arxiv.org/pdf/2604.13942

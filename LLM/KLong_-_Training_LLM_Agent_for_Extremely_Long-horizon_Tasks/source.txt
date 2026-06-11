@@ -1,0 +1,4 @@
+KLong: Training LLM Agent for Extremely Long-horizon Tasks
+arXiv preprint (Feb 2026) - WITHDRAWN by author (Apr 2026) due to data errors affecting validity of results
+arXiv: https://arxiv.org/abs/2602.17547
+PDF: not available (withdrawn)
