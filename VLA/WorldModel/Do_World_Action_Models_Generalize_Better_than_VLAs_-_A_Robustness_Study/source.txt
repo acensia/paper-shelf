@@ -1,0 +1,4 @@
+Do World Action Models Generalize Better than VLAs? A Robustness Study
+arXiv preprint (Mar 2026)
+arXiv: https://arxiv.org/abs/2603.22078
+PDF: https://arxiv.org/pdf/2603.22078

@@ -1,0 +1,4 @@
+StemVLA: An Open-Source Vision-Language-Action Model with Future 3D Spatial Geometry Knowledge and 4D Historical Representation
+arXiv preprint (Feb 2026)
+arXiv: https://arxiv.org/abs/2602.23721
+PDF: https://arxiv.org/pdf/2602.23721

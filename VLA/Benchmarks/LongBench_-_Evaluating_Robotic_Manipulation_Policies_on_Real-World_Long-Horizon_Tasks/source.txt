@@ -1,0 +1,4 @@
+LongBench: Evaluating Robotic Manipulation Policies on Real-World Long-Horizon Tasks
+arXiv preprint (Apr 2026)
+arXiv: https://arxiv.org/abs/2604.16788
+PDF: https://arxiv.org/pdf/2604.16788

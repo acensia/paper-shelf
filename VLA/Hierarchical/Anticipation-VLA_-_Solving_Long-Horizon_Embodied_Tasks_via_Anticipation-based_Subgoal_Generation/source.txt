@@ -1,0 +1,4 @@
+Anticipation-VLA: Solving Long-Horizon Embodied Tasks via Anticipation-based Subgoal Generation
+arXiv preprint (May 2026)
+arXiv: https://arxiv.org/abs/2605.01772
+PDF: https://arxiv.org/pdf/2605.01772

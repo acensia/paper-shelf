@@ -1,0 +1,4 @@
+Beyond Short-Horizon: VQ-Memory for Robust Long-Horizon Manipulation in Non-Markovian Simulation Benchmarks
+arXiv preprint (Mar 2026)
+arXiv: https://arxiv.org/abs/2603.09513
+PDF: https://arxiv.org/pdf/2603.09513
