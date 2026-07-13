@@ -1,0 +1,4 @@
+S^2-VLA: State-Space Guided Vision-Language-Action Models for Long-Horizon Manipulation
+arXiv preprint (Jun 2026)
+arXiv: https://arxiv.org/abs/2606.27872
+PDF: https://arxiv.org/pdf/2606.27872

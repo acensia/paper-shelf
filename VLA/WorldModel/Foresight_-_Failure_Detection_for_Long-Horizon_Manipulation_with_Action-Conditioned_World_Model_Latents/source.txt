@@ -1,0 +1,4 @@
+Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents
+arXiv preprint (Jun 2026)
+arXiv: https://arxiv.org/abs/2606.23085
+PDF: https://arxiv.org/pdf/2606.23085

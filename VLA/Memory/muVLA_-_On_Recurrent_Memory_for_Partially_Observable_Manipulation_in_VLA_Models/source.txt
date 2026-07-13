@@ -1,0 +1,4 @@
+muVLA: On Recurrent Memory for Partially Observable Manipulation in VLA Models
+arXiv preprint (Jun 2026)
+arXiv: https://arxiv.org/abs/2606.12497
+PDF: https://arxiv.org/pdf/2606.12497

@@ -33,12 +33,17 @@ follows the same conventions (one folder per paper, `source.txt` metadata, PDFs 
 
 ## VLA — long-horizon manipulation
 
-Organized by the four competing answers to *"how does a VLA survive a long task?"*
+Organized by the competing answers to *"how does a VLA survive a long task?"* — the first four
+folders are strategies for *not failing*; `Recovery/` is the newer line on *failing gracefully*.
 
 ### Hierarchical/ — VLM planner ⟷ VLA executor
 
 | Date | Paper | arXiv |
 |------|-------|-------|
+| Jul 2026 | Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents — memory-guided agent composes *frozen* VLAs with analytic primitives | [2607.08448](https://arxiv.org/abs/2607.08448) |
+| Jul 2026 | Cortex: A Bidirectionally Aligned Embodied Agent Framework — 32 canonical skill primitives + tractability principles for subtask transitions; attacks the planner/executor semantic gap head-on | [2607.05377](https://arxiv.org/abs/2607.05377) |
+| Jun 2026 | What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents — options-style framework benchmarking planner-controller configs; the closest thing to a survey of this folder | [2606.10267](https://arxiv.org/abs/2606.10267) |
+| Jun 2026 | VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation — VLA/WAM as an *interruptible tool* the VLM steers mid-execution (cf. Tool-Aligned VLA) | [2606.07723](https://arxiv.org/abs/2606.07723) |
 | May 2026 | Towards Long-horizon Embodied Agents with Tool-Aligned VLA Models — "VLAs-as-tools": planning VLM invokes bounded VLA executions; tool-family residual adapters | [2605.13119](https://arxiv.org/abs/2605.13119) |
 | May 2026 | Anticipation-VLA — unified multimodal model as both anticipation + value model to generate subgoals; refines subgoals when progress stalls | [2605.01772](https://arxiv.org/abs/2605.01772) |
 | Apr 2026 | LoHo-Manip: Long-Horizon Manipulation via Trace-Conditioned VLA Planning — task-management VLM above *any* VLA; trace-conditioned executor makes replanning implicit | [2604.21924](https://arxiv.org/abs/2604.21924) |
@@ -48,6 +53,12 @@ Organized by the four competing answers to *"how does a VLA survive a long task?
 
 | Date | Paper | arXiv |
 |------|-------|-------|
+| Jul 2026 | NativeMEM: Native Memory Compression — compresses history into single tokens using the VLA's *own* vision encoder; no external memory module | [2607.06678](https://arxiv.org/abs/2607.06678) |
+| Jul 2026 | HiMe: Hierarchical Embodied Memory — high-frequency Executor / working-memory Sentry / Planner split; names the "frequency-competence paradox" | [2607.03449](https://arxiv.org/abs/2607.03449) |
+| Jun 2026 | Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation — selective SSM over full history (cf. Keyframe Chaining, VQ-Memory) | [2606.30318](https://arxiv.org/abs/2606.30318) |
+| Jun 2026 | S²-VLA: State-Space Guided VLA — maintains a belief state that gates fusion of visual/language/action features by execution phase | [2606.27872](https://arxiv.org/abs/2606.27872) |
+| Jun 2026 | EventVLA: Event-Driven Visual Evidence Memory — *learns* which keyframes to keep by predicting future keyframe probability | [2606.20092](https://arxiv.org/abs/2606.20092) |
+| Jun 2026 | μVLA: On Recurrent Memory for Partially Observable Manipulation — the control experiment: what does recurrence *alone* buy, with no auxiliary losses? | [2606.12497](https://arxiv.org/abs/2606.12497) |
 | Apr 2026 | HELM: Harness-Enhanced Long-horizon Memory — names the three execution-loop gaps: memory (cross-phase context loss), verification, recovery | [2604.18791](https://arxiv.org/abs/2604.18791) |
 | Mar 2026 | VQ-Memory — discretizes past joint states via VQ-VAE; compact, model-agnostic temporal memory | [2603.09513](https://arxiv.org/abs/2603.09513) |
 | Mar 2026 | Non-Markovian Long-Horizon Robot Manipulation via Keyframe Chaining — sparse semantic keyframe history, reasons over events thousands of timesteps apart | [2603.01465](https://arxiv.org/abs/2603.01465) |
@@ -61,6 +72,8 @@ Organized by the four competing answers to *"how does a VLA survive a long task?
 
 | Date | Paper | arXiv |
 |------|-------|-------|
+| Jul 2026 | Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure — shows imagined rollouts fail *kinematically*, not dynamically; the sharpest negative result in this folder | [2607.05966](https://arxiv.org/abs/2607.05966) |
+| Jun 2026 | Foresight: Failure Detection with Action-Conditioned World Model Latents — detects failure from world-model latents using only task-level labels + conformal thresholds | [2606.23085](https://arxiv.org/abs/2606.23085) |
 | May 2026 | World Model for Robot Learning: A Comprehensive Survey — frames subgoal generation in VLAs as "predictive branches" vs native video world models | [2605.00080](https://arxiv.org/abs/2605.00080) |
 | Mar 2026 | Do World Action Models Generalize Better than VLAs? A Robustness Study | [2603.22078](https://arxiv.org/abs/2603.22078) |
 | Feb 2026 | H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model — understanding + prediction experts map symbolic plans to visually grounded subgoals | [2602.11291](https://arxiv.org/abs/2602.11291) |
@@ -72,22 +85,47 @@ Organized by the four competing answers to *"how does a VLA survive a long task?
 
 | Date | Paper | arXiv |
 |------|-------|-------|
+| Jul 2026 | RoboDojo: A Unified Sim-and-Real Benchmark for Generalist Robot Manipulation Policies — evaluates 30 policies along generalization / memory / precision / **horizon** axes | [2607.04434](https://arxiv.org/abs/2607.04434) |
 | Apr 2026 | LongBench: Evaluating Robotic Manipulation Policies on Real-World Long-Horizon Tasks — real-world, not sim | [2604.16788](https://arxiv.org/abs/2604.16788) |
 | Mar 2026 | RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies — 16 tasks taxonomized by temporal/spatial/object/procedural memory | [2603.04639](https://arxiv.org/abs/2603.04639) |
 | Aug 2025 | Long-VLA — first end-to-end long-horizon VLA (phase-aware input masking); introduced the L-CALVIN benchmark | [2508.19958](https://arxiv.org/abs/2508.19958) |
 
 Classic baselines: CALVIN (5-subtask chains) and LIBERO-Long (100 long-horizon tasks).
 
-## Trends (as of Jun 2026)
+### Recovery/ — verification, failure detection & correction
+
+HELM names three execution-loop gaps — memory, **verification**, **recovery** — but the first three
+folders only answer the memory one. This folder collects the mid-2026 cluster on the other two:
+noticing that a long rollout has gone wrong, and doing something about it without restarting.
+
+| Date | Paper | arXiv |
+|------|-------|-------|
+| Jul 2026 | Diagnosing Semantic Handoff Failures in Agent-Orchestrated VLA Skill Composition — the failure *taxonomy* paper: skills that pass in isolation break at their boundaries when chained | [2607.06256](https://arxiv.org/abs/2607.06256) |
+| Jul 2026 | VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon — detects visual deviation mid-chunk and triggers online replanning | [2607.01804](https://arxiv.org/abs/2607.01804) |
+| Jun 2026 | PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation — execution-time feasibility check + LLM reflection for error correction | [2606.27146](https://arxiv.org/abs/2606.27146) |
+
+See also Foresight (WorldModel/), which does failure *detection* from world-model latents.
+
+## Trends (as of Jul 2026)
 
 - **LLM side**: shift from prompting/planning tricks to **memory systems** (indexed experience,
   continuum/meta-cognitive memory) and **RL with dense milestone rewards**.
 - **VLA side**: four competing strategies — (1) put a VLM planner on top, (2) build memory
   into the policy, (3) imagine subgoals with a world model, (4) end-to-end with phase-aware
   tricks. HELM's gap taxonomy (memory / verification / recovery) is a useful organizing lens.
-- **Benchmarks** are shifting from sim chains (CALVIN) to memory-probing (RoboMME) and
-  real-world (LongBench) evaluation.
+- **Memory is consolidating on selection, not capacity.** The Jun–Jul 2026 wave (EventVLA,
+  NativeMEM, Chronos, HiMe) is less about storing more history than about *choosing what to keep*
+  — learned keyframe evidence, native-encoder compression, selective state spaces. μVLA is the
+  useful control: how much of this does plain recurrence already give you?
+- **Recovery is the new front.** Through ~May 2026 the field answered "don't fail." Since June it
+  has started answering "notice you failed, then fix it" — see `Recovery/` and Foresight. The
+  handoff-failure diagnosis paper argues the damage concentrates at *skill boundaries*, which is
+  exactly the seam hierarchical VLAs create.
+- **World-model foresight took a hit**: "Imagined Rollouts are Kinematic, Not Dynamic" (Jul 2026)
+  is a pointed negative result for the subgoal-imagination strategy.
+- **Benchmarks** are shifting from sim chains (CALVIN) to memory-probing (RoboMME), real-world
+  (LongBench), and unified sim+real with an explicit horizon axis (RoboDojo).
 
-36 papers total · 35 with PDFs · 1 withdrawn (KLong).
+52 papers total · 51 with PDFs · 1 withdrawn (KLong).
 
 PDFs are gitignored (same policy as paper-shelf); re-download via the `PDF:` link in each `source.txt`.
