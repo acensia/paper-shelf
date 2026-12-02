@@ -1,0 +1,4 @@
+Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition
+arXiv preprint (Jul 2026)
+arXiv: https://arxiv.org/abs/2607.06256
+PDF: https://arxiv.org/pdf/2607.06256

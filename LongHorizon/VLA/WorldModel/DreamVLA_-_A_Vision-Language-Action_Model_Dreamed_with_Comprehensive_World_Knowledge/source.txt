@@ -1,0 +1,4 @@
+DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge
+arXiv preprint (Jul 2025)
+arXiv: https://arxiv.org/abs/2507.04447
+PDF: https://arxiv.org/pdf/2507.04447

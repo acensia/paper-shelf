@@ -1,0 +1,4 @@
+Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents
+arXiv preprint (Mar 2026)
+arXiv: https://arxiv.org/abs/2603.29231
+PDF: https://arxiv.org/pdf/2603.29231

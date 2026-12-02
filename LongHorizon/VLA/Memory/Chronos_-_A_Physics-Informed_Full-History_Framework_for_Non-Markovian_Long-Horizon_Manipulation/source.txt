@@ -1,0 +1,4 @@
+Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation
+arXiv preprint (Jun 2026)
+arXiv: https://arxiv.org/abs/2606.30318
+PDF: https://arxiv.org/pdf/2606.30318

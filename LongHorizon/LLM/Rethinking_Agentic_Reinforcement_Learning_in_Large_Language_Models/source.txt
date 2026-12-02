@@ -1,0 +1,4 @@
+Rethinking Agentic Reinforcement Learning in Large Language Models
+arXiv preprint (Apr 2026)
+arXiv: https://arxiv.org/abs/2604.27859
+PDF: https://arxiv.org/pdf/2604.27859

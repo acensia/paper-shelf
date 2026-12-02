@@ -1,0 +1,4 @@
+Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress
+arXiv preprint (Mar 2026)
+arXiv: https://arxiv.org/abs/2603.17312
+PDF: https://arxiv.org/pdf/2603.17312

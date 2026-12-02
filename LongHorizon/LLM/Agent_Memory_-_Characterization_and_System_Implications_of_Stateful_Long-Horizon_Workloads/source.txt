@@ -1,0 +1,4 @@
+Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads
+arXiv preprint (Jun 2026)
+arXiv: https://arxiv.org/abs/2606.06448
+PDF: https://arxiv.org/pdf/2606.06448

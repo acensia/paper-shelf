@@ -1,0 +1,4 @@
+MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation
+arXiv preprint (Aug 2025)
+arXiv: https://arxiv.org/abs/2508.19236
+PDF: https://arxiv.org/pdf/2508.19236

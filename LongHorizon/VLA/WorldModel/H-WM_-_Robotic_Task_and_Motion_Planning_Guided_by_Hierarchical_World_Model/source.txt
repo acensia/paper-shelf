@@ -1,0 +1,4 @@
+H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model
+arXiv preprint (Feb 2026)
+arXiv: https://arxiv.org/abs/2602.11291
+PDF: https://arxiv.org/pdf/2602.11291
