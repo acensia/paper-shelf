@@ -1,0 +1,9 @@
+id: arxiv:2603.02630
+title: 'MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2603.02630
+  openreview: https://openreview.net/forum?id=A5venxSvpw

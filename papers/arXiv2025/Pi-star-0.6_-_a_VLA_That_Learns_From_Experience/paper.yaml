@@ -1,0 +1,12 @@
+id: arxiv:2511.14759
+title: 'π*_{0.6}: a VLA That Learns From Experience'
+venue: arXiv
+year: 2025
+domains: [VLA, RL]
+collections: [VLA_RL]
+links:
+  arxiv: https://arxiv.org/abs/2511.14759
+  pdf: https://arxiv.org/pdf/2511.14759
+  blog: https://www.pi.website/blog/pistar06
+notes:
+  - 'venue: Physical Intelligence tech report (arXiv v2, Nov 2025)'

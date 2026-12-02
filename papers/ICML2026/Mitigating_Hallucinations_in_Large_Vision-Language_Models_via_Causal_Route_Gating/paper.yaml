@@ -1,0 +1,9 @@
+id: arxiv:2605.24024
+title: Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating
+venue: ICML
+year: 2026
+track: spotlight
+domains: [Multimodal]
+links:
+  arxiv: https://arxiv.org/abs/2605.24024
+  openreview: https://openreview.net/forum?id=LIcj73RLX6

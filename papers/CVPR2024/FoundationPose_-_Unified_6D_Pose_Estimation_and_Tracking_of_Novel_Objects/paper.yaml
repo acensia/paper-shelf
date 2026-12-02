@@ -1,0 +1,9 @@
+id: arxiv:2312.08344
+title: 'FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects'
+venue: CVPR
+year: 2024
+domains: [3DVision]
+orgs: [NVIDIA]
+links:
+  arxiv: https://arxiv.org/abs/2312.08344
+  pdf: https://arxiv.org/pdf/2312.08344

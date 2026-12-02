@@ -1,0 +1,9 @@
+id: arxiv:2310.17596
+title: 'MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations'
+venue: CoRL
+year: 2023
+domains: [Robotics]
+orgs: [NVIDIA]
+links:
+  arxiv: https://arxiv.org/abs/2310.17596
+  pdf: https://arxiv.org/pdf/2310.17596

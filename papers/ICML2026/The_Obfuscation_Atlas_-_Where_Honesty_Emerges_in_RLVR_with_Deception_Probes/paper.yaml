@@ -1,0 +1,12 @@
+id: arxiv:2602.15515
+title: The Obfuscation Atlas - Where Honesty Emerges in RLVR with Deception Probes
+venue: ICML
+year: 2026
+track: oral
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2602.15515
+  pdf: https://arxiv.org/pdf/2602.15515
+  openreview: https://openreview.net/forum?id=wrGSN9kAVD
+notes:
+  - 'also listed as: ICML 2026 Spotlight'

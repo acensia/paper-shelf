@@ -1,0 +1,12 @@
+id: openreview:HdsEUNo4C4
+title: 'Don''t Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+pdf_available: false
+links:
+  openreview: https://openreview.net/forum?id=HdsEUNo4C4
+notes:
+  - No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).
+  - Official PDF will appear in PMLR proceedings after the conference (July 2026).

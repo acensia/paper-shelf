@@ -1,0 +1,9 @@
+id: arxiv:2512.07843
+title: 'ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2512.07843
+  openreview: https://openreview.net/forum?id=Efq2VvYk1o

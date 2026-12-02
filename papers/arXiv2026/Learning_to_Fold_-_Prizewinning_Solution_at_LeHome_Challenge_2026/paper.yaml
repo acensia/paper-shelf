@@ -1,0 +1,11 @@
+id: arxiv:2606.27163
+title: 'Learning to Fold: prizewinning solution at LeHome Challenge 2026 (1st place online, 2nd offline)'
+venue: arXiv
+year: 2026
+domains: [VLA, RL]
+collections: [VLA_RL]
+links:
+  arxiv: https://arxiv.org/abs/2606.27163
+  pdf: https://arxiv.org/pdf/2606.27163
+notes:
+  - 'venue: LeHome Challenge @ ICRA 2026 (arXiv v2, Jul 2026; Ilia Larchenko)'

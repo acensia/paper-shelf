@@ -1,0 +1,12 @@
+id: arxiv:2601.08393
+title: Controlled LLM Training on Spectral Sphere
+venue: ICML
+year: 2026
+track: oral
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2601.08393
+  pdf: https://arxiv.org/pdf/2601.08393
+  openreview: https://openreview.net/forum?id=5kTn1c3vtt
+notes:
+  - 'also listed as: ICML 2026 Spotlight'

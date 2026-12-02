@@ -1,0 +1,12 @@
+id: arxiv:2603.03741
+title: HALO - Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization
+venue: ICML
+year: 2026
+track: oral
+domains: [Robotics]
+links:
+  arxiv: https://arxiv.org/abs/2603.03741
+  pdf: https://arxiv.org/pdf/2603.03741
+  openreview: https://openreview.net/forum?id=uBvlUE2wrP
+notes:
+  - 'also listed as: ICML 2026 Spotlight'

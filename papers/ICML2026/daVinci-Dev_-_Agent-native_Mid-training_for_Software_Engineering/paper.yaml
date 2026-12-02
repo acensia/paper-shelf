@@ -1,0 +1,12 @@
+id: arxiv:2601.18418
+title: daVinci-Dev - Agent-native Mid-training for Software Engineering
+venue: ICML
+year: 2026
+track: oral
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2601.18418
+  pdf: https://arxiv.org/pdf/2601.18418
+  openreview: https://openreview.net/forum?id=a86luANykT
+notes:
+  - 'also listed as: ICML 2026 Spotlight'

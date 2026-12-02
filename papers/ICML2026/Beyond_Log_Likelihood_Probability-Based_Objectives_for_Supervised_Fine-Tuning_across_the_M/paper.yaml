@@ -1,0 +1,9 @@
+id: arxiv:2510.00526
+title: 'Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2510.00526
+  openreview: https://openreview.net/forum?id=2hQBG2ZlFb

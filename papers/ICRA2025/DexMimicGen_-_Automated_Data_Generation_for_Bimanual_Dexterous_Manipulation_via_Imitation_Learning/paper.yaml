@@ -1,0 +1,9 @@
+id: arxiv:2410.24185
+title: 'DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning'
+venue: ICRA
+year: 2025
+domains: [Robotics]
+orgs: [NVIDIA]
+links:
+  arxiv: https://arxiv.org/abs/2410.24185
+  pdf: https://arxiv.org/pdf/2410.24185

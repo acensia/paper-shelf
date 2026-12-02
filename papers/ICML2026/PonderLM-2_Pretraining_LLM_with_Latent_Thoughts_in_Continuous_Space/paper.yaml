@@ -1,0 +1,9 @@
+id: arxiv:2509.23184
+title: 'PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2509.23184
+  openreview: https://openreview.net/forum?id=yVFxjNzCQm

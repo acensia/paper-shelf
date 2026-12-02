@@ -1,0 +1,9 @@
+id: arxiv:2602.12714
+title: 'ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools — From Consensus Learning to Ambiguity-Driven Emotion Reasoning'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2602.12714
+  openreview: https://openreview.net/forum?id=maA1s1S0db

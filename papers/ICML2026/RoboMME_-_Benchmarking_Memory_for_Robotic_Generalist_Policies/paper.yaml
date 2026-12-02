@@ -1,0 +1,12 @@
+id: arxiv:2603.04639
+title: RoboMME - Benchmarking Memory for Robotic Generalist Policies
+venue: ICML
+year: 2026
+track: oral
+domains: [Robotics, LongHorizon, VLA]
+tags: [benchmark]
+links:
+  arxiv: https://arxiv.org/abs/2603.04639
+  pdf: https://arxiv.org/pdf/2603.04639
+notes:
+  - 'also listed as: arXiv preprint (Mar 2026)'

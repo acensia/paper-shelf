@@ -1,0 +1,9 @@
+id: arxiv:2510.24606
+title: Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2510.24606
+  openreview: https://openreview.net/forum?id=o3gN27ITWV

@@ -1,0 +1,9 @@
+id: arxiv:2602.00780
+title: 'EcoVLA: Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [Robotics]
+links:
+  arxiv: https://arxiv.org/abs/2602.00780
+  openreview: https://openreview.net/forum?id=7kH5uphAes

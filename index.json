@@ -1,0 +1,6403 @@
+{
+ "version": 1,
+ "papers": [
+  {
+   "id": "arxiv:1909.08053",
+   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "venue": "arXiv",
+   "year": 2019,
+   "track": null,
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/1909.08053",
+    "pdf": "https://arxiv.org/pdf/1909.08053"
+   },
+   "notes": [],
+   "path": "papers/arXiv2019/Megatron-LM_-_Training_Multi-Billion_Parameter_Language_Models_Using_Model_Parallelism"
+  },
+  {
+   "id": "arxiv:1910.00177",
+   "title": "Advantage-Weighted Regression: Simple and Scalable Off-Policy Reinforcement Learning",
+   "venue": "arXiv",
+   "year": 2019,
+   "track": null,
+   "domains": [
+    "RL"
+   ],
+   "orgs": [],
+   "collections": [
+    "VLA_RL"
+   ],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/1910.00177",
+    "pdf": "https://arxiv.org/pdf/1910.00177",
+    "project": "https://xbpeng.github.io/projects/AWR/index.html",
+    "code": "https://github.com/xbpeng/awr"
+   },
+   "notes": [
+    "venue: arXiv preprint, Oct 2019 (Peng, Kumar, Zhang, Levine)"
+   ],
+   "path": "papers/arXiv2019/Advantage-Weighted_Regression_-_Simple_and_Scalable_Off-Policy_Reinforcement_Learning"
+  },
+  {
+   "id": "arxiv:2212.06817",
+   "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "venue": "RSS",
+   "year": 2023,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2212.06817",
+    "pdf": "https://arxiv.org/pdf/2212.06817"
+   },
+   "notes": [],
+   "path": "papers/RSS2023/RT-1_-_Robotics_Transformer_for_Real-World_Control_at_Scale"
+  },
+  {
+   "id": "arxiv:2303.04137",
+   "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+   "venue": "RSS",
+   "year": 2023,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2303.04137",
+    "pdf": "https://arxiv.org/pdf/2303.04137"
+   },
+   "notes": [],
+   "path": "papers/RSS2023/Diffusion_Policy_-_Visuomotor_Policy_Learning_via_Action_Diffusion"
+  },
+  {
+   "id": "arxiv:2307.15818",
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "venue": "CoRL",
+   "year": 2023,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2307.15818",
+    "pdf": "https://arxiv.org/pdf/2307.15818"
+   },
+   "notes": [],
+   "path": "papers/CoRL2023/RT-2_-_Vision-Language-Action_Models_Transfer_Web_Knowledge_to_Robotic_Control"
+  },
+  {
+   "id": "arxiv:2310.08864",
+   "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+   "venue": "ICRA",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2310.08864",
+    "pdf": "https://arxiv.org/pdf/2310.08864"
+   },
+   "notes": [],
+   "path": "papers/ICRA2024/Open_X-Embodiment_-_Robotic_Learning_Datasets_and_RT-X_Models"
+  },
+  {
+   "id": "arxiv:2310.12931",
+   "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+   "venue": "ICLR",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "RL"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2310.12931",
+    "pdf": "https://arxiv.org/pdf/2310.12931"
+   },
+   "notes": [],
+   "path": "papers/ICLR2024/Eureka_-_Human-Level_Reward_Design_via_Coding_Large_Language_Models"
+  },
+  {
+   "id": "arxiv:2310.17596",
+   "title": "MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations",
+   "venue": "CoRL",
+   "year": 2023,
+   "track": null,
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2310.17596",
+    "pdf": "https://arxiv.org/pdf/2310.17596"
+   },
+   "notes": [],
+   "path": "papers/CoRL2023/MimicGen_-_A_Data_Generation_System_for_Scalable_Robot_Learning_using_Human_Demonstrations"
+  },
+  {
+   "id": "arxiv:2311.01378",
+   "title": "Vision-Language Foundation Models as Effective Robot Imitators (RoboFlamingo)",
+   "venue": "ICLR",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2311.01378",
+    "pdf": "https://arxiv.org/pdf/2311.01378"
+   },
+   "notes": [],
+   "path": "papers/ICLR2024/Vision-Language_Foundation_Models_as_Effective_Robot_Imitators_RoboFlamingo"
+  },
+  {
+   "id": "arxiv:2312.08344",
+   "title": "FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+   "venue": "CVPR",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "3DVision"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2312.08344",
+    "pdf": "https://arxiv.org/pdf/2312.08344"
+   },
+   "notes": [],
+   "path": "papers/CVPR2024/FoundationPose_-_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects"
+  },
+  {
+   "id": "arxiv:2405.12213",
+   "title": "Octo: An Open-Source Generalist Robot Policy",
+   "venue": "RSS",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2405.12213",
+    "pdf": "https://arxiv.org/pdf/2405.12213"
+   },
+   "notes": [],
+   "path": "papers/RSS2024/Octo_-_An_Open-Source_Generalist_Robot_Policy"
+  },
+  {
+   "id": "arxiv:2406.09246",
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "venue": "CoRL",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2406.09246",
+    "pdf": "https://arxiv.org/pdf/2406.09246"
+   },
+   "notes": [],
+   "path": "papers/CoRL2024/OpenVLA_-_An_Open-Source_Vision-Language-Action_Model"
+  },
+  {
+   "id": "arxiv:2409.12514",
+   "title": "TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation",
+   "venue": "RA-L",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2409.12514",
+    "pdf": "https://arxiv.org/pdf/2409.12514"
+   },
+   "notes": [],
+   "path": "papers/RAL2025/TinyVLA_-_Towards_Fast_Data-Efficient_Vision-Language-Action_Models_for_Robotic_Manipulation"
+  },
+  {
+   "id": "arxiv:2410.07864",
+   "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+   "venue": "ICLR",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2410.07864",
+    "pdf": "https://arxiv.org/pdf/2410.07864"
+   },
+   "notes": [],
+   "path": "papers/ICLR2025/RDT-1B_-_a_Diffusion_Foundation_Model_for_Bimanual_Manipulation"
+  },
+  {
+   "id": "arxiv:2410.21229",
+   "title": "HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots",
+   "venue": "ICRA",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2410.21229",
+    "pdf": "https://arxiv.org/pdf/2410.21229"
+   },
+   "notes": [],
+   "path": "papers/ICRA2025/HOVER_-_Versatile_Neural_Whole-Body_Controller_for_Humanoid_Robots"
+  },
+  {
+   "id": "arxiv:2410.24164",
+   "title": "pi-0: A Vision-Language-Action Flow Model for General Robot Control",
+   "venue": "arXiv",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2410.24164",
+    "pdf": "https://arxiv.org/pdf/2410.24164"
+   },
+   "notes": [],
+   "path": "papers/arXiv2024/pi-0_-_A_Vision-Language-Action_Flow_Model_for_General_Robot_Control"
+  },
+  {
+   "id": "arxiv:2410.24185",
+   "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning",
+   "venue": "ICRA",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2410.24185",
+    "pdf": "https://arxiv.org/pdf/2410.24185"
+   },
+   "notes": [],
+   "path": "papers/ICRA2025/DexMimicGen_-_Automated_Data_Generation_for_Bimanual_Dexterous_Manipulation_via_Imitation_Learning"
+  },
+  {
+   "id": "arxiv:2411.19650",
+   "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
+   "venue": "arXiv",
+   "year": 2024,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2411.19650",
+    "pdf": "https://arxiv.org/pdf/2411.19650"
+   },
+   "notes": [],
+   "path": "papers/arXiv2024/CogACT_-_A_Foundational_Vision-Language-Action_Model_for_Synergizing_Cognition_and_Action_in_Robotic_Manipulation"
+  },
+  {
+   "id": "arxiv:2412.08635",
+   "title": "Multimodal Latent Language Modeling with Next-Token Diffusion",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2412.08635",
+    "openreview": "https://openreview.net/forum?id=PnTXyTR2VG"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Multimodal_Latent_Language_Modeling_with_Next-Token_Diffusion"
+  },
+  {
+   "id": "arxiv:2501.03575",
+   "title": "Cosmos World Foundation Model Platform for Physical AI",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2501.03575",
+    "pdf": "https://arxiv.org/pdf/2501.03575"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Cosmos_World_Foundation_Model_Platform_for_Physical_AI"
+  },
+  {
+   "id": "arxiv:2501.09747",
+   "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2501.09747",
+    "pdf": "https://arxiv.org/pdf/2501.09747"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/FAST_-_Efficient_Action_Tokenization_for_Vision-Language-Action_Models"
+  },
+  {
+   "id": "arxiv:2501.15830",
+   "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
+   "venue": "RSS",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2501.15830",
+    "pdf": "https://arxiv.org/pdf/2501.15830"
+   },
+   "notes": [],
+   "path": "papers/RSS2025/SpatialVLA_-_Exploring_Spatial_Representations_for_Visual-Language-Action_Model"
+  },
+  {
+   "id": "arxiv:2502.19645",
+   "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success (OpenVLA-OFT)",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2502.19645",
+    "pdf": "https://arxiv.org/pdf/2502.19645"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Fine-Tuning_Vision-Language-Action_Models_-_Optimizing_Speed_and_Success_OpenVLA-OFT"
+  },
+  {
+   "id": "arxiv:2503.06669",
+   "title": "AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2503.06669",
+    "pdf": "https://arxiv.org/pdf/2503.06669"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/AgiBot_World_Colosseo_-_A_Large-scale_Manipulation_Platform_for_Scalable_and_Intelligent_Embodied_Systems"
+  },
+  {
+   "id": "arxiv:2503.14734",
+   "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2503.14734",
+    "pdf": "https://arxiv.org/pdf/2503.14734"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/GR00T_N1_-_An_Open_Foundation_Model_for_Generalist_Humanoid_Robots"
+  },
+  {
+   "id": "arxiv:2503.15558",
+   "title": "Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2503.15558",
+    "pdf": "https://arxiv.org/pdf/2503.15558"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Cosmos-Reason1_-_From_Physical_Common_Sense_To_Embodied_Reasoning"
+  },
+  {
+   "id": "arxiv:2503.20020",
+   "title": "Gemini Robotics: Bringing AI into the Physical World",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2503.20020",
+    "pdf": "https://arxiv.org/pdf/2503.20020"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Gemini_Robotics_-_Bringing_AI_into_the_Physical_World"
+  },
+  {
+   "id": "arxiv:2504.16054",
+   "title": "pi-0.5: a Vision-Language-Action Model with Open-World Generalization",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2504.16054",
+    "pdf": "https://arxiv.org/pdf/2504.16054"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/pi-05_-_a_Vision-Language-Action_Model_with_Open-World_Generalization"
+  },
+  {
+   "id": "arxiv:2504.16072",
+   "title": "Describe Anything: Detailed Localized Image and Video Captioning",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2504.16072",
+    "pdf": "https://arxiv.org/pdf/2504.16072"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Describe_Anything_-_Detailed_Localized_Image_and_Video_Captioning"
+  },
+  {
+   "id": "arxiv:2505.00949",
+   "title": "Llama-Nemotron: Efficient Reasoning Models",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2505.00949",
+    "pdf": "https://arxiv.org/pdf/2505.00949"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Llama-Nemotron_-_Efficient_Reasoning_Models"
+  },
+  {
+   "id": "arxiv:2505.12705",
+   "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM",
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2505.12705",
+    "pdf": "https://arxiv.org/pdf/2505.12705"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/DreamGen_-_Unlocking_Generalization_in_Robot_Learning_through_Video_World_Models"
+  },
+  {
+   "id": "arxiv:2505.14302",
+   "title": "Scaling Law for Quantization-Aware Training",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2505.14302",
+    "openreview": "https://openreview.net/forum?id=fXr3uPr1G5"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Scaling_Law_for_Quantization-Aware_Training"
+  },
+  {
+   "id": "arxiv:2507.04447",
+   "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2507.04447",
+    "pdf": "https://arxiv.org/pdf/2507.04447"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/DreamVLA_-_A_Vision-Language-Action_Model_Dreamed_with_Comprehensive_World_Knowledge"
+  },
+  {
+   "id": "arxiv:2508.06336",
+   "title": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "RL"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2508.06336",
+    "pdf": "https://arxiv.org/pdf/2508.06336"
+   },
+   "notes": [
+    "venue: ICML 2026 Oral (PMLR 306), Seoul, South Korea",
+    "Versions tracked here:",
+    "- v1 (2025-08-08): Unsupervised_Partner_Design__arXiv-2508.06336v1.pdf  -> translation_ko_v1.md",
+    "- v2 (2026-06-07, latest): Unsupervised_Partner_Design__arXiv-2508.06336v2.pdf -> translation_ko_v2.md",
+    "(extracted text: extracted_text_v1.txt / extracted_text_v2.txt)"
+   ],
+   "path": "papers/ICML2026/Unsupervised_Partner_Design_Enables_Robust_Ad-hoc_Teamwork"
+  },
+  {
+   "id": "arxiv:2508.19236",
+   "title": "MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2508.19236",
+    "pdf": "https://arxiv.org/pdf/2508.19236"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/MemoryVLA_-_Perceptual-Cognitive_Memory_in_Vision-Language-Action_Models"
+  },
+  {
+   "id": "arxiv:2508.19958",
+   "title": "Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation (introduces L-CALVIN)",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "benchmark"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2508.19958",
+    "pdf": "https://arxiv.org/pdf/2508.19958"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Long-VLA_-_Unleashing_Long-Horizon_Capability_of_VLA_Model_for_Robot_Manipulation"
+  },
+  {
+   "id": "arxiv:2509.11766",
+   "title": "Igniting VLMs toward the Embodied Space (WALL-OSS)",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2509.11766",
+    "pdf": "https://arxiv.org/pdf/2509.11766"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Igniting_VLMs_toward_the_Embodied_Space_WALL-OSS"
+  },
+  {
+   "id": "arxiv:2509.20294",
+   "title": "Alignment-Sensitive Minimax Rates for Spectral Algorithms with Learned Kernels",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2509.20294",
+    "openreview": "https://openreview.net/forum?id=4HrWo5x7YF"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Alignment-Sensitive_Minimax_Rates_for_Spectral_Algorithms_with_Learned_Kernels"
+  },
+  {
+   "id": "arxiv:2509.23184",
+   "title": "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2509.23184",
+    "openreview": "https://openreview.net/forum?id=yVFxjNzCQm"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/PonderLM-2_Pretraining_LLM_with_Latent_Thoughts_in_Continuous_Space"
+  },
+  {
+   "id": "arxiv:2509.24997",
+   "title": "PanoWorld-X: Generating Explorable Panoramic Worlds via Sphere-Aware Video Diffusion",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2509.24997",
+    "openreview": "https://openreview.net/forum?id=xEgoeNrp8B"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/PanoWorld-X_Generating_Explorable_Panoramic_Worlds_via_Sphere-Aware_Video_Diffusion"
+  },
+  {
+   "id": "arxiv:2510.00526",
+   "title": "Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.00526",
+    "openreview": "https://openreview.net/forum?id=2hQBG2ZlFb"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Beyond_Log_Likelihood_Probability-Based_Objectives_for_Supervised_Fine-Tuning_across_the_M"
+  },
+  {
+   "id": "arxiv:2510.03342",
+   "title": "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.03342",
+    "pdf": "https://arxiv.org/pdf/2510.03342"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Gemini_Robotics_15_-_Pushing_the_Frontier_of_Generalist_Robots_with_Advanced_Embodied_Reasoning_Thinking_and_Motion_Transfer"
+  },
+  {
+   "id": "arxiv:2510.03988",
+   "title": "The Signal is in the Steps: Local Scoring for Reasoning Data Selection",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.03988",
+    "openreview": "https://openreview.net/forum?id=GcB3a6IonG"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/The_Signal_is_in_the_Steps_Local_Scoring_for_Reasoning_Data_Selection"
+  },
+  {
+   "id": "arxiv:2510.06824",
+   "title": "Efficient numeracy in language models through single-token number embeddings",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.06824",
+    "openreview": "https://openreview.net/forum?id=Bh4Ubk80M8"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Efficient_numeracy_in_language_models_through_single-token_number_embeddings"
+  },
+  {
+   "id": "arxiv:2510.08233",
+   "title": "Enhancing Reasoning for Diffusion LLMs via Distribution Matching Policy Optimization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.08233",
+    "openreview": "https://openreview.net/forum?id=09CSjVeDug"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Enhancing_Reasoning_for_Diffusion_LLMs_via_Distribution_Matching_Policy_Optimization"
+  },
+  {
+   "id": "arxiv:2510.14961",
+   "title": "Efficient Parallel Samplers for Recurrent-Depth Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.14961",
+    "openreview": "https://openreview.net/forum?id=h7WBYYJF1Q"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Efficient_Parallel_Samplers_for_Recurrent-Depth_Models"
+  },
+  {
+   "id": "arxiv:2510.24606",
+   "title": "Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.24606",
+    "openreview": "https://openreview.net/forum?id=o3gN27ITWV"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Long-Context_Modeling_with_Dynamic_Hierarchical_Sparse_Attention_for_Memory-Constrained_LL"
+  },
+  {
+   "id": "arxiv:2511.00062",
+   "title": "World Simulation with Video Foundation Models for Physical AI (Cosmos-Predict2.5)",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.00062",
+    "pdf": "https://arxiv.org/pdf/2511.00062"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/World_Simulation_with_Video_Foundation_Models_for_Physical_AI_Cosmos-Predict25"
+  },
+  {
+   "id": "arxiv:2511.02776",
+   "title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.02776",
+    "openreview": "https://openreview.net/forum?id=JO0IsGJg16"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/XR-1_Towards_Versatile_Vision-Language-Action_Models_via_Learning_Unified_Vision-Motion_Re"
+  },
+  {
+   "id": "arxiv:2511.04831",
+   "title": "Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.04831",
+    "pdf": "https://arxiv.org/pdf/2511.04831"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Isaac_Lab_-_A_GPU-Accelerated_Simulation_Framework_for_Multi-Modal_Robot_Learning"
+  },
+  {
+   "id": "arxiv:2511.14759",
+   "title": "π*_{0.6}: a VLA That Learns From Experience",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "VLA",
+    "RL"
+   ],
+   "orgs": [],
+   "collections": [
+    "VLA_RL"
+   ],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.14759",
+    "pdf": "https://arxiv.org/pdf/2511.14759",
+    "blog": "https://www.pi.website/blog/pistar06"
+   },
+   "notes": [
+    "venue: Physical Intelligence tech report (arXiv v2, Nov 2025)"
+   ],
+   "path": "papers/arXiv2025/Pi-star-0.6_-_a_VLA_That_Learns_From_Experience"
+  },
+  {
+   "id": "arxiv:2511.18112",
+   "title": "EchoVLA: Synergistic Declarative Memory for VLA-Driven Mobile Manipulation",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.18112",
+    "pdf": "https://arxiv.org/pdf/2511.18112"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/EchoVLA_-_Synergistic_Declarative_Memory_for_VLA-Driven_Mobile_Manipulation"
+  },
+  {
+   "id": "arxiv:2511.19399",
+   "title": "Reinforcement Learning with Evolving Rubrics for Deep Research",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.19399",
+    "openreview": "https://openreview.net/forum?id=97NEP1pyS3"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Reinforcement_Learning_with_Evolving_Rubrics_for_Deep_Research"
+  },
+  {
+   "id": "arxiv:2511.19900",
+   "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.19900",
+    "openreview": "https://openreview.net/forum?id=aA02f0y0LY"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Agent0-VL_Exploring_Self-Evolving_Agent_for_Tool-Integrated_Vision-Language_Reasoning"
+  },
+  {
+   "id": "arxiv:2512.03176",
+   "title": "PLANTAIN: Plan-Answer Interleaved Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.03176",
+    "openreview": "https://openreview.net/forum?id=lK2o9OjoXf"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/PLANTAIN_Plan-Answer_Interleaved_Reasoning"
+  },
+  {
+   "id": "arxiv:2512.07843",
+   "title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.07843",
+    "openreview": "https://openreview.net/forum?id=Efq2VvYk1o"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/ThreadWeaver_Adaptive_Threading_for_Efficient_Parallel_Reasoning_in_Language_Models"
+  },
+  {
+   "id": "arxiv:2512.09106",
+   "title": "Learning Unmasking Policies for Diffusion Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.09106",
+    "pdf": "https://arxiv.org/pdf/2512.09106",
+    "openreview": "https://openreview.net/forum?id=F9NDKf5oPy"
+   },
+   "notes": [
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/Learning_Unmasking_Policies_for_Diffusion_Language_Models"
+  },
+  {
+   "id": "arxiv:2512.11883",
+   "title": "Position: Universal Aesthetic Alignment Narrows Artistic Expression",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.11883",
+    "openreview": "https://openreview.net/forum?id=1gQ4zc1Q8I"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Position_Universal_Aesthetic_Alignment_Narrows_Artistic_Expression"
+  },
+  {
+   "id": "arxiv:2512.20757",
+   "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.20757",
+    "openreview": "https://openreview.net/forum?id=vIZz7LvObC"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/TokSuite_Measuring_the_Impact_of_Tokenizer_Choice_on_Language_Model_Behavior"
+  },
+  {
+   "id": "arxiv:2512.20806",
+   "title": "Safety Alignment of LMs via Non-cooperative Games",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.20806",
+    "openreview": "https://openreview.net/forum?id=Bve790HQrA"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Safety_Alignment_of_LMs_via_Non-cooperative_Games"
+  },
+  {
+   "id": "arxiv:2512.22737",
+   "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.22737",
+    "openreview": "https://openreview.net/forum?id=QwtmbKAOZU"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/WeDLM_Reconciling_Diffusion_Language_Models_with_Standard_Causal_Attention_for_Fast_Infere"
+  },
+  {
+   "id": "arxiv:2601.03204",
+   "title": "InfiAgent: An Infinite-Horizon Framework for General-Purpose Autonomous Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.03204",
+    "pdf": "https://arxiv.org/pdf/2601.03204"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/InfiAgent_-_An_Infinite-Horizon_Framework_for_General-Purpose_Autonomous_Agents"
+  },
+  {
+   "id": "arxiv:2601.05248",
+   "title": "LaST$_{0}$: Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.05248",
+    "openreview": "https://openreview.net/forum?id=lwOoBzJykL"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/LaST_Latent_Spatio-Temporal_Chain-of-Thought_for_Robotic_Vision-Language-Action_Model"
+  },
+  {
+   "id": "arxiv:2601.07060",
+   "title": "PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.07060",
+    "pdf": "https://arxiv.org/pdf/2601.07060"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/PALM_-_Progress-Aware_Policy_Learning_via_Affordance_Reasoning"
+  },
+  {
+   "id": "arxiv:2601.08393",
+   "title": "Controlled LLM Training on Spectral Sphere",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.08393",
+    "pdf": "https://arxiv.org/pdf/2601.08393",
+    "openreview": "https://openreview.net/forum?id=5kTn1c3vtt"
+   },
+   "notes": [
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/Controlled_LLM_Training_on_Spectral_Sphere"
+  },
+  {
+   "id": "arxiv:2601.08828",
+   "title": "Motion Attribution for Video Generation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.08828",
+    "pdf": "https://arxiv.org/pdf/2601.08828",
+    "openreview": "https://openreview.net/forum?id=zAl9heLw4q"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.50).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026).",
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/Motion_Attribution_for_Video_Generation"
+  },
+  {
+   "id": "arxiv:2601.09913",
+   "title": "Continuum Memory Architectures for Long-Horizon LLM Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.09913",
+    "pdf": "https://arxiv.org/pdf/2601.09913"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Continuum_Memory_Architectures_for_Long-Horizon_LLM_Agents"
+  },
+  {
+   "id": "arxiv:2601.10160",
+   "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.10160",
+    "openreview": "https://openreview.net/forum?id=951OAanYyQ"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Alignment_Pretraining_AI_Discourse_Causes_Self-Fulfilling_Misalignment"
+  },
+  {
+   "id": "arxiv:2601.18418",
+   "title": "daVinci-Dev - Agent-native Mid-training for Software Engineering",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.18418",
+    "pdf": "https://arxiv.org/pdf/2601.18418",
+    "openreview": "https://openreview.net/forum?id=a86luANykT"
+   },
+   "notes": [
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/daVinci-Dev_-_Agent-native_Mid-training_for_Software_Engineering"
+  },
+  {
+   "id": "arxiv:2601.18510",
+   "title": "Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.18510",
+    "openreview": "https://openreview.net/forum?id=pLvye0zHUC"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Just-In-Time_Reinforcement_Learning_Continual_Learning_in_LLM_Agents_Without_Gradient_Upda"
+  },
+  {
+   "id": "arxiv:2601.21725",
+   "title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.21725",
+    "openreview": "https://openreview.net/forum?id=XFTTezxLdU"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Procedural_Pretraining_Warming_Up_Language_Models_with_Abstract_Data"
+  },
+  {
+   "id": "arxiv:2601.21904",
+   "title": "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.21904",
+    "openreview": "https://openreview.net/forum?id=RuTNWE1wr7"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Beyond_Global_Alignment_Fine-Grained_Motion-Language_Retrieval_via_Pyramidal_Shapley-Taylo"
+  },
+  {
+   "id": "arxiv:2601.21996",
+   "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.21996",
+    "openreview": "https://openreview.net/forum?id=PQaxfoEcRc"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Mechanistic_Data_Attribution_Tracing_the_Training_Origins_of_Interpretable_LLM_Units"
+  },
+  {
+   "id": "arxiv:2601.22371",
+   "title": "FIRE: Multi-fidelity Regression with Distribution-conditioned In-context Learning using Tabular Foundation Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.22371",
+    "openreview": "https://openreview.net/forum?id=JxbxHB5d9v"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/FIRE_Multi-fidelity_Regression_with_Distribution-conditioned_In-context_Learning_using_Tab"
+  },
+  {
+   "id": "arxiv:2601.22594",
+   "title": "Language Model Circuits Are Sparse in the Neuron Basis",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.22594",
+    "openreview": "https://openreview.net/forum?id=OrviwFWcN4"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Language_Model_Circuits_Are_Sparse_in_the_Neuron_Basis"
+  },
+  {
+   "id": "arxiv:2601.22823",
+   "title": "Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.22823",
+    "openreview": "https://openreview.net/forum?id=jxdjDmWpNX"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Offline_Reinforcement_Learning_of_High-Quality_Behaviors_Under_Robust_Style_Alignment"
+  },
+  {
+   "id": "arxiv:2602.00780",
+   "title": "EcoVLA: Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.00780",
+    "openreview": "https://openreview.net/forum?id=7kH5uphAes"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/EcoVLA_Environment-Aware_Adaptive_Pruning_with_Interleaved_Inference_Orchestration_for_Vis"
+  },
+  {
+   "id": "arxiv:2602.01992",
+   "title": "Emergent Analogical Reasoning in Transformers",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.01992",
+    "openreview": "https://openreview.net/forum?id=GxTkgMBiz8"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Emergent_Analogical_Reasoning_in_Transformers"
+  },
+  {
+   "id": "arxiv:2602.02495",
+   "title": "Reward-free Alignment for Conflicting Objectives",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.02495",
+    "openreview": "https://openreview.net/forum?id=vSzRJyg6k0"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Reward-free_Alignment_for_Conflicting_Objectives"
+  },
+  {
+   "id": "arxiv:2602.03983",
+   "title": "Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.03983",
+    "pdf": "https://arxiv.org/pdf/2602.03983"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Efficient_Long-Horizon_VLA_Models_via_Static-Dynamic_Disentanglement"
+  },
+  {
+   "id": "arxiv:2602.05228",
+   "title": "Surgery: Mitigating Harmful  Fine-Tuning for Large Language Models via Attention Sink",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.05228",
+    "openreview": "https://openreview.net/forum?id=6ojsIliNF0"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Surgery_Mitigating_Harmful_Fine-Tuning_for_Large_Language_Models_via_Attention_Sink"
+  },
+  {
+   "id": "arxiv:2602.05400",
+   "title": "OPUS - Efficient and Principled Data Selection in LLM Pre-training",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.05400",
+    "pdf": "https://arxiv.org/pdf/2602.05400"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/OPUS_-_Efficient_and_Principled_Data_Selection_in_LLM_Pre-training"
+  },
+  {
+   "id": "arxiv:2602.05649",
+   "title": "End-to-End Compression for Tabular Foundation Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.05649",
+    "openreview": "https://openreview.net/forum?id=84mfkGDxYh"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/End-to-End_Compression_for_Tabular_Foundation_Models"
+  },
+  {
+   "id": "arxiv:2602.07186",
+   "title": "The Value of Variance: Mitigating Debate Collapse in Multi-Agent Systems via Uncertainty-Driven Policy Optimization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.07186",
+    "openreview": "https://openreview.net/forum?id=Bc6c2OVWRh"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/The_Value_of_Variance_Mitigating_Debate_Collapse_in_Multi-Agent_Systems_via_Uncertainty-Dr"
+  },
+  {
+   "id": "arxiv:2602.07729",
+   "title": "Do We Need Adam - Surprisingly Strong and Sparse RL with SGD in LLMs",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.07729",
+    "pdf": "https://arxiv.org/pdf/2602.07729"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Do_We_Need_Adam_-_Surprisingly_Strong_and_Sparse_RL_with_SGD_in_LLMs"
+  },
+  {
+   "id": "arxiv:2602.09153",
+   "title": "SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.09153",
+    "openreview": "https://openreview.net/forum?id=WwS8CTpUA6"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/SceneSmith_Agentic_Generation_of_Simulation-Ready_Indoor_Scenes"
+  },
+  {
+   "id": "arxiv:2602.09276",
+   "title": "Effective Reasoning Chains Reduce Intrinsic Dimensionality",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.09276",
+    "openreview": "https://openreview.net/forum?id=vCjGjvrIR9"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Effective_Reasoning_Chains_Reduce_Intrinsic_Dimensionality"
+  },
+  {
+   "id": "arxiv:2602.09849",
+   "title": "BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.09849",
+    "pdf": "https://arxiv.org/pdf/2602.09849"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/BagelVLA_-_Enhancing_Long-Horizon_Manipulation_via_Interleaved_Vision-Language-Action_Generation"
+  },
+  {
+   "id": "arxiv:2602.10179",
+   "title": "When the Prompt Becomes Visual: Vision-Centric Jailbreak Attacks for Large Image Editing Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.10179",
+    "openreview": "https://openreview.net/forum?id=wQxRphkfxn"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/When_the_Prompt_Becomes_Visual_Vision-Centric_Jailbreak_Attacks_for_Large_Image_Editing_Mo"
+  },
+  {
+   "id": "arxiv:2602.10388",
+   "title": "Less is Enough - Synthesizing Diverse Data in LLM Feature Space",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.10388",
+    "pdf": "https://arxiv.org/pdf/2602.10388"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Less_is_Enough_-_Synthesizing_Diverse_Data_in_LLM_Feature_Space"
+  },
+  {
+   "id": "arxiv:2602.10623",
+   "title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.10623",
+    "openreview": "https://openreview.net/forum?id=DfhMMHXDuu"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Mitigating_Reward_Hacking_in_RLHF_via_Bayesian_Non-negative_Reward_Modeling"
+  },
+  {
+   "id": "arxiv:2602.11291",
+   "title": "H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.11291",
+    "pdf": "https://arxiv.org/pdf/2602.11291"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/H-WM_-_Robotic_Task_and_Motion_Planning_Guided_by_Hierarchical_World_Model"
+  },
+  {
+   "id": "arxiv:2602.12714",
+   "title": "ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools — From Consensus Learning to Ambiguity-Driven Emotion Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.12714",
+    "openreview": "https://openreview.net/forum?id=maA1s1S0db"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/ADEPT_RL-Aligned_Agentic_Decoding_of_Emotion_via_Evidence_Probing_Tools_From_Consensus_Lea"
+  },
+  {
+   "id": "arxiv:2602.15327",
+   "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.15327",
+    "openreview": "https://openreview.net/forum?id=IkjsHRpuYY"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Prescriptive_Scaling_Reveals_the_Evolution_of_Language_Model_Capabilities"
+  },
+  {
+   "id": "arxiv:2602.15515",
+   "title": "The Obfuscation Atlas - Where Honesty Emerges in RLVR with Deception Probes",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.15515",
+    "pdf": "https://arxiv.org/pdf/2602.15515",
+    "openreview": "https://openreview.net/forum?id=wrGSN9kAVD"
+   },
+   "notes": [
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/The_Obfuscation_Atlas_-_Where_Honesty_Emerges_in_RLVR_with_Deception_Probes"
+  },
+  {
+   "id": "arxiv:2602.15922",
+   "title": "World Action Models are Zero-shot Policies (DreamZero)",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.15922",
+    "pdf": "https://arxiv.org/pdf/2602.15922"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/World_Action_Models_are_Zero-shot_Policies_DreamZero"
+  },
+  {
+   "id": "arxiv:2602.16710",
+   "title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.16710",
+    "pdf": "https://arxiv.org/pdf/2602.16710"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/EgoScale_-_Scaling_Dexterous_Manipulation_with_Diverse_Egocentric_Human_Data"
+  },
+  {
+   "id": "arxiv:2602.16901",
+   "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.16901",
+    "pdf": "https://arxiv.org/pdf/2602.16901"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/AgentLAB_-_Benchmarking_LLM_Agents_against_Long-Horizon_Attacks"
+  },
+  {
+   "id": "arxiv:2602.17547",
+   "title": "KLong: Training LLM Agent for Extremely Long-horizon Tasks",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.17547"
+   },
+   "notes": [
+    "venue: arXiv preprint (Feb 2026) - WITHDRAWN by author (Apr 2026) due to data errors affecting validity of results",
+    "PDF: not available (withdrawn)",
+    "Paper withdrawn by author on arXiv (Apr 2026); no PDF available."
+   ],
+   "path": "papers/arXiv2026/KLong_-_Training_LLM_Agent_for_Extremely_Long-horizon_Tasks"
+  },
+  {
+   "id": "arxiv:2602.18532",
+   "title": "VLANeXt: Recipes for Building Strong VLA Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "VLAStudy"
+   ],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.18532",
+    "pdf": "https://arxiv.org/pdf/2602.18532",
+    "project": "https://dravenalg.github.io/VLANeXt/",
+    "code": "https://github.com/DravenALG/VLANeXt"
+   },
+   "notes": [
+    "venue: ICML 2026 (arXiv v2, May 2026)"
+   ],
+   "path": "papers/ICML2026/VLANeXt_-_Recipes_for_Building_Strong_VLA_Models"
+  },
+  {
+   "id": "arxiv:2602.20659",
+   "title": "Recursive Belief Vision Language Action Models",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.20659",
+    "pdf": "https://arxiv.org/pdf/2602.20659"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Recursive_Belief_Vision_Language_Action_Models"
+  },
+  {
+   "id": "arxiv:2602.20813",
+   "title": "Pressure Reveals Character: Behavioural Alignment Evaluation at Depth",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.20813",
+    "openreview": "https://openreview.net/forum?id=3U1l24EDvL"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Pressure_Reveals_Character_Behavioural_Alignment_Evaluation_at_Depth"
+  },
+  {
+   "id": "arxiv:2602.21531",
+   "title": "LiLo-VLA: Compositional Long-Horizon Manipulation via Linked Object-Centric Policies",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.21531",
+    "pdf": "https://arxiv.org/pdf/2602.21531"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/LiLo-VLA_-_Compositional_Long-Horizon_Manipulation_via_Linked_Object-Centric_Policies"
+  },
+  {
+   "id": "arxiv:2602.22809",
+   "title": "PhotoAgent - Exploratory Visual Aesthetic Planning with Large Vision Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.22809",
+    "pdf": "https://arxiv.org/pdf/2602.22809",
+    "openreview": "https://openreview.net/forum?id=Ws8swqL5ob"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.45).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026).",
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/PhotoAgent_-_Exploratory_Visual_Aesthetic_Planning_with_Large_Vision_Models"
+  },
+  {
+   "id": "arxiv:2602.23721",
+   "title": "StemVLA: An Open-Source Vision-Language-Action Model with Future 3D Spatial Geometry Knowledge and 4D Historical Representation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.23721",
+    "pdf": "https://arxiv.org/pdf/2602.23721"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/StemVLA_-_Future_3D_Spatial_Geometry_Knowledge_and_4D_Historical_Representation"
+  },
+  {
+   "id": "arxiv:2603.01070",
+   "title": "How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.01070",
+    "openreview": "https://openreview.net/forum?id=JT4zAf3zDs"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/How_RL_Unlocks_the_Aha_Moment_in_Geometric_Interleaved_Reasoning"
+  },
+  {
+   "id": "arxiv:2603.01465",
+   "title": "Non-Markovian Long-Horizon Robot Manipulation via Keyframe Chaining",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.01465",
+    "pdf": "https://arxiv.org/pdf/2603.01465"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Non-Markovian_Long-Horizon_Robot_Manipulation_via_Keyframe_Chaining"
+  },
+  {
+   "id": "arxiv:2603.01641",
+   "title": "Learning Structured Reasoning via Tractable Trajectory Control",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.01641",
+    "openreview": "https://openreview.net/forum?id=x6J7va4BYz"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Learning_Structured_Reasoning_via_Tractable_Trajectory_Control"
+  },
+  {
+   "id": "arxiv:2603.01761",
+   "title": "Position: Modular Memory is the Key to Continual Learning Agents",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.01761",
+    "openreview": "https://openreview.net/forum?id=iBXcqA5N6j"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Position_Modular_Memory_is_the_Key_to_Continual_Learning_Agents"
+  },
+  {
+   "id": "arxiv:2603.02277",
+   "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.02277",
+    "openreview": "https://openreview.net/forum?id=19AbP986bv"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Quantifying_Frontier_LLM_Capabilities_for_Container_Sandbox_Escape"
+  },
+  {
+   "id": "arxiv:2603.02630",
+   "title": "MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.02630",
+    "openreview": "https://openreview.net/forum?id=A5venxSvpw"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/MASPOB_Bandit-Based_Prompt_Optimization_for_Multi-Agent_Systems_with_Graph_Neural_Networks"
+  },
+  {
+   "id": "arxiv:2603.03741",
+   "title": "HALO - Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.03741",
+    "pdf": "https://arxiv.org/pdf/2603.03741",
+    "openreview": "https://openreview.net/forum?id=uBvlUE2wrP"
+   },
+   "notes": [
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/HALO_-_Human-Robot_Collaboration_via_Heterogeneous-Agent_Lyapunov_Policy_Optimization"
+  },
+  {
+   "id": "arxiv:2603.03818",
+   "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.03818",
+    "openreview": "https://openreview.net/forum?id=VzdSHEab4G"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Pretrained_Vision-Language-Action_Models_are_Surprisingly_Resistant_to_Forgetting_in_Conti"
+  },
+  {
+   "id": "arxiv:2603.04257",
+   "title": "Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.04257",
+    "pdf": "https://arxiv.org/pdf/2603.04257"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Memex_RL_-_Scaling_Long-Horizon_LLM_Agents_via_Indexed_Experience_Memory"
+  },
+  {
+   "id": "arxiv:2603.04639",
+   "title": "RoboMME - Benchmarking Memory for Robotic Generalist Policies",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Robotics",
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "benchmark"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.04639",
+    "pdf": "https://arxiv.org/pdf/2603.04639"
+   },
+   "notes": [
+    "also listed as: arXiv preprint (Mar 2026)"
+   ],
+   "path": "papers/ICML2026/RoboMME_-_Benchmarking_Memory_for_Robotic_Generalist_Policies"
+  },
+  {
+   "id": "arxiv:2603.04956",
+   "title": "WaterSIC: information-theoretically (near) optimal linear layer quantization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.04956",
+    "openreview": "https://openreview.net/forum?id=fCPgAHIciE"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/WaterSIC_information-theoretically_near_optimal_linear_layer_quantization"
+  },
+  {
+   "id": "arxiv:2603.05425",
+   "title": "RelaxFlow: Text-Driven Amodal 3D Generation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.05425",
+    "openreview": "https://openreview.net/forum?id=UamxHbDR3p"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/RelaxFlow_Text-Driven_Amodal_3D_Generation"
+  },
+  {
+   "id": "arxiv:2603.05500",
+   "title": "POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.05500",
+    "openreview": "https://openreview.net/forum?id=et8jpWLUuD"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/POET-X_Memory-efficient_LLM_Training_by_Scaling_Orthogonal_Transformation"
+  },
+  {
+   "id": "arxiv:2603.07660",
+   "title": "Holi-Spatial: Evolving Video Streams into Holistic 3D Spatial Intelligence",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "3DVision"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.07660",
+    "icml": "https://icml.cc/virtual/2026/oral/71165",
+    "openreview": "https://openreview.net/forum?id=UGAP2F6FfV"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Holi-Spatial_-_Evolving_Video_Streams_into_Holistic_3D_Spatial_Intelligence"
+  },
+  {
+   "id": "arxiv:2603.09513",
+   "title": "Beyond Short-Horizon: VQ-Memory for Robust Long-Horizon Manipulation in Non-Markovian Simulation Benchmarks",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.09513",
+    "pdf": "https://arxiv.org/pdf/2603.09513"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/VQ-Memory_-_Robust_Long-Horizon_Manipulation_in_Non-Markovian_Simulation_Benchmarks"
+  },
+  {
+   "id": "arxiv:2603.09652",
+   "title": "MiniAppBench: Evaluating the Shift from Text to Interactive HTML Responses in LLM-Powered Assistants",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.09652",
+    "openreview": "https://openreview.net/forum?id=pwbLmew1aq"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/MiniAppBench_Evaluating_the_Shift_from_Text_to_Interactive_HTML_Responses_in_LLM-Powered_A"
+  },
+  {
+   "id": "arxiv:2603.12180",
+   "title": "Strategic Navigation or Stochastic Search - Agents and Humans over Documents",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Agents"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.12180",
+    "pdf": "https://arxiv.org/pdf/2603.12180"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Strategic_Navigation_or_Stochastic_Search_-_Agents_and_Humans_over_Documents"
+  },
+  {
+   "id": "arxiv:2603.17312",
+   "title": "Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.17312",
+    "pdf": "https://arxiv.org/pdf/2603.17312"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Recurrent_Reasoning_with_VLMs_for_Estimating_Long-Horizon_Embodied_Task_Progress"
+  },
+  {
+   "id": "arxiv:2603.17652",
+   "title": "VectorWorld: Efficient Streaming World Model via Diffusion Flow on Vector Graphs",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.17652",
+    "openreview": "https://openreview.net/forum?id=yTEEiE3YtD"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/VectorWorld_Efficient_Streaming_World_Model_via_Diffusion_Flow_on_Vector_Graphs"
+  },
+  {
+   "id": "arxiv:2603.17670",
+   "title": "AgentVLN: Towards Agentic Vision-and-Language Navigation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.17670",
+    "pdf": "https://arxiv.org/pdf/2603.17670"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/AgentVLN_-_Towards_Agentic_Vision-and-Language_Navigation"
+  },
+  {
+   "id": "arxiv:2603.19685",
+   "title": "A Subgoal-driven Framework for Improving Long-Horizon LLM Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.19685",
+    "pdf": "https://arxiv.org/pdf/2603.19685"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/A_Subgoal-driven_Framework_for_Improving_Long-Horizon_LLM_Agents"
+  },
+  {
+   "id": "arxiv:2603.20105",
+   "title": "The Y-Combinator for LLMs: Solving Long-Context Rot with Lambda-Calculus",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.20105",
+    "pdf": "https://arxiv.org/pdf/2603.20105"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/The_Y-Combinator_for_LLMs_-_Solving_Long-Context_Rot_with_Lambda-Calculus"
+  },
+  {
+   "id": "arxiv:2603.21901",
+   "title": "CLEAR - Mask-Free Adaptive Subtitle Removal",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.21901",
+    "pdf": "https://arxiv.org/pdf/2603.21901"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/CLEAR_-_Mask-Free_Adaptive_Subtitle_Removal"
+  },
+  {
+   "id": "arxiv:2603.22078",
+   "title": "Do World Action Models Generalize Better than VLAs? A Robustness Study",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.22078",
+    "pdf": "https://arxiv.org/pdf/2603.22078"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Do_World_Action_Models_Generalize_Better_than_VLAs_-_A_Robustness_Study"
+  },
+  {
+   "id": "arxiv:2603.29231",
+   "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.29231",
+    "pdf": "https://arxiv.org/pdf/2603.29231"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Beyond_pass_at_1_-_A_Reliability_Science_Framework_for_Long-Horizon_LLM_Agents"
+  },
+  {
+   "id": "arxiv:2604.01212",
+   "title": "YC-Bench: Benchmarking AI Agents for Long-Term Planning and Consistent Execution",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.01212",
+    "pdf": "https://arxiv.org/pdf/2604.01212"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/YC-Bench_-_Benchmarking_AI_Agents_for_Long-Term_Planning_and_Consistent_Execution"
+  },
+  {
+   "id": "arxiv:2604.02338",
+   "title": "LiME: Lightweight Mixture of Experts for Efficient Multimodal Multi-task Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.02338",
+    "openreview": "https://openreview.net/forum?id=KRSZj8z5Lr"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/LiME_Lightweight_Mixture_of_Experts_for_Efficient_Multimodal_Multi-task_Learning"
+  },
+  {
+   "id": "arxiv:2604.06182",
+   "title": "VenusBench-Mobile - User-Centric Benchmark for Mobile GUI Agents",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Agents"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.06182",
+    "pdf": "https://arxiv.org/pdf/2604.06182"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/VenusBench-Mobile_-_User-Centric_Benchmark_for_Mobile_GUI_Agents"
+  },
+  {
+   "id": "arxiv:2604.12887",
+   "title": "VideoFlexTok: Flexible-Length Coarse-to-Fine Video Tokenization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.12887",
+    "openreview": "https://openreview.net/forum?id=KyVlaw4BxE"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/VideoFlexTok_Flexible-Length_Coarse-to-Fine_Video_Tokenization"
+  },
+  {
+   "id": "arxiv:2604.13942",
+   "title": "Goal2Skill: Long-Horizon Manipulation with Adaptive Planning and Reflection",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.13942",
+    "pdf": "https://arxiv.org/pdf/2604.13942"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Goal2Skill_-_Long-Horizon_Manipulation_with_Adaptive_Planning_and_Reflection"
+  },
+  {
+   "id": "arxiv:2604.16788",
+   "title": "LongBench: Evaluating Robotic Manipulation Policies on Real-World Long-Horizon Tasks",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "benchmark"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.16788",
+    "pdf": "https://arxiv.org/pdf/2604.16788"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/LongBench_-_Evaluating_Robotic_Manipulation_Policies_on_Real-World_Long-Horizon_Tasks"
+  },
+  {
+   "id": "arxiv:2604.18791",
+   "title": "HELM: Harness-Enhanced Long-horizon Memory for Vision-Language-Action Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.18791",
+    "pdf": "https://arxiv.org/pdf/2604.18791"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/HELM_-_Harness-Enhanced_Long-horizon_Memory_for_Vision-Language-Action_Manipulation"
+  },
+  {
+   "id": "arxiv:2604.21924",
+   "title": "Long-Horizon Manipulation via Trace-Conditioned VLA Planning (LoHo-Manip)",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.21924",
+    "pdf": "https://arxiv.org/pdf/2604.21924"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/LoHo-Manip_-_Long-Horizon_Manipulation_via_Trace-Conditioned_VLA_Planning"
+  },
+  {
+   "id": "arxiv:2604.22167",
+   "title": "Estimating Tail Risks in Language Model Output Distributions",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.22167",
+    "openreview": "https://openreview.net/forum?id=Joka19sTny"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Estimating_Tail_Risks_in_Language_Model_Output_Distributions"
+  },
+  {
+   "id": "arxiv:2604.22951",
+   "title": "The Power of Power Law: Asymmetry Enables Compositional Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.22951",
+    "openreview": "https://openreview.net/forum?id=K83orsg2X9"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/The_Power_of_Power_Law_Asymmetry_Enables_Compositional_Reasoning"
+  },
+  {
+   "id": "arxiv:2604.23557",
+   "title": "DLM: Unified Decision Language Models for Offline Multi-Agent Sequential Decision Making",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.23557",
+    "openreview": "https://openreview.net/forum?id=qxG09uid4p"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/DLM_Unified_Decision_Language_Models_for_Offline_Multi-Agent_Sequential_Decision_Making"
+  },
+  {
+   "id": "arxiv:2604.27859",
+   "title": "Rethinking Agentic Reinforcement Learning in Large Language Models",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.27859",
+    "pdf": "https://arxiv.org/pdf/2604.27859"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Rethinking_Agentic_Reinforcement_Learning_in_Large_Language_Models"
+  },
+  {
+   "id": "arxiv:2605.00080",
+   "title": "World Model for Robot Learning: A Comprehensive Survey",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.00080",
+    "pdf": "https://arxiv.org/pdf/2605.00080"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/World_Model_for_Robot_Learning_-_A_Comprehensive_Survey"
+  },
+  {
+   "id": "arxiv:2605.00419",
+   "title": "Rethinking LLM Ensembling from the Perspective of Mixture Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.00419",
+    "openreview": "https://openreview.net/forum?id=YVk8EDxBWx"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Rethinking_LLM_Ensembling_from_the_Perspective_of_Mixture_Models"
+  },
+  {
+   "id": "arxiv:2605.00434",
+   "title": "LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.00434",
+    "openreview": "https://openreview.net/forum?id=0RLF7Sj2Fg"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/LIMSSR_LLM-Driven_Sequence-to-Score_Reasoning_under_Training-Time_Incomplete_Multimodal_Ob"
+  },
+  {
+   "id": "arxiv:2605.00503",
+   "title": "End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.00503",
+    "openreview": "https://openreview.net/forum?id=fSnxuRhWoC"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/End-to-End_Autoregressive_Image_Generation_with_1D_Semantic_Tokenizer"
+  },
+  {
+   "id": "arxiv:2605.00751",
+   "title": "NonZero: Interaction-Guided Exploration for Multi-Agent Monte Carlo Tree Search",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.00751",
+    "openreview": "https://openreview.net/forum?id=Jh6gq9QsFa"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/NonZero_Interaction-Guided_Exploration_for_Multi-Agent_Monte_Carlo_Tree_Search"
+  },
+  {
+   "id": "arxiv:2605.01772",
+   "title": "Anticipation-VLA: Solving Long-Horizon Embodied Tasks via Anticipation-based Subgoal Generation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.01772",
+    "pdf": "https://arxiv.org/pdf/2605.01772"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Anticipation-VLA_-_Solving_Long-Horizon_Embodied_Tasks_via_Anticipation-based_Subgoal_Generation"
+  },
+  {
+   "id": "arxiv:2605.02178",
+   "title": "T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.02178",
+    "openreview": "https://openreview.net/forum?id=aD1zjvdJN4"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/TPO_Uncertainty-Guided_Exploration_Control_for_Stable_Multi-Turn_Agentic_Reinforcement_Lea"
+  },
+  {
+   "id": "arxiv:2605.03782",
+   "title": "What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.03782",
+    "openreview": "https://openreview.net/forum?id=zWStW3hrfW"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/What_You_Think_is_What_You_See_Driving_Exploration_in_VLM_Agents_via_Visual-Linguistic_Cur"
+  },
+  {
+   "id": "arxiv:2605.03907",
+   "title": "Steer Like the LLM: Activation Steering that Mimics Prompting",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.03907",
+    "openreview": "https://openreview.net/forum?id=06Nk3dJDMq"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Steer_Like_the_LLM_Activation_Steering_that_Mimics_Prompting"
+  },
+  {
+   "id": "arxiv:2605.04970",
+   "title": "Skill Neologisms: Towards Skill-based Continual Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.04970",
+    "openreview": "https://openreview.net/forum?id=5VgZUEpK6W"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Skill_Neologisms_Towards_Skill-based_Continual_Learning"
+  },
+  {
+   "id": "arxiv:2605.11712",
+   "title": "Toward Stable Value Alignment: Introducing Independent Modules for Consistent Value Guidance",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.11712",
+    "openreview": "https://openreview.net/forum?id=R80JLmXXPJ"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Toward_Stable_Value_Alignment_Introducing_Independent_Modules_for_Consistent_Value_Guidanc"
+  },
+  {
+   "id": "arxiv:2605.13119",
+   "title": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.13119",
+    "pdf": "https://arxiv.org/pdf/2605.13119"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Towards_Long-horizon_Embodied_Agents_with_Tool-Aligned_Vision-Language-Action_Models"
+  },
+  {
+   "id": "arxiv:2605.13579",
+   "title": "Position: Assistive Agents Need Accessibility Alignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.13579",
+    "openreview": "https://openreview.net/forum?id=aAQNmZxEJa"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Position_Assistive_Agents_Need_Accessibility_Alignment"
+  },
+  {
+   "id": "arxiv:2605.14054",
+   "title": "Bad Seeing or Bad Thinking - Rewarding Perception for Multimodal Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.14054",
+    "pdf": "https://arxiv.org/pdf/2605.14054",
+    "openreview": "https://openreview.net/forum?id=duzdftKtUA"
+   },
+   "notes": [
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/Bad_Seeing_or_Bad_Thinking_-_Rewarding_Perception_for_Multimodal_Reasoning"
+  },
+  {
+   "id": "arxiv:2605.15864",
+   "title": "Are VLMs Seeing or Just Saying - Illusion of Visual Re-examination",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.15864",
+    "pdf": "https://arxiv.org/pdf/2605.15864"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Are_VLMs_Seeing_or_Just_Saying_-_Illusion_of_Visual_Re-examination"
+  },
+  {
+   "id": "arxiv:2605.20766",
+   "title": "Diffuse to Detect: Bi-Level Sample Rebalancing with Pseudo-Label Diffusion for Point-Supervised Infrared Small-Target Detection",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.20766",
+    "openreview": "https://openreview.net/forum?id=RNn2wtNeoK"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Diffuse_to_Detect_Bi-Level_Sample_Rebalancing_with_Pseudo-Label_Diffusion_for_Point-Superv"
+  },
+  {
+   "id": "arxiv:2605.22671",
+   "title": "From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.22671",
+    "openreview": "https://openreview.net/forum?id=2NRrsz4nUB"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/From_Abstraction_to_Instantiation_Learning_Behavioral_Representation_for_Vision-Language-A"
+  },
+  {
+   "id": "arxiv:2605.24024",
+   "title": "Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.24024",
+    "openreview": "https://openreview.net/forum?id=LIcj73RLX6"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Mitigating_Hallucinations_in_Large_Vision-Language_Models_via_Causal_Route_Gating"
+  },
+  {
+   "id": "arxiv:2605.24550",
+   "title": "Jailbreak to Protect: Buffering Harmful Fine-Tuning via Temporary Jailbreaking LoRA in Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.24550",
+    "openreview": "https://openreview.net/forum?id=O0JXgBBo3k"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Jailbreak_to_Protect_Buffering_Harmful_Fine-Tuning_via_Temporary_Jailbreaking_LoRA_in_Larg"
+  },
+  {
+   "id": "arxiv:2605.25461",
+   "title": "MetaphorVU: Towards Metaphorical Video Understanding",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.25461",
+    "openreview": "https://openreview.net/forum?id=yKcBAJMPXZ"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/MetaphorVU_Towards_Metaphorical_Video_Understanding"
+  },
+  {
+   "id": "arxiv:2605.30038",
+   "title": "Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.30038",
+    "openreview": "https://openreview.net/forum?id=vKWxArobP3"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Alignment-Guided_Score_Matching_for_Text-to-Image_Alignment_in_Diffusion_Models"
+  },
+  {
+   "id": "arxiv:2605.30159",
+   "title": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.30159",
+    "pdf": "https://arxiv.org/pdf/2605.30159"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Meta-Cognitive_Memory_Policy_Optimization_for_Long-Horizon_LLM_Agents"
+  },
+  {
+   "id": "arxiv:2605.30813",
+   "title": "Incremental BPE Tokenization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.30813",
+    "openreview": "https://openreview.net/forum?id=ZbWgrDzCQo"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Incremental_BPE_Tokenization"
+  },
+  {
+   "id": "arxiv:2605.31175",
+   "title": "Towards Efficient LLMs Annealing with Principled Sample Selection",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.31175",
+    "openreview": "https://openreview.net/forum?id=2UH01A9Za0"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Towards_Efficient_LLMs_Annealing_with_Principled_Sample_Selection"
+  },
+  {
+   "id": "arxiv:2606.00564",
+   "title": "Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.00564",
+    "openreview": "https://openreview.net/forum?id=Jb1YBPqyb7"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Decomposed_On-Policy_Distillation_for_Vision-Language_Reasoning_Steering_Gradients_for_Vis"
+  },
+  {
+   "id": "arxiv:2606.01036",
+   "title": "Position: Good Embodied Reward Models Need Bad Behavior Data",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.01036",
+    "openreview": "https://openreview.net/forum?id=0zeOMzrV2N"
+   },
+   "notes": [],
+   "path": "papers/ICML2026/Position_Good_Embodied_Reward_Models_Need_Bad_Behavior_Data"
+  },
+  {
+   "id": "arxiv:2606.02800",
+   "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.02800",
+    "pdf": "https://arxiv.org/pdf/2606.02800"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Cosmos_3_-_Omnimodal_World_Models_for_Physical_AI"
+  },
+  {
+   "id": "arxiv:2606.06448",
+   "title": "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.06448",
+    "pdf": "https://arxiv.org/pdf/2606.06448"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Agent_Memory_-_Characterization_and_System_Implications_of_Stateful_Long-Horizon_Workloads"
+  },
+  {
+   "id": "arxiv:2606.07723",
+   "title": "VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.07723",
+    "pdf": "https://arxiv.org/pdf/2606.07723"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/VoLo_-_A_Physical_Orchestrator_for_Open-Vocabulary_Long-Horizon_Manipulation"
+  },
+  {
+   "id": "arxiv:2606.10267",
+   "title": "What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.10267",
+    "pdf": "https://arxiv.org/pdf/2606.10267"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/What_Matters_in_Orchestrating_Robot_Policies_-_A_Systematic_Study_of_Hierarchical_VLA_Agents"
+  },
+  {
+   "id": "arxiv:2606.12497",
+   "title": "muVLA: On Recurrent Memory for Partially Observable Manipulation in VLA Models",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.12497",
+    "pdf": "https://arxiv.org/pdf/2606.12497"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/muVLA_-_On_Recurrent_Memory_for_Partially_Observable_Manipulation_in_VLA_Models"
+  },
+  {
+   "id": "arxiv:2606.19980",
+   "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.19980",
+    "pdf": "https://arxiv.org/pdf/2606.19980"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/ENPIRE_-_Agentic_Robot_Policy_Self-Improvement_in_the_Real_World"
+  },
+  {
+   "id": "arxiv:2606.20092",
+   "title": "EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.20092",
+    "pdf": "https://arxiv.org/pdf/2606.20092"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/EventVLA_-_Event-Driven_Visual_Evidence_Memory_for_Long-Horizon_VLA_Policies"
+  },
+  {
+   "id": "arxiv:2606.23085",
+   "title": "Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.23085",
+    "pdf": "https://arxiv.org/pdf/2606.23085"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Foresight_-_Failure_Detection_for_Long-Horizon_Manipulation_with_Action-Conditioned_World_Model_Latents"
+  },
+  {
+   "id": "arxiv:2606.27146",
+   "title": "PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation for Reliable Vision-Language-Action Policies",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "recovery"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.27146",
+    "pdf": "https://arxiv.org/pdf/2606.27146"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/PhysReflect-VLA_-_Physical_Feasibility_and_Self-Reflective_Regulation_for_Reliable_VLA_Policies"
+  },
+  {
+   "id": "arxiv:2606.27163",
+   "title": "Learning to Fold: prizewinning solution at LeHome Challenge 2026 (1st place online, 2nd offline)",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "VLA",
+    "RL"
+   ],
+   "orgs": [],
+   "collections": [
+    "VLA_RL"
+   ],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.27163",
+    "pdf": "https://arxiv.org/pdf/2606.27163"
+   },
+   "notes": [
+    "venue: LeHome Challenge @ ICRA 2026 (arXiv v2, Jul 2026; Ilia Larchenko)"
+   ],
+   "path": "papers/arXiv2026/Learning_to_Fold_-_Prizewinning_Solution_at_LeHome_Challenge_2026"
+  },
+  {
+   "id": "arxiv:2606.27872",
+   "title": "S^2-VLA: State-Space Guided Vision-Language-Action Models for Long-Horizon Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.27872",
+    "pdf": "https://arxiv.org/pdf/2606.27872"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/S2-VLA_-_State-Space_Guided_Vision-Language-Action_Models_for_Long-Horizon_Manipulation"
+  },
+  {
+   "id": "arxiv:2606.30318",
+   "title": "Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2606.30318",
+    "pdf": "https://arxiv.org/pdf/2606.30318"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Chronos_-_A_Physics-Informed_Full-History_Framework_for_Non-Markovian_Long-Horizon_Manipulation"
+  },
+  {
+   "id": "arxiv:2607.01804",
+   "title": "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "recovery"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.01804",
+    "pdf": "https://arxiv.org/pdf/2607.01804"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/VLA-Corrector_-_Lightweight_Detect-and-Correct_Inference_for_Adaptive_Action_Horizon"
+  },
+  {
+   "id": "arxiv:2607.03449",
+   "title": "HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.03449",
+    "pdf": "https://arxiv.org/pdf/2607.03449"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/HiMe_-_Hierarchical_Embodied_Memory_for_Long-Horizon_Vision-Language-Action_Control"
+  },
+  {
+   "id": "arxiv:2607.04434",
+   "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "benchmark"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.04434",
+    "pdf": "https://arxiv.org/pdf/2607.04434"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/RoboDojo_-_A_Unified_Sim-and-Real_Benchmark_for_Generalist_Robot_Manipulation_Policies"
+  },
+  {
+   "id": "arxiv:2607.05377",
+   "title": "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.05377",
+    "pdf": "https://arxiv.org/pdf/2607.05377"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Cortex_-_A_Bidirectionally_Aligned_Embodied_Agent_Framework_for_Long-horizon_Manipulation"
+  },
+  {
+   "id": "arxiv:2607.05966",
+   "title": "Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA",
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.05966",
+    "pdf": "https://arxiv.org/pdf/2607.05966"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Imagined_Rollouts_are_Kinematic_Not_Dynamic_-_A_Diagnosis_of_Long-Horizon_World-Model_Failure"
+  },
+  {
+   "id": "arxiv:2607.06256",
+   "title": "Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "recovery"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.06256",
+    "pdf": "https://arxiv.org/pdf/2607.06256"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Diagnosing_Semantic_Handoff_Failures_in_Agent-Orchestrated_VLA_Skill_Composition"
+  },
+  {
+   "id": "arxiv:2607.06678",
+   "title": "NativeMEM: Native Memory Compression for Long-Horizon Robotic Manipulation",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "memory"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.06678",
+    "pdf": "https://arxiv.org/pdf/2607.06678"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/NativeMEM_-_Native_Memory_Compression_for_Long-Horizon_Robotic_Manipulation"
+  },
+  {
+   "id": "arxiv:2607.08448",
+   "title": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "LongHorizon",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [
+    "hierarchical"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.08448",
+    "pdf": "https://arxiv.org/pdf/2607.08448"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Harness_VLA_-_Steering_Frozen_VLAs_into_Reliable_Manipulation_Primitives_via_Memory-Guided_Agents"
+  },
+  {
+   "id": "openreview:01caH9oj7C",
+   "title": "Understanding Reasoning Collapse in LLM Agent Reinforcement Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=01caH9oj7C"
+   },
+   "notes": [
+    "No public arXiv preprint found as of 2026-06-02.",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026).",
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.38).",
+    "also listed as: ICML 2026 Spotlight"
+   ],
+   "path": "papers/ICML2026/Understanding_Reasoning_Collapse_in_LLM_Agent_Reinforcement_Learning"
+  },
+  {
+   "id": "openreview:03ZTlJuX0y",
+   "title": "The Tell-Tale Norm: $\\ell_2$ Magnitude as a Signal for Reasoning Dynamics in Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=03ZTlJuX0y"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/The_Tell-Tale_Norm_Magnitude_as_a_Signal_for_Reasoning_Dynamics_in_Large_Language_Models"
+  },
+  {
+   "id": "openreview:097IlaUfQY",
+   "title": "Catch-22: On the Fundamental Tradeoff Between Detectability and Robustness in LLM Watermarking",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=097IlaUfQY"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Catch-22_On_the_Fundamental_Tradeoff_Between_Detectability_and_Robustness_in_LLM_Watermark"
+  },
+  {
+   "id": "openreview:15Gs65kvHS",
+   "title": "ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=15Gs65kvHS"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/ClinTutor-R1_Advancing_Scalable_and_Robust_One-to-Many_Alignment_in_Clinical_Socratic_Educ"
+  },
+  {
+   "id": "openreview:1GvXUhLIMP",
+   "title": "LiftQuant: Continuous Bit-Width Control for Pareto-Optimal LLM Deployment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=1GvXUhLIMP"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.17).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/LiftQuant_Continuous_Bit-Width_Control_for_Pareto-Optimal_LLM_Deployment"
+  },
+  {
+   "id": "openreview:2RJN5vDHG0",
+   "title": "Rare Event Analysis of Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=2RJN5vDHG0"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.38).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Rare_Event_Analysis_of_Large_Language_Models"
+  },
+  {
+   "id": "openreview:2kSBDoP1rE",
+   "title": "Why Deep Jacobian Spectra Separate: Depth-Induced Scaling and Singular-Vector Alignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=2kSBDoP1rE"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Why_Deep_Jacobian_Spectra_Separate_Depth-Induced_Scaling_and_Singular-Vector_Alignment"
+  },
+  {
+   "id": "openreview:3SgRoBn3XM",
+   "title": "FOCUS & RePAIR: Mitigating Text Degeneration via Token-Level Guidance For Pruned Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=3SgRoBn3XM"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.27).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/FOCUS_RePAIR_Mitigating_Text_Degeneration_via_Token-Level_Guidance_For_Pruned_Large_Langua"
+  },
+  {
+   "id": "openreview:3gCdh3u2GK",
+   "title": "Mind-Omni: A Unified Multi-Task Framework for Brain-Vision-Language Modeling via Discrete Diffusion",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=3gCdh3u2GK"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Mind-Omni_A_Unified_Multi-Task_Framework_for_Brain-Vision-Language_Modeling_via_Discrete_D"
+  },
+  {
+   "id": "openreview:5W30WwL8wt",
+   "title": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=5W30WwL8wt"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.23).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/What_Preferences_Canand_CannotPredict_in_Multi-Agent_Online_Learning"
+  },
+  {
+   "id": "openreview:5l1pca4KhM",
+   "title": "Position: Measuring Human Preferences in RLHF is a Social Science Problem",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=5l1pca4KhM"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Position_Measuring_Human_Preferences_in_RLHF_is_a_Social_Science_Problem"
+  },
+  {
+   "id": "openreview:6C4YQcq8YX",
+   "title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=6C4YQcq8YX"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/OMAC_A_Holistic_Optimization_Framework_for_LLM-Based_Multi-Agent_Collaboration"
+  },
+  {
+   "id": "openreview:6VEqdKmfKh",
+   "title": "Efficient Diffusion Models under Nonconvex Equality and Inequality constraints via Landing",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=6VEqdKmfKh"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Efficient_Diffusion_Models_under_Nonconvex_Equality_and_Inequality_constraints_via_Landing"
+  },
+  {
+   "id": "openreview:6up1qGJwYZ",
+   "title": "Uncovering the Latent Potential of Deep Intermediate Representations",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=6up1qGJwYZ"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.18).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Uncovering_the_Latent_Potential_of_Deep_Intermediate_Representations"
+  },
+  {
+   "id": "openreview:6zVV84vnCJ",
+   "title": "VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=6zVV84vnCJ"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/VALUEFLOW_Toward_Pluralistic_and_Steerable_Value-based_Alignment_in_Large_Language_Models"
+  },
+  {
+   "id": "openreview:7MlfE2Da2W",
+   "title": "SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=7MlfE2Da2W"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/SCALE_Self-uncertainty_Conditioned_Adaptive_Looking_and_Execution_for_Vision-Language-Acti"
+  },
+  {
+   "id": "openreview:7UEBX1KU1y",
+   "title": "Conditional Equivalence of DPO and RLHF: Assumptions, Failure Modes, and Provable Alignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=7UEBX1KU1y"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Conditional_Equivalence_of_DPO_and_RLHF_Assumptions_Failure_Modes_and_Provable_Alignment"
+  },
+  {
+   "id": "openreview:8XOncDWc5j",
+   "title": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=8XOncDWc5j"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Multimodal_Nested_Learning_for_Decoupled_and_Coordinated_Optimization"
+  },
+  {
+   "id": "openreview:8m30ogkPk2",
+   "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=8m30ogkPk2"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/RoboMME_Benchmarking_and_Understanding_Memory_for_Robotic_Generalist_Policies"
+  },
+  {
+   "id": "openreview:93uNlQ1Qp0",
+   "title": "Scaling Real-World Robot Policy Evaluation via Discrete Diffusion World Model",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=93uNlQ1Qp0"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.50).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Scaling_Real-World_Robot_Policy_Evaluation_via_Discrete_Diffusion_World_Model"
+  },
+  {
+   "id": "openreview:9IQpUEKOGM",
+   "title": "Thinking in Flow: A Dissipative Stabilization Operator for Robust Autoregressive Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=9IQpUEKOGM"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Thinking_in_Flow_A_Dissipative_Stabilization_Operator_for_Robust_Autoregressive_Reasoning"
+  },
+  {
+   "id": "openreview:9kJQjx2B80",
+   "title": "ProcMEM: Learning Reusable Procedural Memory from Experience via Non-Parametric PPO for LLM Agents",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=9kJQjx2B80"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.57).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/ProcMEM_Learning_Reusable_Procedural_Memory_from_Experience_via_Non-Parametric_PPO_for_LLM"
+  },
+  {
+   "id": "openreview:9uZJLXt7fq",
+   "title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=9uZJLXt7fq"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/CAT-Q_Cost-efficient_and_Accurate_Ternary_Quantization_for_LLMs"
+  },
+  {
+   "id": "openreview:AfqsNFzJcs",
+   "title": "Reward and Guidance through Rubrics: Promoting Exploration to Improve Multi-Domain Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=AfqsNFzJcs"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Reward_and_Guidance_through_Rubrics_Promoting_Exploration_to_Improve_Multi-Domain_Reasonin"
+  },
+  {
+   "id": "openreview:Ai3a79cTvr",
+   "title": "SVL: Empowering Spiking Neural Networks for Efficient 3D Open-World Understanding",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=Ai3a79cTvr"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.36).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/SVL_Empowering_Spiking_Neural_Networks_for_Efficient_3D_Open-World_Understanding"
+  },
+  {
+   "id": "openreview:BSDvEh7oqy",
+   "title": "Inference Time Concept Removal Guidance for Text-to-Image Diffusion Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=BSDvEh7oqy"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.50).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Inference_Time_Concept_Removal_Guidance_for_Text-to-Image_Diffusion_Models"
+  },
+  {
+   "id": "openreview:C9AhjL8aUZ",
+   "title": "Shared Semantics, Divergent Mechanisms: Unsupervised Feature Discovery by Aligning Semantics and Mechanisms",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=C9AhjL8aUZ"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Shared_Semantics_Divergent_Mechanisms_Unsupervised_Feature_Discovery_by_Aligning_Semantics"
+  },
+  {
+   "id": "openreview:CHavqrN1X9",
+   "title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=CHavqrN1X9"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.20).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/SpatioLM_Towards_General_Physical_Spatial_Intelligence_in_Vision-Language_Models"
+  },
+  {
+   "id": "openreview:COGc3MSR7n",
+   "title": "Flex-Forcing: Towards a Unified Autoregressive and Bidirectional Video Diffusion Model",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=COGc3MSR7n"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Flex-Forcing_Towards_a_Unified_Autoregressive_and_Bidirectional_Video_Diffusion_Model"
+  },
+  {
+   "id": "openreview:DyA4KHj1wy",
+   "title": "Universal Redundancies in Time Series Foundation Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=DyA4KHj1wy"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.44).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Universal_Redundancies_in_Time_Series_Foundation_Models"
+  },
+  {
+   "id": "openreview:EeuLO2BjFN",
+   "title": "Maximum Likelihood Reinforcement Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=EeuLO2BjFN"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.38).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Maximum_Likelihood_Reinforcement_Learning"
+  },
+  {
+   "id": "openreview:FuvU7PTyED",
+   "title": "DreamDojo: A Real-Time Robot World Model from Large-Scale Human Videos",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=FuvU7PTyED"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/DreamDojo_A_Real-Time_Robot_World_Model_from_Large-Scale_Human_Videos"
+  },
+  {
+   "id": "openreview:G8LVO5easu",
+   "title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "RL"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "icml": "https://icml.cc/virtual/2026/oral/71090",
+    "openreview": "https://openreview.net/forum?id=G8LVO5easu"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best score 0.36)."
+   ],
+   "path": "papers/ICML2026/Video-Based_Optimal_Transport_for_Offline_Preference-Based_RL"
+  },
+  {
+   "id": "openreview:GEzZIUmEqE",
+   "title": "Securing Multimodal AI through Internal Information Decomposition",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=GEzZIUmEqE"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.10).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Securing_Multimodal_AI_through_Internal_Information_Decomposition"
+  },
+  {
+   "id": "openreview:GnqHK8Ww98",
+   "title": "Teaching Models to Teach Themselves: Reasoning at the Edge of Learnability",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=GnqHK8Ww98"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.20).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Teaching_Models_to_Teach_Themselves_Reasoning_at_the_Edge_of_Learnability"
+  },
+  {
+   "id": "openreview:GrIs035ec3",
+   "title": "When Attributes Disagree:  Gradient Conflict in Image Aesthetic Assessment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=GrIs035ec3"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.36).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/When_Attributes_Disagree_Gradient_Conflict_in_Image_Aesthetic_Assessment"
+  },
+  {
+   "id": "openreview:HSuU4xBmAv",
+   "title": "Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=HSuU4xBmAv"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Geometry-Aware_Decoding_with_Wasserstein-Regularized_Truncation_and_Mass_Penalties_for_Lar"
+  },
+  {
+   "id": "openreview:HdsEUNo4C4",
+   "title": "Don't Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=HdsEUNo4C4"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Dont_Reinvent_the_Wheel_Just_Realign_the_Spokes_Resource-Efficient_Federated_Fine-Tuning_v"
+  },
+  {
+   "id": "openreview:Hm8OEDKpiO",
+   "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=Hm8OEDKpiO"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/3ViewSense_Spatial_and_Mental_Perspective_Reasoning_from_Orthographic_Views_in_Vision-Lang"
+  },
+  {
+   "id": "openreview:IMFgiWw4jd",
+   "title": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=IMFgiWw4jd"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Characterizing_Evaluating_and_Optimizing_Complex_Reasoning"
+  },
+  {
+   "id": "openreview:If4X4W2HWx",
+   "title": "MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=If4X4W2HWx"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/MemoryBench_A_Benchmark_for_Memory_and_Continual_Learning_in_LLM_Systems"
+  },
+  {
+   "id": "openreview:ItJEC1Mk0V",
+   "title": "Adaptive Testing for LLM Evaluation: A Psychometric Alternative to Static Benchmarks",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=ItJEC1Mk0V"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Adaptive_Testing_for_LLM_Evaluation_A_Psychometric_Alternative_to_Static_Benchmarks"
+  },
+  {
+   "id": "openreview:KY5Q9V9F5C",
+   "title": "Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=KY5Q9V9F5C"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Towards_Long-Horizon_Interpretability_Efficient_and_Faithful_Multi-Token_Attribution_for_R"
+  },
+  {
+   "id": "openreview:LcswwEzzX7",
+   "title": "OXE-AugE: A Large-Scale Robot Augmentation of OXE for Scaling Cross-Embodiment Policy Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=LcswwEzzX7"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/OXE-AugE_A_Large-Scale_Robot_Augmentation_of_OXE_for_Scaling_Cross-Embodiment_Policy_Learn"
+  },
+  {
+   "id": "openreview:MyorUlHKVc",
+   "title": "Seizure-Semiology-Suite($S^3$): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=MyorUlHKVc"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Seizure-Semiology-Suite_A_Clinically_Multimodal_Dataset_Benchmark_and_Models_for_Seizure_S"
+  },
+  {
+   "id": "openreview:N44P3zrrgO",
+   "title": "Modeling Hierarchical Thinking in Large Reasoning Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=N44P3zrrgO"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.33).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Modeling_Hierarchical_Thinking_in_Large_Reasoning_Models"
+  },
+  {
+   "id": "openreview:NmiiK9yQMM",
+   "title": "Position: VLM Causal Reasoning Benchmarks Should Probe Temporal Understanding, Not Presume It",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=NmiiK9yQMM"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.19).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Position_VLM_Causal_Reasoning_Benchmarks_Should_Probe_Temporal_Understanding_Not_Presume_I"
+  },
+  {
+   "id": "openreview:OC2z7iSQKa",
+   "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Agents"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "icml": "https://icml.cc/virtual/2026/oral/71171",
+    "openreview": "https://openreview.net/forum?id=OC2z7iSQKa"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best score 0.00)."
+   ],
+   "path": "papers/ICML2026/tau2-Bench_-_Evaluating_Conversational_Agents_in_a_Dual-Control_Environment"
+  },
+  {
+   "id": "openreview:OyPE1ganBR",
+   "title": "Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=OyPE1ganBR"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Stable-GFlowNet_Toward_Diverse_and_Robust_LLM_Red-Teaming_via_Contrastive_Trajectory_Balan"
+  },
+  {
+   "id": "openreview:PN7l7mBPDO",
+   "title": "Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with  Disentangled Alignment and Structure-aware Guidance",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=PN7l7mBPDO"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Decoupling_Skeleton_and_Flesh_Efficient_Multimodal_Table_Reasoning_with_Disentangled_Align"
+  },
+  {
+   "id": "openreview:QMf9CBpEIf",
+   "title": "DOUBT: Decoupled Object-level Understanding and Bridging via vMF-based Trustworthiness for Hallucination Detection in MLLMs",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Trustworthiness"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "icml": "https://icml.cc/virtual/2026/oral/71175",
+    "openreview": "https://openreview.net/forum?id=QMf9CBpEIf"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best score 0.00)."
+   ],
+   "path": "papers/ICML2026/DOUBT_-_Trustworthiness_for_Hallucination_Detection_in_MLLMs"
+  },
+  {
+   "id": "openreview:QZO3oby12w",
+   "title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Interpretability"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "icml": "https://icml.cc/virtual/2026/oral/71045",
+    "openreview": "https://openreview.net/forum?id=QZO3oby12w"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best score 0.18)."
+   ],
+   "path": "papers/ICML2026/AI_Engram_-_In_Search_of_Memory_Traces_in_Artificial_Intelligence"
+  },
+  {
+   "id": "openreview:QpjtK65JHO",
+   "title": "HypoSpace: A Diagnostic Benchmark for Set-Valued Hypothesis Generation under Underdetermination and Sublinear Coverage Bounds",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=QpjtK65JHO"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/HypoSpace_A_Diagnostic_Benchmark_for_Set-Valued_Hypothesis_Generation_under_Underdetermina"
+  },
+  {
+   "id": "openreview:SFWWUr9V7c",
+   "title": "Dual-Latent Memory Routing for Vision-Language Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=SFWWUr9V7c"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Dual-Latent_Memory_Routing_for_Vision-Language_Reasoning"
+  },
+  {
+   "id": "openreview:TBaUfO9znF",
+   "title": "On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=TBaUfO9znF"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/On_the_Interplay_of_Pre-Training_Mid-Training_and_RL_on_Reasoning_Language_Models"
+  },
+  {
+   "id": "openreview:VMsumctGvg",
+   "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=VMsumctGvg"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/From_Pixels_to_Tokens_A_Systematic_Study_of_Latent_Action_Supervision_for_Vision-Language-"
+  },
+  {
+   "id": "openreview:ViQO8FlRFR",
+   "title": "World-Model Inspired Emotion-aware Token Refinement for Training-Free Multimodal Emotion Recognition",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=ViQO8FlRFR"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/World-Model_Inspired_Emotion-aware_Token_Refinement_for_Training-Free_Multimodal_Emotion_R"
+  },
+  {
+   "id": "openreview:W34UyCRQel",
+   "title": "TG-RAG: A Retrieval-Augmented Framework for Reasoning Guidance in Specialized Domains",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=W34UyCRQel"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/TG-RAG_A_Retrieval-Augmented_Framework_for_Reasoning_Guidance_in_Specialized_Domains"
+  },
+  {
+   "id": "openreview:WNqIX3IFZU",
+   "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=WNqIX3IFZU"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.14).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/CausalGame_Benchmarking_Causal_Thinking_of_LLM_Agents_in_Games"
+  },
+  {
+   "id": "openreview:Wm3XgP6xQ8",
+   "title": "Information-Theoretic Disentangled Latent Modeling with Conditional Diffusion for Incomplete Multi-View Clustering",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=Wm3XgP6xQ8"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.42).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Information-Theoretic_Disentangled_Latent_Modeling_with_Conditional_Diffusion_for_Incomple"
+  },
+  {
+   "id": "openreview:XBUHoiAGDE",
+   "title": "Diffract: Spectral View of LLM Domain Adaptation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=XBUHoiAGDE"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.29).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Diffract_Spectral_View_of_LLM_Domain_Adaptation"
+  },
+  {
+   "id": "openreview:Z7wI0sor6i",
+   "title": "Training Diffusion Language Models for Black-Box Optimization",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=Z7wI0sor6i"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.36).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Training_Diffusion_Language_Models_for_Black-Box_Optimization"
+  },
+  {
+   "id": "openreview:ZEWN40uNEh",
+   "title": "FedPissa: Towards Federated Personalized Adaptation of Foundation Models via LoRA Subspace Mapping",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=ZEWN40uNEh"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.23).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/FedPissa_Towards_Federated_Personalized_Adaptation_of_Foundation_Models_via_LoRA_Subspace_"
+  },
+  {
+   "id": "openreview:aGaBFE9pta",
+   "title": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=aGaBFE9pta"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Is_Your_LLM_Overcharging_You_Tokenization_Transparency_and_Incentives"
+  },
+  {
+   "id": "openreview:aKY52fnzgc",
+   "title": "ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=aKY52fnzgc"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.28).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/ReQAT_Achieving_Full-Precision_Reasoning_Accuracy_with_4-bit_Floating-Point_Quantization-A"
+  },
+  {
+   "id": "openreview:aNgkaEagBG",
+   "title": "Prototype-guided Bilateral Alignment Multimodal Federated Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=aNgkaEagBG"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Prototype-guided_Bilateral_Alignment_Multimodal_Federated_Learning"
+  },
+  {
+   "id": "openreview:bQkKVGuHZA",
+   "title": "UniMapping: Unified SLAM Framework for Map-Centric Embodied Perception",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=bQkKVGuHZA"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.17).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/UniMapping_Unified_SLAM_Framework_for_Map-Centric_Embodied_Perception"
+  },
+  {
+   "id": "openreview:coHiGZOFtS",
+   "title": "VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=coHiGZOFtS"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/VenusBench-Mobile_A_Challenging_and_User-Centric_Benchmark_for_Mobile_GUI_Agents_with_Capa"
+  },
+  {
+   "id": "openreview:dQA4Gjt4KU",
+   "title": "Tilt Matching for Scalable Sampling and Fine-Tuning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=dQA4Gjt4KU"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Tilt_Matching_for_Scalable_Sampling_and_Fine-Tuning"
+  },
+  {
+   "id": "openreview:dfN4HMZbc9",
+   "title": "When to Trust the Cheap Check: Weak and Strong Verification for Reasoning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=dfN4HMZbc9"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/When_to_Trust_the_Cheap_Check_Weak_and_Strong_Verification_for_Reasoning"
+  },
+  {
+   "id": "openreview:dy2HwmOvFX",
+   "title": "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=dy2HwmOvFX"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Position_The_Alignment_Community_is_Unintentionally_Building_a_Censors_Toolkit"
+  },
+  {
+   "id": "openreview:ePFvXPdvhM",
+   "title": "PACT: Self-Evolving Physical Safety Alignment for Diffusion Policies in Embodied Manipulation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=ePFvXPdvhM"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.14).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/PACT_Self-Evolving_Physical_Safety_Alignment_for_Diffusion_Policies_in_Embodied_Manipulati"
+  },
+  {
+   "id": "openreview:fDMizWsNoG",
+   "title": "Symmetry Reveals the In-Context Classifier: Transformers Implement Mean-Shift Dynamics",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=fDMizWsNoG"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.17).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Symmetry_Reveals_the_In-Context_Classifier_Transformers_Implement_Mean-Shift_Dynamics"
+  },
+  {
+   "id": "openreview:ff4b0ELdU0",
+   "title": "Hista and Numca: Estimate State Value Effectively for Large Language Model Reinforcement Learning",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=ff4b0ELdU0"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Hista_and_Numca_Estimate_State_Value_Effectively_for_Large_Language_Model_Reinforcement_Le"
+  },
+  {
+   "id": "openreview:fhPu6dCiwt",
+   "title": "Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=fhPu6dCiwt"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Dissecting_Multimodal_In-Context_Learning_Modality_Asymmetries_and_Circuit_Dynamics_in_mod"
+  },
+  {
+   "id": "openreview:genVnYBAV7",
+   "title": "A Regret Minimization Framework on Preference Learning  in Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=genVnYBAV7"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/A_Regret_Minimization_Framework_on_Preference_Learning_in_Large_Language_Models"
+  },
+  {
+   "id": "openreview:giNBsVVFGt",
+   "title": "PRISM: Demystifying Retention and Interaction in Mid-Training",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=giNBsVVFGt"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/PRISM_Demystifying_Retention_and_Interaction_in_Mid-Training"
+  },
+  {
+   "id": "openreview:gnLZWOubWa",
+   "title": "Evaluating Robustness of Reasoning Models on Parameterized Logical Problems",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=gnLZWOubWa"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.20).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Evaluating_Robustness_of_Reasoning_Models_on_Parameterized_Logical_Problems"
+  },
+  {
+   "id": "openreview:gz7hVnrRWq",
+   "title": "Advancing LLM Reasoning with Natural Language and Numerical Feedback",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=gz7hVnrRWq"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Advancing_LLM_Reasoning_with_Natural_Language_and_Numerical_Feedback"
+  },
+  {
+   "id": "openreview:hCAEcqig2C",
+   "title": "Learning Randomized Reductions",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=hCAEcqig2C"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.22).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Learning_Randomized_Reductions"
+  },
+  {
+   "id": "openreview:hq2MPYXAko",
+   "title": "Demystifying Entropy Control in LLM RL Training: Theoretical Analysis and Dynamic Scheduling",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=hq2MPYXAko"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Demystifying_Entropy_Control_in_LLM_RL_Training_Theoretical_Analysis_and_Dynamic_Schedulin"
+  },
+  {
+   "id": "openreview:jdbQzlnYll",
+   "title": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Causality"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "icml": "https://icml.cc/virtual/2026/oral/71123",
+    "openreview": "https://openreview.net/forum?id=jdbQzlnYll"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best score 0.00)."
+   ],
+   "path": "papers/ICML2026/Recursive_Decomposition_for_Causal_Structure_Learning_with_Latent_Variables"
+  },
+  {
+   "id": "openreview:jfOhTGs5G5",
+   "title": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=jfOhTGs5G5"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Towards_High-Fidelity_CAD_Generation_via_LLM-Driven_Program_Generation_and_Text-Based_B-Re"
+  },
+  {
+   "id": "openreview:jqLPUccarO",
+   "title": "Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=jqLPUccarO"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.20).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Decision_Transformers_As_Zero-Shot_Learners_via_Text-Behavior_Alignment"
+  },
+  {
+   "id": "openreview:kNb6NNhKgE",
+   "title": "Disentangling Geometry, Performance, and Training in Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=kNb6NNhKgE"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Disentangling_Geometry_Performance_and_Training_in_Language_Models"
+  },
+  {
+   "id": "openreview:kpgURPRMGf",
+   "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=kpgURPRMGf"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.54).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/The_Flexibility_Trap_Rethinking_the_Value_of_Arbitrary_Order_in_Diffusion_Language_Models"
+  },
+  {
+   "id": "openreview:lJpXXwhRRF",
+   "title": "VisionWebDev: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=lJpXXwhRRF"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/VisionWebDev_A_Hierarchical_Benchmark_for_Visual_Website_Development_with_Agent_Verificati"
+  },
+  {
+   "id": "openreview:lcLxGrk5N9",
+   "title": "OPUS: Towards Efficient and Principled Data Selection in Large Language Model Pre-training in Every Iteration",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=lcLxGrk5N9"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/OPUS_Towards_Efficient_and_Principled_Data_Selection_in_Large_Language_Model_Pre-training_"
+  },
+  {
+   "id": "openreview:mTMA9yvsnx",
+   "title": "Don't Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=mTMA9yvsnx"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.27).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Dont_Force_the_Fit_Bounded_Log-Likelihood_Loss_for_Enhanced_Reasoning_in_Large_Language_Mo"
+  },
+  {
+   "id": "openreview:ncRRCG4BfP",
+   "title": "WestWorld: A Knowledge-Encoded Scalable Trajectory World Model for Diverse Robotic Systems",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=ncRRCG4BfP"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/WestWorld_A_Knowledge-Encoded_Scalable_Trajectory_World_Model_for_Diverse_Robotic_Systems"
+  },
+  {
+   "id": "openreview:oTv2bKG5Qg",
+   "title": "On the Limits of LLM Adaptability: Impact of LLM Pre-Training on Annotation Task Performance",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=oTv2bKG5Qg"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.15).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/On_the_Limits_of_LLM_Adaptability_Impact_of_LLM_Pre-Training_on_Annotation_Task_Performanc"
+  },
+  {
+   "id": "openreview:oZWE7mSqlk",
+   "title": "Wait, Wait, Wait... Why Do Reasoning Models Loop?",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=oZWE7mSqlk"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.20).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Wait_Wait_Wait_Why_Do_Reasoning_Models_Loop"
+  },
+  {
+   "id": "openreview:pZNo1YWT5x",
+   "title": "Balancing Understanding and Generation in Discrete Diffusion Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=pZNo1YWT5x"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Balancing_Understanding_and_Generation_in_Discrete_Diffusion_Models"
+  },
+  {
+   "id": "openreview:qI2eHwfNfh",
+   "title": "Joint-Space Empowerment as a Theory of Dexterous Motor Coordination",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=qI2eHwfNfh"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.05).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Joint-Space_Empowerment_as_a_Theory_of_Dexterous_Motor_Coordination"
+  },
+  {
+   "id": "openreview:rLFIOikFR2",
+   "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=rLFIOikFR2"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.22).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Sycophancy_Towards_Researchers_Drives_Performative_Misalignment"
+  },
+  {
+   "id": "openreview:sEYoG3tAXN",
+   "title": "Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=sEYoG3tAXN"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Any-Order_GPT_as_Masked_Diffusion_Model_Decoupling_Formulation_and_Architecture"
+  },
+  {
+   "id": "openreview:syG9I9ofd8",
+   "title": "Latent Collaboration in Multi-Agent Systems",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=syG9I9ofd8"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Latent_Collaboration_in_Multi-Agent_Systems"
+  },
+  {
+   "id": "openreview:txdOohIkYJ",
+   "title": "DecodeShare: Tracing the Shared Pathways of LLM Decode-Time Decisions",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=txdOohIkYJ"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.07).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/DecodeShare_Tracing_the_Shared_Pathways_of_LLM_Decode-Time_Decisions"
+  },
+  {
+   "id": "openreview:vPGmYeL1rG",
+   "title": "DroneDINO: Towards Heterogeneous Routed Mixture of Experts for Drone-based Unified Object Detection",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=vPGmYeL1rG"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.14).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/DroneDINO_Towards_Heterogeneous_Routed_Mixture_of_Experts_for_Drone-based_Unified_Object_D"
+  },
+  {
+   "id": "openreview:vTJmIhNvC3",
+   "title": "Security–Fidelity Tradeoffs: No Universal Defense Against Prompt Injection",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=vTJmIhNvC3"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.31).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/SecurityFidelity_Tradeoffs_No_Universal_Defense_Against_Prompt_Injection"
+  },
+  {
+   "id": "openreview:vTp9JToZl9",
+   "title": "SplAttN: Bridging 2D and 3D with Gaussian Soft Splatting and Attention for Point Cloud Completion",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=vTp9JToZl9"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/SplAttN_Bridging_2D_and_3D_with_Gaussian_Soft_Splatting_and_Attention_for_Point_Cloud_Comp"
+  },
+  {
+   "id": "openreview:vd8HzoFZ7v",
+   "title": "Information Flow Reveals When to Trust Language Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=vd8HzoFZ7v"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.25).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Information_Flow_Reveals_When_to_Trust_Language_Models"
+  },
+  {
+   "id": "openreview:wsA8LgHU5U",
+   "title": "Learning to Theorize the World from Observation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "icml": "https://icml.cc/virtual/2026/oral/71176",
+    "openreview": "https://openreview.net/forum?id=wsA8LgHU5U"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best score 0.00)."
+   ],
+   "path": "papers/ICML2026/Learning_to_Theorize_the_World_from_Observation"
+  },
+  {
+   "id": "openreview:xAKrRYm6pc",
+   "title": "Towards Unified Multimodal Pretraining",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Multimodal"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=xAKrRYm6pc"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.50).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Towards_Unified_Multimodal_Pretraining"
+  },
+  {
+   "id": "openreview:xBkLTpOu2V",
+   "title": "EgoTactile: Learning Grasp Pressure for Everyday Objects from Egocentric Video",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=xBkLTpOu2V"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.18).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/EgoTactile_Learning_Grasp_Pressure_for_Everyday_Objects_from_Egocentric_Video"
+  },
+  {
+   "id": "openreview:yIubI9l3IT",
+   "title": "Modular Pretraining Enables Access Control",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=yIubI9l3IT"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.10).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Modular_Pretraining_Enables_Access_Control"
+  },
+  {
+   "id": "openreview:zRMK32N6t6",
+   "title": "Stop When Further Reasoning Won’t Help: Attention-State Adaptive Generation in Reasoning Models",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=zRMK32N6t6"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.19).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Stop_When_Further_Reasoning_Wont_Help_Attention-State_Adaptive_Generation_in_Reasoning_Mod"
+  },
+  {
+   "id": "openreview:zqjKnzyRo4",
+   "title": "MSP: Probabilistically Consistent Multi-Scale Action Generation",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {
+    "openreview": "https://openreview.net/forum?id=zqjKnzyRo4"
+   },
+   "notes": [
+    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.22).",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/MSP_Probabilistically_Consistent_Multi-Scale_Action_Generation"
+  },
+  {
+   "id": "slug:Benchmarking_at_the_Edge_of_Comprehension",
+   "title": "Benchmarking at the Edge of Comprehension",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "Agents"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {},
+   "notes": [
+    "No public arXiv preprint found as of 2026-06-02.",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/Benchmarking_at_the_Edge_of_Comprehension"
+  },
+  {
+   "id": "slug:TG-RAG_-_Retrieval-Augmented_Reasoning_Guidance_in_Specialized_Domains",
+   "title": "TG-RAG - Retrieval-Augmented Reasoning Guidance in Specialized Domains",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "oral",
+   "domains": [
+    "LLM"
+   ],
+   "orgs": [],
+   "collections": [],
+   "tags": [],
+   "pdf_available": false,
+   "links": {},
+   "notes": [
+    "No public arXiv preprint found as of 2026-06-02.",
+    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
+   ],
+   "path": "papers/ICML2026/TG-RAG_-_Retrieval-Augmented_Reasoning_Guidance_in_Specialized_Domains"
+  }
+ ]
+}

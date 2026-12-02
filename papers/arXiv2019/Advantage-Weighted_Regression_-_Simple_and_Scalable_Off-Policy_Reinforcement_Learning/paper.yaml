@@ -1,0 +1,13 @@
+id: arxiv:1910.00177
+title: 'Advantage-Weighted Regression: Simple and Scalable Off-Policy Reinforcement Learning'
+venue: arXiv
+year: 2019
+domains: [RL]
+collections: [VLA_RL]
+links:
+  arxiv: https://arxiv.org/abs/1910.00177
+  pdf: https://arxiv.org/pdf/1910.00177
+  project: https://xbpeng.github.io/projects/AWR/index.html
+  code: https://github.com/xbpeng/awr
+notes:
+  - 'venue: arXiv preprint, Oct 2019 (Peng, Kumar, Zhang, Levine)'

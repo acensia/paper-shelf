@@ -1,0 +1,9 @@
+id: arxiv:2508.19958
+title: 'Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation (introduces L-CALVIN)'
+venue: arXiv
+year: 2025
+domains: [LongHorizon, VLA]
+tags: [benchmark]
+links:
+  arxiv: https://arxiv.org/abs/2508.19958
+  pdf: https://arxiv.org/pdf/2508.19958
