@@ -1,10 +1,12 @@
-# long-horizon-papers
+# LongHorizon — long-horizon task papers
 
 A curated collection of papers on **long-horizon tasks**, spanning LLM agents,
 vision-language models (VLM), and vision-language-action models (VLA).
 Focus is on 2026 work, plus key 2025 foundations on the VLA side.
-Used as a submodule of [paper-shelf](https://github.com/acensia/paper-shelf);
-follows the same conventions (one folder per paper, `source.txt` metadata, PDFs gitignored).
+Originally the separate `long-horizon-papers` repo, now merged into paper-shelf with its history.
+This folder links every paper tagged `LongHorizon`; the papers live under `papers/<Venue><Year>/`.
+The former `LLM/`, `VLM/` and `VLA/` sub-folders are now the `LLM`, `VLM` and `VLA` domains, and the
+VLA sub-themes became tags (`memory`, `hierarchical`, `recovery`, `benchmark`) or the `WM` domain.
 
 ## LLM — long-horizon agents
 
@@ -118,7 +120,7 @@ See also Foresight (WorldModel/), which does failure *detection* from world-mode
   — learned keyframe evidence, native-encoder compression, selective state spaces. μVLA is the
   useful control: how much of this does plain recurrence already give you?
 - **Recovery is the new front.** Through ~May 2026 the field answered "don't fail." Since June it
-  has started answering "notice you failed, then fix it" — see `Recovery/` and Foresight. The
+  has started answering "notice you failed, then fix it" — see the `recovery`-tagged papers and Foresight. The
   handoff-failure diagnosis paper argues the damage concentrates at *skill boundaries*, which is
   exactly the seam hierarchical VLAs create.
 - **World-model foresight took a hit**: "Imagined Rollouts are Kinematic, Not Dynamic" (Jul 2026)
@@ -128,4 +130,4 @@ See also Foresight (WorldModel/), which does failure *detection* from world-mode
 
 52 papers total · 51 with PDFs · 1 withdrawn (KLong).
 
-PDFs are gitignored (same policy as paper-shelf); re-download via the `PDF:` link in each `source.txt`.
+PDFs are gitignored; re-download via `links.pdf` in each paper's `paper.yaml`.

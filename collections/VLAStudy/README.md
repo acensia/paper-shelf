@@ -12,5 +12,6 @@ but excluded from Git.
 
 ## Layout
 
-Each paper directory contains a `source.txt` file with canonical links and may
-contain local review notes. The source PDF can be restored from the `PDF:` URL.
+This folder links every paper with `collections: [VLAStudy]`. Each paper lives in
+`papers/<Venue><Year>/` with a `paper.yaml` (canonical links) and may contain local
+review notes. The PDF can be restored from `links.pdf`.

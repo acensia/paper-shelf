@@ -4,7 +4,7 @@ Papers where **NVIDIA** is the lead affiliation, weighted toward the shelf's exi
 robotics, embodied AI, and foundation models. Affiliations were checked per paper — not assumed
 from the model name.
 
-Same conventions as the rest of the shelf: one folder per paper, `source.txt` metadata, PDFs gitignored.
+This folder links every paper with `orgs: [NVIDIA]`; the papers live in `papers/<Venue><Year>/` with a `paper.yaml`.
 
 ## The three stacks
 
@@ -61,6 +61,6 @@ Sorted newest-first.
 only) and VoxPoser (Stanford-led, not NVIDIA).
 
 **Elsewhere on the shelf:** GR00T N1 is also a landmark VLA; the broader VLA lineage lives in
-[`VLA/`](../VLA).
+[`domains/VLA/`](../../domains/VLA).
 
-PDFs are gitignored (same policy as the rest of paper-shelf); re-download via the `PDF:` link in each `source.txt`.
+PDFs are gitignored; re-download via `links.pdf` in each paper's `paper.yaml`.

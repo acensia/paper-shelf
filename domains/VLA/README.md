@@ -4,11 +4,12 @@ The canonical line of work on **vision-language-action models**: policies that t
 language instruction and emit robot actions. This is the *foundations* shelf — the papers that
 defined the field and the open baselines everyone benchmarks against.
 
-For long-horizon-specific VLA work (memory, hierarchical planners, world-model subgoals), see the
-[`LongHorizon/VLA/`](../LongHorizon) submodule instead. For NVIDIA's embodied stack (GR00T, Cosmos,
-Eureka), see [`NVIDIA/`](../NVIDIA).
+For long-horizon-specific VLA work (memory, hierarchical planners, world-model subgoals), see
+[`domains/LongHorizon/`](../LongHorizon). For NVIDIA's embodied stack (GR00T, Cosmos, Eureka), see
+[`orgs/NVIDIA/`](../../orgs/NVIDIA).
 
-Same conventions as the rest of the shelf: one folder per paper, `source.txt` metadata, PDFs gitignored.
+This folder links every paper tagged `VLA`, including the long-horizon VLA work; the annotated
+table below covers the foundations subset. Papers live in `papers/<Venue><Year>/` with a `paper.yaml`.
 
 ## The lineage
 
@@ -64,7 +65,7 @@ Sorted newest-first.
 
 19 papers · all with PDFs.
 
-**Elsewhere on the shelf:** *GR00T N1*, NVIDIA's open humanoid VLA foundation model, is filed under
-[`NVIDIA/`](../NVIDIA) rather than duplicated here.
+**Also linked here:** *GR00T N1*, NVIDIA's open humanoid VLA foundation model, annotated in
+[`orgs/NVIDIA/`](../../orgs/NVIDIA).
 
-PDFs are gitignored (same policy as the rest of paper-shelf); re-download via the `PDF:` link in each `source.txt`.
+PDFs are gitignored; re-download via `links.pdf` in each paper's `paper.yaml`.

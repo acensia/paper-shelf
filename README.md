@@ -1,95 +1,102 @@
 # paper-shelf
 
-A personal shelf of machine-learning research papers, organized by venue and topic.
-Each paper gets its own folder holding the source PDF and a small metadata file.
+A personal shelf of machine-learning research papers. Every paper has exactly one home, filed by
+**venue and year**. Topic, organization and study-set folders are symlink views onto those homes,
+generated from each paper's metadata.
 
-Two kinds of shelf:
+The shelf is also the data source for [paper-map](https://github.com/acensia/paper-map), which reads
+`index.json`.
 
-- **Venue collections** — a curated selection from **ICML 2026** (Seoul, July 6–11, 2026).
-- **Theme collections** — papers grouped by topic rather than venue: **VLA** (vision-language-action
-  foundations), **NVIDIA** (papers led by NVIDIA), and **long-horizon tasks** (LLM / VLM / VLA),
-  the last kept as a git submodule at [`LongHorizon/`](https://github.com/acensia/long-horizon-papers).
-
-## Repository structure
+## Layout
 
 ```
 .
-├── README.md            ← you are here (repo structure & conventions)
-├── .gitignore           ← excludes PDFs and .DS_Store
-├── VLA/                 ← theme: VLA foundations (RT-1/RT-2, OpenVLA, Octo, π₀, …)
-│   ├── README.md        ← annotated index, sorted newest-first
-│   └── <Paper_Title>/   (per-paper layout as below)
-├── NVIDIA/              ← theme: NVIDIA-led papers (GR00T, Cosmos, Eureka, …)
-│   ├── README.md
-│   └── <Paper_Title>/
-├── LongHorizon/         ← theme (git submodule): long-horizon task papers
-│   ├── README.md
-│   ├── LLM/ · VLM/ · VLA/
+├── papers/                          ← the real paper folders, by venue + year
+│   ├── ICML2026/
+│   │   ├── README.md · report.md    ← venue notes
 │   │   └── <Paper_Title>/
-├── VLAStudy/            ← git submodule: focused VLA model studies
-│   └── <Paper_Title>/   ← source metadata and local review materials
-└── ICML2026/            ← venue
-    ├── README.md        ← curated content index (papers + abstracts)
-    ├── report.md        ← long-form notes / write-up
-    ├── <Category>/
-    │   └── <Paper_Title>/
-    │       ├── <Paper_Title>__arXiv-<id>.pdf   (not tracked — see below)
-    │       └── source.txt                       (title, venue, arXiv + OpenReview links)
-    └── Spotlights/
-        └── <Category>/
-            └── <Paper_Title>/ ...
+│   │       ├── paper.yaml
+│   │       └── <Paper_Title>__arXiv-<id>.pdf   (gitignored)
+│   ├── CoRL2024/ · RSS2025/ · ICRA2025/ · RAL2025/ · …
+│   └── arXiv2026/ · arXiv2025/ · …  ← preprints, moved once accepted
+├── domains/<Topic>/                 ← symlinks: VLA, RL, WM, LLM, VLM, Robotics, LongHorizon, …
+├── orgs/<Org>/                      ← symlinks: NVIDIA
+├── collections/<Set>/               ← symlinks + study material: VLA_RL, VLAStudy
+├── index.json                       ← generated catalogue (read by paper-map)
+└── scripts/shelf.py                 ← add · move · link · index · check
 ```
 
-### Conventions
+The symlinks in `domains/`, `orgs/` and `collections/`, and `index.json`, are **generated** — don't
+edit them by hand. `README.md` files and other regular files in those folders (annotated indexes,
+slides) are hand-written and left alone by the tooling.
 
-- **One folder per paper**, named after the paper title (spaces → `_`).
-- Each paper folder contains:
-  - `<title>__arXiv-<id>.pdf` — the author preprint (when available).
-  - `source.txt` — title, venue/track, and links (arXiv, OpenReview).
-  - `NO_PDF_AVAILABLE.txt` — placeholder when no preprint exists yet, in place of the PDF.
-- **Orals / top categories** live directly under `ICML2026/<Category>/`.
-- **Spotlights** are grouped under `ICML2026/Spotlights/<Category>/`.
-- **Theme collections** are flat — paper folders sit directly under the theme (`VLA/<Paper_Title>/`).
-  A theme only subdivides into categories once it's big enough to need them, as `LongHorizon/` does.
-- Each theme's `README.md` is its annotated index, sorted newest-first.
-- A paper is filed in **one** theme, not duplicated; cross-references go in the theme READMEs.
+## paper.yaml
 
-## Theme contents
+```yaml
+id: arxiv:2406.09246
+title: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+venue: CoRL
+year: 2024
+domains: [VLA]
+links:
+  arxiv: https://arxiv.org/abs/2406.09246
+  pdf: https://arxiv.org/pdf/2406.09246
+```
 
-| Theme | Scope | Papers |
-|-------|-------|-------:|
-| [`VLA/`](VLA) | VLA foundations — RT-1/RT-2, Open X-Embodiment, OpenVLA, Octo, π₀, Gemini Robotics | 19 |
-| [`NVIDIA/`](NVIDIA) | NVIDIA-led work — GR00T, Cosmos, Eureka, MimicGen, Isaac Lab, Megatron-LM | 18 |
-| [`LongHorizon/`](https://github.com/acensia/long-horizon-papers) | Long-horizon tasks across LLM / VLM / VLA (submodule) | 36 |
+| Field | Required | Meaning |
+|---|---|---|
+| `id` | yes | Stable key that survives moves: `arxiv:<id>`, else `openreview:<id>`, else `slug:<folder>` |
+| `title` | yes | Full paper title |
+| `venue`, `year` | yes | `ICML`, `CoRL`, `RSS`, `ICRA`, `ICLR`, `CVPR`, `RA-L`, … or `arXiv`. Must match the folder (`papers/CoRL2024/`) |
+| `track` | | `oral`, `spotlight` or `poster` |
+| `domains` | | Topics → `domains/<name>/` |
+| `orgs` | | Lead organizations → `orgs/<name>/` |
+| `collections` | | Study sets / reading lists → `collections/<name>/` |
+| `tags` | | Finer labels (e.g. `memory`, `hierarchical`); no folders, but paper-map shows them |
+| `pdf_available` | | `false` when no public preprint exists yet |
+| `links` | | `arxiv`, `pdf`, `openreview`, `icml`, `project`, `code`, `blog`, … |
+| `notes` | | Free text, e.g. the original venue line when it carried extra detail |
 
-## ICML 2026 contents
+## Everyday use
 
-| Track | Category | Papers |
-|-------|----------|-------:|
-| Orals | LLM_Reasoning | 9 |
-| Orals | Multimodal_Vision | 5 |
-| Orals | Agents_Benchmarks | 4 |
-| Orals | Robotics | 3 |
-| Orals | Causality | 1 |
-| Orals | Interpretability_Memory | 1 |
-| Orals | Reinforcement_Learning | 1 |
-| Orals | Spatial_3D_Vision | 1 |
-| Orals | Theory_World_Modeling | 1 |
-| Orals | Trustworthiness_Hallucination | 1 |
-| Spotlights | LLM_Reasoning | 127 |
-| Spotlights | Multimodal_Vision | 41 |
-| Spotlights | Robotics | 20 |
+```sh
+pip install pyyaml                                          # the only dependency
 
-~215 papers total · 102 with PDFs · 113 awaiting preprints.
+python3 scripts/shelf.py add 2501.01234 --domains VLA --pdf # new preprint: title from arXiv, year from the id
+python3 scripts/shelf.py add 2501.01234 --venue CoRL --year 2025 --domains VLA   # already accepted
+python3 scripts/shelf.py move 2501.01234 CoRL 2025 --track oral                 # preprint got accepted
 
-See [`ICML2026/README.md`](ICML2026/README.md) for the full annotated index with abstracts.
+python3 scripts/shelf.py link     # after editing domains/orgs/collections in a paper.yaml by hand
+python3 scripts/shelf.py index    # after editing any paper.yaml by hand
+python3 scripts/shelf.py check    # validate everything; also runs in CI on every push and PR
+```
 
-## A note on PDFs
+`add` and `move` refresh the links and `index.json` themselves; commit everything they change.
+`move` keeps the folder name, uses `git mv`, and the gitignored PDF travels with the folder.
 
-PDFs are **gitignored** and not stored in this repo — roughly 1.2 GB if you download everything
-(~700 MB for the ICML 2026 set, 521 MB across the 37 files in `VLA/` and `NVIDIA/`). They are
-author arXiv preprints, re-downloadable from the links in each `source.txt`. Only the
-text content (notes, metadata, indexes) is version-controlled.
+## Conventions
 
-This may migrate to [Git LFS](https://git-lfs.com/) later. To do so: install `git lfs`,
-run `git lfs track "*.pdf"`, remove the `*.pdf` line from `.gitignore`, and commit.
+- **One folder per paper**, named after the title (`: ` → `_-_`, spaces → `_`). Folder names are
+  unique across the shelf, because every view is flat.
+- **One home per paper.** To show a paper in more places, add a domain/org/collection — never copy it.
+- **ICML Orals and Spotlights** share the venue folder; the track lives in `paper.yaml`. ICML's
+  topic categories (LLM_Reasoning, Robotics, …) became domains.
+- **Annotated indexes** live next to their links: `domains/VLA/README.md`, `orgs/NVIDIA/README.md`,
+  `papers/ICML2026/README.md`, …
+- **Symlinks** work on Linux, macOS and WSL. A native Windows clone needs Developer Mode and
+  `git config core.symlinks true`.
+
+## PDFs
+
+PDFs are **gitignored** — about 1.2 GB if everything is downloaded. They are author preprints,
+re-downloadable from `links.pdf` in each `paper.yaml` (or fetched by `shelf.py add --pdf`). This may
+move to [Git LFS](https://git-lfs.com/) later: `git lfs track "*.pdf"`, drop `*.pdf` from
+`.gitignore`, commit.
+
+## History
+
+- `LongHorizon` ([long-horizon-papers](https://github.com/acensia/long-horizon-papers)) and
+  `VLAStudy` ([vla-study](https://github.com/acensia/vla-study)) were submodules until Dec 2026, when
+  they were merged in with full history (`git subtree`).
+- The venue layout was produced by a one-off script, `scripts/migrate_layout.py`, kept in commit
+  `95d08c6` and removed afterwards.
