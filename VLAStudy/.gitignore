@@ -1,0 +1,5 @@
+# Paper PDFs are reproducible downloads and are not version-controlled.
+*.pdf
+
+# macOS
+.DS_Store
