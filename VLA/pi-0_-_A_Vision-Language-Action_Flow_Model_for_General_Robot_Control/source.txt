@@ -1,0 +1,4 @@
+pi-0: A Vision-Language-Action Flow Model for General Robot Control
+arXiv preprint (Oct 2024)
+arXiv: https://arxiv.org/abs/2410.24164
+PDF: https://arxiv.org/pdf/2410.24164

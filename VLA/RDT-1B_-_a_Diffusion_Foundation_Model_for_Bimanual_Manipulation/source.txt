@@ -1,0 +1,4 @@
+RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation
+ICLR 2025
+arXiv: https://arxiv.org/abs/2410.07864
+PDF: https://arxiv.org/pdf/2410.07864

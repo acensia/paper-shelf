@@ -1,0 +1,4 @@
+World Simulation with Video Foundation Models for Physical AI (Cosmos-Predict2.5)
+arXiv preprint (Nov 2025)
+arXiv: https://arxiv.org/abs/2511.00062
+PDF: https://arxiv.org/pdf/2511.00062

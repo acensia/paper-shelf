@@ -1,0 +1,4 @@
+pi-0.5: a Vision-Language-Action Model with Open-World Generalization
+arXiv preprint (Apr 2025)
+arXiv: https://arxiv.org/abs/2504.16054
+PDF: https://arxiv.org/pdf/2504.16054

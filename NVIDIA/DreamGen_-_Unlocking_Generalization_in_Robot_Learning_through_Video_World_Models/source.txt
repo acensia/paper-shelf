@@ -1,0 +1,4 @@
+DreamGen: Unlocking Generalization in Robot Learning through Video World Models
+arXiv preprint (May 2025)
+arXiv: https://arxiv.org/abs/2505.12705
+PDF: https://arxiv.org/pdf/2505.12705

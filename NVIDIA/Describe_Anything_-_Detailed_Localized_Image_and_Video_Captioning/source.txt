@@ -1,0 +1,4 @@
+Describe Anything: Detailed Localized Image and Video Captioning
+arXiv preprint (Apr 2025)
+arXiv: https://arxiv.org/abs/2504.16072
+PDF: https://arxiv.org/pdf/2504.16072

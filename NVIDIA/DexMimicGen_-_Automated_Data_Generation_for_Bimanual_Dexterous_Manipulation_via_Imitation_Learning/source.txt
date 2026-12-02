@@ -1,0 +1,4 @@
+DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning
+ICRA 2025
+arXiv: https://arxiv.org/abs/2410.24185
+PDF: https://arxiv.org/pdf/2410.24185

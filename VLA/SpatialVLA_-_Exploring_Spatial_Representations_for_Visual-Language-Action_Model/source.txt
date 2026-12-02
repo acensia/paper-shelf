@@ -1,0 +1,4 @@
+SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model
+RSS 2025
+arXiv: https://arxiv.org/abs/2501.15830
+PDF: https://arxiv.org/pdf/2501.15830

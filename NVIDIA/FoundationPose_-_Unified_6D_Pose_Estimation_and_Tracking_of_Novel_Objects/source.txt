@@ -1,0 +1,4 @@
+FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects
+CVPR 2024
+arXiv: https://arxiv.org/abs/2312.08344
+PDF: https://arxiv.org/pdf/2312.08344

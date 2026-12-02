@@ -1,0 +1,4 @@
+Vision-Language Foundation Models as Effective Robot Imitators (RoboFlamingo)
+ICLR 2024
+arXiv: https://arxiv.org/abs/2311.01378
+PDF: https://arxiv.org/pdf/2311.01378
