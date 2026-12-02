@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2501.09747
   pdf: https://arxiv.org/pdf/2501.09747
+edges:
+  - to: RT-2
+    says: Replaces RT-2-style per-dimension action binning with a DCT frequency-space tokenizer, so autoregressive VLAs can handle high-frequency dexterous control.
+    by: claude

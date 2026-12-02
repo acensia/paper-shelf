@@ -1,8 +1,13 @@
 id: arxiv:2502.19645
 title: 'Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success (OpenVLA-OFT)'
+short: OpenVLA-OFT
 venue: arXiv
 year: 2025
 domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2502.19645
   pdf: https://arxiv.org/pdf/2502.19645
+edges:
+  - to: OpenVLA
+    says: Fine-tunes OpenVLA with parallel decoding, action chunking and L1 regression instead of autoregressive tokens, for 26x higher throughput.
+    by: claude

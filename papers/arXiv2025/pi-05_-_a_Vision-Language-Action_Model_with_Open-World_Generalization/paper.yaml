@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2504.16054
   pdf: https://arxiv.org/pdf/2504.16054
+edges:
+  - to: pi-0
+    says: Extends pi-0 with heterogeneous co-training and high-level subtask prediction to generalize to entirely unseen homes.
+    by: claude

@@ -1,5 +1,6 @@
 id: arxiv:2311.01378
 title: Vision-Language Foundation Models as Effective Robot Imitators (RoboFlamingo)
+short: RoboFlamingo
 venue: ICLR
 year: 2024
 domains: [VLA]

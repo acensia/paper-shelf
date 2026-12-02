@@ -6,3 +6,10 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2406.09246
   pdf: https://arxiv.org/pdf/2406.09246
+edges:
+  - to: RT-2
+    says: Reproduces RT-2's recipe, a pretrained VLM that emits robot actions as text tokens, as an open 7B model.
+    by: claude
+  - to: Open X-Embodiment
+    says: Is trained on robot episodes from the Open X-Embodiment dataset.
+    by: claude

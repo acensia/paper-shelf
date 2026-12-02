@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2411.19650
   pdf: https://arxiv.org/pdf/2411.19650
+edges:
+  - to: Diffusion Policy
+    says: Bolts a dedicated diffusion-transformer action module onto a VLM, the action-decoder pattern that grew out of Diffusion Policy.
+    by: claude

@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2410.24164
   pdf: https://arxiv.org/pdf/2410.24164
+edges:
+  - to: RT-2
+    says: Replaces RT-2's discrete action tokens with a continuous flow-matching action expert on the VLM backbone, reaching 50 Hz dexterous control.
+    by: claude

@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2409.12514
   pdf: https://arxiv.org/pdf/2409.12514
+edges:
+  - to: Diffusion Policy
+    says: Attaches a diffusion policy head to a compact VLM backbone instead of decoding actions as tokens.
+    by: claude

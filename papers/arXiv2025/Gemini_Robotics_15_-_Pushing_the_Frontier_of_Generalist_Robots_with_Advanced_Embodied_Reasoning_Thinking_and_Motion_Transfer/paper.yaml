@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2510.03342
   pdf: https://arxiv.org/pdf/2510.03342
+edges:
+  - to: Gemini Robotics
+    says: Extends Gemini Robotics with motion transfer across embodiments and explicit embodied reasoning before acting.
+    by: claude

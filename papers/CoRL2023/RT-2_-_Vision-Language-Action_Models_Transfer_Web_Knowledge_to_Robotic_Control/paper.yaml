@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2307.15818
   pdf: https://arxiv.org/pdf/2307.15818
+edges:
+  - to: RT-1
+    says: Keeps RT-1's discretized action tokens but generates them from a co-fine-tuned web-scale VLM instead of a from-scratch transformer.
+    by: claude

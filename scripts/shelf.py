@@ -13,11 +13,13 @@ Commands
   link     rebuild the symlink views
   index    regenerate index.json
   check    validate paper.yaml files, views and index.json (exit 1 on problems; used in CI)
+  edge     add a natural-language edge: shelf.py edge OpenVLA RT-2 "Reproduces RT-2's recipe ..."
   move     re-file a paper under another venue/year, e.g. when a preprint is accepted
   add      create a paper folder from an arXiv id
 
-`move` and `add` re-run `link` and `index` themselves. PAPER arguments accept an id
-(arxiv:2406.09246), a bare arXiv id, a folder name, or a path to the folder.
+`edge`, `move` and `add` refresh what they affect themselves. PAPER arguments accept a
+short name (OpenVLA), the title, an id (arxiv:2406.09246), a bare arXiv id, a folder
+name, or a path to the folder.
 """
 from __future__ import annotations
 
@@ -29,6 +31,7 @@ import re
 import subprocess
 import sys
 import unicodedata
+from collections import defaultdict
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
@@ -41,9 +44,12 @@ PAPERS = ROOT / "papers"
 INDEX = ROOT / "index.json"
 VIEWS = ("domains", "orgs", "collections")
 
-FIELDS = ["id", "title", "venue", "year", "track", "domains", "orgs", "collections",
-          "tags", "pdf_available", "links", "notes"]
+FIELDS = ["id", "title", "short", "venue", "year", "track", "domains", "orgs", "collections",
+          "tags", "pdf_available", "links", "edges", "notes"]
 LIST_FIELDS = ("domains", "orgs", "collections", "tags")
+EDGE_FIELDS = ("to", "says", "by")
+MAX_SAYS = 400
+GENERIC_PREFIXES = {"position"}  # "Position: ..." titles keep their full title as the short name
 TRACKS = {"oral", "spotlight", "poster"}
 ID_RE = re.compile(r"^(arxiv:\d{4}\.\d{4,5}|openreview:[\w-]+|slug:[\w.-]+)$")
 NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]*$")
@@ -89,6 +95,12 @@ def dump(data: dict) -> str:
             out += [f"{k}:"] + [f"  - {_scalar(x)}" for x in v]
         elif k == "links":
             out += [f"{k}:"] + [f"  {kk}: {_scalar(vv)}" for kk, vv in v.items()]
+        elif k == "edges":
+            out.append(f"{k}:")
+            for e in v:
+                keys = [kk for kk in EDGE_FIELDS if kk in e]
+                out.append(f"  - {keys[0]}: {_scalar(e[keys[0]])}")
+                out += [f"    {kk}: {_scalar(e[kk])}" for kk in keys[1:]]
         else:
             out.append(f"{k}: {_scalar(v)}")
     text = "\n".join(out) + "\n"
@@ -135,10 +147,83 @@ def validate(p: Paper) -> list[str]:
     notes = d.get("notes", [])
     if not isinstance(notes, list) or not all(isinstance(n, str) for n in notes):
         errs.append(f"{where}: `notes` must be a list of strings")
+    short = d.get("short")
+    if short is not None and (not isinstance(short, str) or not short.strip() or len(short) > 60):
+        errs.append(f"{where}: `short` must be a non-empty name of at most 60 characters")
+    edges = d.get("edges", [])
+    if not isinstance(edges, list):
+        errs.append(f"{where}: `edges` must be a list")
+        edges = []
+    for i, e in enumerate(edges, 1):
+        at = f"{where}: edge {i}"
+        if not isinstance(e, dict):
+            errs.append(f"{at} must be a mapping with `to` and `says`")
+            continue
+        if unknown := sorted(set(e) - set(EDGE_FIELDS)):
+            errs.append(f"{at}: unknown key(s) {unknown}")
+        if not isinstance(e.get("to"), str) or not e["to"].strip():
+            errs.append(f"{at}: `to` must name a paper (short name, folder name or id)")
+        says = e.get("says")
+        if not isinstance(says, str) or not says.strip():
+            errs.append(f"{at}: `says` must be a sentence")
+        elif "\n" in says.strip() or len(says) > MAX_SAYS:
+            errs.append(f"{at}: `says` should be one sentence (one line, at most {MAX_SAYS} characters)")
+        if "by" in e and (not isinstance(e["by"], str) or not NAME_RE.match(e["by"])):
+            errs.append(f"{at}: `by` must be a name such as claude or a GitHub handle")
     if isinstance(d.get("venue"), str) and isinstance(year, int) and p.folder.parent.name != venue_dir(d["venue"], year):
         errs.append(f"{where}: venue/year say {venue_dir(d['venue'], year)}/ but the folder is in "
                     f"{p.folder.parent.name}/ (fix the YAML or use `shelf.py move`)")
     return errs
+
+
+# --------------------------------------------------------------------------- names
+
+def short_name(d: dict) -> str:
+    """Label used in the map and in edges: `short`, else the title before ':' (e.g. OpenVLA)."""
+    if d.get("short"):
+        return d["short"]
+    head, sep, _ = d["title"].partition(":")
+    head = head.strip()
+    if sep and 0 < len(head) <= 40 and head.casefold() not in GENERIC_PREFIXES:
+        return head
+    return d["title"]
+
+
+def _norm(s: str) -> str:
+    return re.sub(r"[\W_]+", "", s.casefold())
+
+
+class Resolver:
+    """Finds a paper from an id, bare arXiv id, folder name, short name or title (case/punctuation-insensitive)."""
+
+    def __init__(self, papers: list[Paper]):
+        self.by_id = {p.data["id"]: p for p in papers}
+        self.keys: dict[str, set[str]] = defaultdict(set)
+        for p in papers:
+            d = p.data
+            for k in (d["id"], p.folder.name, short_name(d), d["title"]):
+                self.keys[_norm(k)].add(d["id"])
+
+    def resolve(self, ref: str) -> tuple[Paper | None, str]:
+        m = ARXIV_ID_RE.match(ref.strip())
+        ids = self.keys.get(_norm(f"arxiv:{m.group(1)}" if m else ref), set())
+        if len(ids) == 1:
+            return self.by_id[next(iter(ids))], ""
+        if not ids:
+            return None, f"no paper matches {ref!r}"
+        return None, f"{ref!r} matches several papers ({', '.join(sorted(ids))}); use the id"
+
+
+def resolved_edges(papers: list[Paper]) -> list[dict]:
+    r = Resolver(papers)
+    out = []
+    for p in sorted(papers, key=lambda p: p.data["id"]):
+        for e in p.data.get("edges") or []:
+            target, _ = r.resolve(e["to"])
+            if target:
+                out.append({"from": p.data["id"], "to": target.data["id"],
+                            "says": " ".join(e["says"].split()), "by": e.get("by")})
+    return out
 
 
 # --------------------------------------------------------------------------- views
@@ -188,14 +273,15 @@ def build_index(papers: list[Paper]) -> str:
     for p in sorted(papers, key=lambda p: p.data["id"]):
         d = p.data
         items.append({
-            "id": d["id"], "title": d["title"], "venue": d["venue"], "year": d["year"],
-            "track": d.get("track"),
+            "id": d["id"], "title": d["title"], "short": short_name(d),
+            "venue": d["venue"], "year": d["year"], "track": d.get("track"),
             **{k: d.get(k) or [] for k in LIST_FIELDS},
             "pdf_available": d.get("pdf_available", True),
             "links": d.get("links") or {}, "notes": d.get("notes") or [],
             "path": p.rel,
         })
-    return json.dumps({"version": 1, "papers": items}, ensure_ascii=False, indent=1) + "\n"
+    return json.dumps({"version": 1, "papers": items, "edges": resolved_edges(papers)},
+                      ensure_ascii=False, indent=1) + "\n"
 
 
 def index(papers: list[Paper], quiet: bool = False) -> None:
@@ -237,9 +323,26 @@ def check() -> int:
             if entry.is_dir() and not entry.is_symlink():
                 errs.append(f"{entry.relative_to(ROOT)}: real folder inside a view; papers belong in papers/")
 
+    resolver, n_edges = Resolver(papers), 0
+    for p in papers:
+        seen: set[tuple[str, str]] = set()
+        for i, e in enumerate(p.data.get("edges") or [], 1):
+            n_edges += 1
+            at = f"{p.rel}/paper.yaml: edge {i}"
+            target, why = resolver.resolve(e["to"])
+            if not target:
+                errs.append(f"{at}: {why}")
+                continue
+            if target is p:
+                errs.append(f"{at}: points at its own paper")
+            key = (target.data["id"], " ".join(e["says"].split()))
+            if key in seen:
+                errs.append(f"{at}: duplicate of an earlier edge")
+            seen.add(key)
+
     if not INDEX.exists() or INDEX.read_text(encoding="utf-8") != build_index(papers):
         errs.append("index.json is out of date (run `shelf.py index`)")
-    return report(errs, f"ok: {len(papers)} papers, {len(want)} view links, index.json up to date")
+    return report(errs, f"ok: {len(papers)} papers, {n_edges} edges, {len(want)} view links, index.json up to date")
 
 
 def report(errs: list[str], ok: str = "") -> int:
@@ -255,14 +358,35 @@ def report(errs: list[str], ok: str = "") -> int:
 # ------------------------------------------------------------------ move / add
 
 def find(papers: list[Paper], ref: str) -> Paper:
-    m = ARXIV_ID_RE.match(ref)
-    wanted_id = f"arxiv:{m.group(1)}" if m else ref
-    path = Path(ref).resolve() if Path(ref).exists() else None
-    hits = [p for p in papers
-            if p.data["id"] == wanted_id or p.folder.name == ref.rstrip("/") or p.folder == path]
-    if len(hits) != 1:
-        sys.exit(f"{'No' if not hits else 'More than one'} paper matches {ref!r}")
-    return hits[0]
+    if Path(ref).is_dir():  # a path to the paper folder
+        path = Path(ref).resolve()
+        if hit := next((p for p in papers if p.folder == path), None):
+            return hit
+    paper, why = Resolver(papers).resolve(ref)
+    if not paper:
+        sys.exit(why[0].upper() + why[1:])
+    return paper
+
+
+def cmd_edge(src_ref: str, dst_ref: str, says: str, by: str | None) -> None:
+    papers = load()
+    resolver = Resolver(papers)
+    src, dst = find(papers, src_ref), find(papers, dst_ref)
+    if src is dst:
+        sys.exit("An edge connects two different papers")
+    says = " ".join(says.split())
+    existing = src.data.get("edges") or []
+    if any(resolver.resolve(e["to"])[0] is dst and " ".join(e["says"].split()) == says for e in existing):
+        sys.exit("That edge already exists")
+    # Store the most readable name that still points at exactly this paper.
+    to = next(c for c in (short_name(dst.data), dst.folder.name, dst.data["id"]) if resolver.resolve(c)[0] is dst)
+    edge = {"to": to, "says": says} | ({"by": by} if by else {})
+    src.data["edges"] = existing + [edge]
+    if errs := validate(src):
+        sys.exit("\n".join(errs))
+    save(src)
+    index(load(), quiet=True)
+    print(f"{short_name(src.data)} -> {short_name(dst.data)}: {says}\n  saved in {src.rel}/paper.yaml; index.json updated")
 
 
 def refresh() -> None:
@@ -372,6 +496,11 @@ def main() -> None:
     sub.add_parser("link", help="rebuild domains/, orgs/, collections/ symlinks")
     sub.add_parser("index", help="regenerate index.json")
     sub.add_parser("check", help="validate everything (CI)")
+    ed = sub.add_parser("edge", help="add an edge: FROM relates to TO as SAYS")
+    ed.add_argument("src", metavar="FROM")
+    ed.add_argument("dst", metavar="TO")
+    ed.add_argument("says", metavar="SAYS", help="one sentence describing the connection")
+    ed.add_argument("--by", help="who wrote it if not you, e.g. claude (shown dashed in paper-map)")
     mv = sub.add_parser("move", help="re-file a paper under another venue/year")
     mv.add_argument("paper")
     mv.add_argument("venue", help="e.g. CoRL, ICML, RA-L, arXiv")
@@ -395,6 +524,8 @@ def main() -> None:
         index(load())
     elif a.cmd == "check":
         sys.exit(check())
+    elif a.cmd == "edge":
+        cmd_edge(a.src, a.dst, a.says, a.by)
     elif a.cmd == "move":
         cmd_move(a.paper, a.venue, a.year, a.track)
     elif a.cmd == "add":

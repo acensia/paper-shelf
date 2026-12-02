@@ -4,6 +4,7 @@
   {
    "id": "arxiv:1909.08053",
    "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "short": "Megatron-LM",
    "venue": "arXiv",
    "year": 2019,
    "track": null,
@@ -26,6 +27,7 @@
   {
    "id": "arxiv:1910.00177",
    "title": "Advantage-Weighted Regression: Simple and Scalable Off-Policy Reinforcement Learning",
+   "short": "Advantage-Weighted Regression",
    "venue": "arXiv",
    "year": 2019,
    "track": null,
@@ -52,6 +54,7 @@
   {
    "id": "arxiv:2212.06817",
    "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "short": "RT-1",
    "venue": "RSS",
    "year": 2023,
    "track": null,
@@ -72,6 +75,7 @@
   {
    "id": "arxiv:2303.04137",
    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+   "short": "Diffusion Policy",
    "venue": "RSS",
    "year": 2023,
    "track": null,
@@ -92,6 +96,7 @@
   {
    "id": "arxiv:2307.15818",
    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "short": "RT-2",
    "venue": "CoRL",
    "year": 2023,
    "track": null,
@@ -112,6 +117,7 @@
   {
    "id": "arxiv:2310.08864",
    "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+   "short": "Open X-Embodiment",
    "venue": "ICRA",
    "year": 2024,
    "track": null,
@@ -132,6 +138,7 @@
   {
    "id": "arxiv:2310.12931",
    "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+   "short": "Eureka",
    "venue": "ICLR",
    "year": 2024,
    "track": null,
@@ -154,6 +161,7 @@
   {
    "id": "arxiv:2310.17596",
    "title": "MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations",
+   "short": "MimicGen",
    "venue": "CoRL",
    "year": 2023,
    "track": null,
@@ -176,6 +184,7 @@
   {
    "id": "arxiv:2311.01378",
    "title": "Vision-Language Foundation Models as Effective Robot Imitators (RoboFlamingo)",
+   "short": "RoboFlamingo",
    "venue": "ICLR",
    "year": 2024,
    "track": null,
@@ -196,6 +205,7 @@
   {
    "id": "arxiv:2312.08344",
    "title": "FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+   "short": "FoundationPose",
    "venue": "CVPR",
    "year": 2024,
    "track": null,
@@ -218,6 +228,7 @@
   {
    "id": "arxiv:2405.12213",
    "title": "Octo: An Open-Source Generalist Robot Policy",
+   "short": "Octo",
    "venue": "RSS",
    "year": 2024,
    "track": null,
@@ -238,6 +249,7 @@
   {
    "id": "arxiv:2406.09246",
    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "short": "OpenVLA",
    "venue": "CoRL",
    "year": 2024,
    "track": null,
@@ -258,6 +270,7 @@
   {
    "id": "arxiv:2409.12514",
    "title": "TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation",
+   "short": "TinyVLA",
    "venue": "RA-L",
    "year": 2025,
    "track": null,
@@ -278,6 +291,7 @@
   {
    "id": "arxiv:2410.07864",
    "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+   "short": "RDT-1B",
    "venue": "ICLR",
    "year": 2025,
    "track": null,
@@ -298,6 +312,7 @@
   {
    "id": "arxiv:2410.21229",
    "title": "HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots",
+   "short": "HOVER",
    "venue": "ICRA",
    "year": 2025,
    "track": null,
@@ -320,6 +335,7 @@
   {
    "id": "arxiv:2410.24164",
    "title": "pi-0: A Vision-Language-Action Flow Model for General Robot Control",
+   "short": "pi-0",
    "venue": "arXiv",
    "year": 2024,
    "track": null,
@@ -340,6 +356,7 @@
   {
    "id": "arxiv:2410.24185",
    "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning",
+   "short": "DexMimicGen",
    "venue": "ICRA",
    "year": 2025,
    "track": null,
@@ -362,6 +379,7 @@
   {
    "id": "arxiv:2411.19650",
    "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
+   "short": "CogACT",
    "venue": "arXiv",
    "year": 2024,
    "track": null,
@@ -382,6 +400,7 @@
   {
    "id": "arxiv:2412.08635",
    "title": "Multimodal Latent Language Modeling with Next-Token Diffusion",
+   "short": "Multimodal Latent Language Modeling with Next-Token Diffusion",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -402,6 +421,7 @@
   {
    "id": "arxiv:2501.03575",
    "title": "Cosmos World Foundation Model Platform for Physical AI",
+   "short": "Cosmos World Foundation Model Platform for Physical AI",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -424,6 +444,7 @@
   {
    "id": "arxiv:2501.09747",
    "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+   "short": "FAST",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -444,6 +465,7 @@
   {
    "id": "arxiv:2501.15830",
    "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
+   "short": "SpatialVLA",
    "venue": "RSS",
    "year": 2025,
    "track": null,
@@ -464,6 +486,7 @@
   {
    "id": "arxiv:2502.19645",
    "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success (OpenVLA-OFT)",
+   "short": "OpenVLA-OFT",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -484,6 +507,7 @@
   {
    "id": "arxiv:2503.06669",
    "title": "AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
+   "short": "AgiBot GO-1",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -504,6 +528,7 @@
   {
    "id": "arxiv:2503.14734",
    "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+   "short": "GR00T N1",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -526,6 +551,7 @@
   {
    "id": "arxiv:2503.15558",
    "title": "Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning",
+   "short": "Cosmos-Reason1",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -548,6 +574,7 @@
   {
    "id": "arxiv:2503.20020",
    "title": "Gemini Robotics: Bringing AI into the Physical World",
+   "short": "Gemini Robotics",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -568,6 +595,7 @@
   {
    "id": "arxiv:2504.16054",
    "title": "pi-0.5: a Vision-Language-Action Model with Open-World Generalization",
+   "short": "pi-0.5",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -588,6 +616,7 @@
   {
    "id": "arxiv:2504.16072",
    "title": "Describe Anything: Detailed Localized Image and Video Captioning",
+   "short": "Describe Anything",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -610,6 +639,7 @@
   {
    "id": "arxiv:2505.00949",
    "title": "Llama-Nemotron: Efficient Reasoning Models",
+   "short": "Llama-Nemotron",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -632,6 +662,7 @@
   {
    "id": "arxiv:2505.12705",
    "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+   "short": "DreamGen",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -655,6 +686,7 @@
   {
    "id": "arxiv:2505.14302",
    "title": "Scaling Law for Quantization-Aware Training",
+   "short": "Scaling Law for Quantization-Aware Training",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -675,6 +707,7 @@
   {
    "id": "arxiv:2507.04447",
    "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
+   "short": "DreamVLA",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -697,6 +730,7 @@
   {
    "id": "arxiv:2508.06336",
    "title": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
+   "short": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -723,6 +757,7 @@
   {
    "id": "arxiv:2508.19236",
    "title": "MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation",
+   "short": "MemoryVLA",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -746,6 +781,7 @@
   {
    "id": "arxiv:2508.19958",
    "title": "Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation (introduces L-CALVIN)",
+   "short": "Long-VLA",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -769,6 +805,7 @@
   {
    "id": "arxiv:2509.11766",
    "title": "Igniting VLMs toward the Embodied Space (WALL-OSS)",
+   "short": "WALL-OSS",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -789,6 +826,7 @@
   {
    "id": "arxiv:2509.20294",
    "title": "Alignment-Sensitive Minimax Rates for Spectral Algorithms with Learned Kernels",
+   "short": "Alignment-Sensitive Minimax Rates for Spectral Algorithms with Learned Kernels",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -809,6 +847,7 @@
   {
    "id": "arxiv:2509.23184",
    "title": "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space",
+   "short": "PonderLM-2",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -829,6 +868,7 @@
   {
    "id": "arxiv:2509.24997",
    "title": "PanoWorld-X: Generating Explorable Panoramic Worlds via Sphere-Aware Video Diffusion",
+   "short": "PanoWorld-X",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -849,6 +889,7 @@
   {
    "id": "arxiv:2510.00526",
    "title": "Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum",
+   "short": "Beyond Log Likelihood",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -869,6 +910,7 @@
   {
    "id": "arxiv:2510.03342",
    "title": "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer",
+   "short": "Gemini Robotics 1.5",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -889,6 +931,7 @@
   {
    "id": "arxiv:2510.03988",
    "title": "The Signal is in the Steps: Local Scoring for Reasoning Data Selection",
+   "short": "The Signal is in the Steps",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -909,6 +952,7 @@
   {
    "id": "arxiv:2510.06824",
    "title": "Efficient numeracy in language models through single-token number embeddings",
+   "short": "Efficient numeracy in language models through single-token number embeddings",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -929,6 +973,7 @@
   {
    "id": "arxiv:2510.08233",
    "title": "Enhancing Reasoning for Diffusion LLMs via Distribution Matching Policy Optimization",
+   "short": "Enhancing Reasoning for Diffusion LLMs via Distribution Matching Policy Optimization",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -949,6 +994,7 @@
   {
    "id": "arxiv:2510.14961",
    "title": "Efficient Parallel Samplers for Recurrent-Depth Models",
+   "short": "Efficient Parallel Samplers for Recurrent-Depth Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -969,6 +1015,7 @@
   {
    "id": "arxiv:2510.24606",
    "title": "Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference",
+   "short": "Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -989,6 +1036,7 @@
   {
    "id": "arxiv:2511.00062",
    "title": "World Simulation with Video Foundation Models for Physical AI (Cosmos-Predict2.5)",
+   "short": "World Simulation with Video Foundation Models for Physical AI (Cosmos-Predict2.5)",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -1011,6 +1059,7 @@
   {
    "id": "arxiv:2511.02776",
    "title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+   "short": "XR-1",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1031,6 +1080,7 @@
   {
    "id": "arxiv:2511.04831",
    "title": "Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning",
+   "short": "Isaac Lab",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -1053,6 +1103,7 @@
   {
    "id": "arxiv:2511.14759",
    "title": "π*_{0.6}: a VLA That Learns From Experience",
+   "short": "pi*0.6",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -1079,6 +1130,7 @@
   {
    "id": "arxiv:2511.18112",
    "title": "EchoVLA: Synergistic Declarative Memory for VLA-Driven Mobile Manipulation",
+   "short": "EchoVLA",
    "venue": "arXiv",
    "year": 2025,
    "track": null,
@@ -1102,6 +1154,7 @@
   {
    "id": "arxiv:2511.19399",
    "title": "Reinforcement Learning with Evolving Rubrics for Deep Research",
+   "short": "Reinforcement Learning with Evolving Rubrics for Deep Research",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1122,6 +1175,7 @@
   {
    "id": "arxiv:2511.19900",
    "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+   "short": "Agent0-VL",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1142,6 +1196,7 @@
   {
    "id": "arxiv:2512.03176",
    "title": "PLANTAIN: Plan-Answer Interleaved Reasoning",
+   "short": "PLANTAIN",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1162,6 +1217,7 @@
   {
    "id": "arxiv:2512.07843",
    "title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+   "short": "ThreadWeaver",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1182,6 +1238,7 @@
   {
    "id": "arxiv:2512.09106",
    "title": "Learning Unmasking Policies for Diffusion Language Models",
+   "short": "Learning Unmasking Policies for Diffusion Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1205,6 +1262,7 @@
   {
    "id": "arxiv:2512.11883",
    "title": "Position: Universal Aesthetic Alignment Narrows Artistic Expression",
+   "short": "Position: Universal Aesthetic Alignment Narrows Artistic Expression",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1225,6 +1283,7 @@
   {
    "id": "arxiv:2512.20757",
    "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+   "short": "TokSuite",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1245,6 +1304,7 @@
   {
    "id": "arxiv:2512.20806",
    "title": "Safety Alignment of LMs via Non-cooperative Games",
+   "short": "Safety Alignment of LMs via Non-cooperative Games",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1265,6 +1325,7 @@
   {
    "id": "arxiv:2512.22737",
    "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+   "short": "WeDLM",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1285,6 +1346,7 @@
   {
    "id": "arxiv:2601.03204",
    "title": "InfiAgent: An Infinite-Horizon Framework for General-Purpose Autonomous Agents",
+   "short": "InfiAgent",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -1306,6 +1368,7 @@
   {
    "id": "arxiv:2601.05248",
    "title": "LaST$_{0}$: Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model",
+   "short": "LaST$_{0}$",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1326,6 +1389,7 @@
   {
    "id": "arxiv:2601.07060",
    "title": "PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation",
+   "short": "PALM",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -1348,6 +1412,7 @@
   {
    "id": "arxiv:2601.08393",
    "title": "Controlled LLM Training on Spectral Sphere",
+   "short": "Controlled LLM Training on Spectral Sphere",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1371,6 +1436,7 @@
   {
    "id": "arxiv:2601.08828",
    "title": "Motion Attribution for Video Generation",
+   "short": "Motion Attribution for Video Generation",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1396,6 +1462,7 @@
   {
    "id": "arxiv:2601.09913",
    "title": "Continuum Memory Architectures for Long-Horizon LLM Agents",
+   "short": "Continuum Memory Architectures for Long-Horizon LLM Agents",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -1417,6 +1484,7 @@
   {
    "id": "arxiv:2601.10160",
    "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+   "short": "Alignment Pretraining",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1437,6 +1505,7 @@
   {
    "id": "arxiv:2601.18418",
    "title": "daVinci-Dev - Agent-native Mid-training for Software Engineering",
+   "short": "daVinci-Dev - Agent-native Mid-training for Software Engineering",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1460,6 +1529,7 @@
   {
    "id": "arxiv:2601.18510",
    "title": "Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates",
+   "short": "Just-In-Time Reinforcement Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1480,6 +1550,7 @@
   {
    "id": "arxiv:2601.21725",
    "title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
+   "short": "Procedural Pretraining",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1500,6 +1571,7 @@
   {
    "id": "arxiv:2601.21904",
    "title": "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning",
+   "short": "Beyond Global Alignment",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1520,6 +1592,7 @@
   {
    "id": "arxiv:2601.21996",
    "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+   "short": "Mechanistic Data Attribution",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1540,6 +1613,7 @@
   {
    "id": "arxiv:2601.22371",
    "title": "FIRE: Multi-fidelity Regression with Distribution-conditioned In-context Learning using Tabular Foundation Models",
+   "short": "FIRE",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1560,6 +1634,7 @@
   {
    "id": "arxiv:2601.22594",
    "title": "Language Model Circuits Are Sparse in the Neuron Basis",
+   "short": "Language Model Circuits Are Sparse in the Neuron Basis",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1580,6 +1655,7 @@
   {
    "id": "arxiv:2601.22823",
    "title": "Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment",
+   "short": "Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1600,6 +1676,7 @@
   {
    "id": "arxiv:2602.00780",
    "title": "EcoVLA: Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models",
+   "short": "EcoVLA",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1620,6 +1697,7 @@
   {
    "id": "arxiv:2602.01992",
    "title": "Emergent Analogical Reasoning in Transformers",
+   "short": "Emergent Analogical Reasoning in Transformers",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1640,6 +1718,7 @@
   {
    "id": "arxiv:2602.02495",
    "title": "Reward-free Alignment for Conflicting Objectives",
+   "short": "Reward-free Alignment for Conflicting Objectives",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1660,6 +1739,7 @@
   {
    "id": "arxiv:2602.03983",
    "title": "Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement",
+   "short": "Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -1683,6 +1763,7 @@
   {
    "id": "arxiv:2602.05228",
    "title": "Surgery: Mitigating Harmful  Fine-Tuning for Large Language Models via Attention Sink",
+   "short": "Surgery",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1703,6 +1784,7 @@
   {
    "id": "arxiv:2602.05400",
    "title": "OPUS - Efficient and Principled Data Selection in LLM Pre-training",
+   "short": "OPUS - Efficient and Principled Data Selection in LLM Pre-training",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1723,6 +1805,7 @@
   {
    "id": "arxiv:2602.05649",
    "title": "End-to-End Compression for Tabular Foundation Models",
+   "short": "End-to-End Compression for Tabular Foundation Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1743,6 +1826,7 @@
   {
    "id": "arxiv:2602.07186",
    "title": "The Value of Variance: Mitigating Debate Collapse in Multi-Agent Systems via Uncertainty-Driven Policy Optimization",
+   "short": "The Value of Variance",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1763,6 +1847,7 @@
   {
    "id": "arxiv:2602.07729",
    "title": "Do We Need Adam - Surprisingly Strong and Sparse RL with SGD in LLMs",
+   "short": "Do We Need Adam - Surprisingly Strong and Sparse RL with SGD in LLMs",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1783,6 +1868,7 @@
   {
    "id": "arxiv:2602.09153",
    "title": "SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes",
+   "short": "SceneSmith",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1803,6 +1889,7 @@
   {
    "id": "arxiv:2602.09276",
    "title": "Effective Reasoning Chains Reduce Intrinsic Dimensionality",
+   "short": "Effective Reasoning Chains Reduce Intrinsic Dimensionality",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1823,6 +1910,7 @@
   {
    "id": "arxiv:2602.09849",
    "title": "BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation",
+   "short": "BagelVLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -1845,6 +1933,7 @@
   {
    "id": "arxiv:2602.10179",
    "title": "When the Prompt Becomes Visual: Vision-Centric Jailbreak Attacks for Large Image Editing Models",
+   "short": "When the Prompt Becomes Visual",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1865,6 +1954,7 @@
   {
    "id": "arxiv:2602.10388",
    "title": "Less is Enough - Synthesizing Diverse Data in LLM Feature Space",
+   "short": "Less is Enough - Synthesizing Diverse Data in LLM Feature Space",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1885,6 +1975,7 @@
   {
    "id": "arxiv:2602.10623",
    "title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+   "short": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1905,6 +1996,7 @@
   {
    "id": "arxiv:2602.11291",
    "title": "H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model",
+   "short": "H-WM",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -1927,6 +2019,7 @@
   {
    "id": "arxiv:2602.12714",
    "title": "ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools — From Consensus Learning to Ambiguity-Driven Emotion Reasoning",
+   "short": "ADEPT",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1947,6 +2040,7 @@
   {
    "id": "arxiv:2602.15327",
    "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+   "short": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -1967,6 +2061,7 @@
   {
    "id": "arxiv:2602.15515",
    "title": "The Obfuscation Atlas - Where Honesty Emerges in RLVR with Deception Probes",
+   "short": "The Obfuscation Atlas - Where Honesty Emerges in RLVR with Deception Probes",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -1990,6 +2085,7 @@
   {
    "id": "arxiv:2602.15922",
    "title": "World Action Models are Zero-shot Policies (DreamZero)",
+   "short": "World Action Models are Zero-shot Policies (DreamZero)",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2013,6 +2109,7 @@
   {
    "id": "arxiv:2602.16710",
    "title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+   "short": "EgoScale",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2035,6 +2132,7 @@
   {
    "id": "arxiv:2602.16901",
    "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+   "short": "AgentLAB",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2056,6 +2154,7 @@
   {
    "id": "arxiv:2602.17547",
    "title": "KLong: Training LLM Agent for Extremely Long-horizon Tasks",
+   "short": "KLong",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2080,6 +2179,7 @@
   {
    "id": "arxiv:2602.18532",
    "title": "VLANeXt: Recipes for Building Strong VLA Models",
+   "short": "VLANeXt",
    "venue": "ICML",
    "year": 2026,
    "track": null,
@@ -2106,6 +2206,7 @@
   {
    "id": "arxiv:2602.20659",
    "title": "Recursive Belief Vision Language Action Models",
+   "short": "Recursive Belief Vision Language Action Models",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2129,6 +2230,7 @@
   {
    "id": "arxiv:2602.20813",
    "title": "Pressure Reveals Character: Behavioural Alignment Evaluation at Depth",
+   "short": "Pressure Reveals Character",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2149,6 +2251,7 @@
   {
    "id": "arxiv:2602.21531",
    "title": "LiLo-VLA: Compositional Long-Horizon Manipulation via Linked Object-Centric Policies",
+   "short": "LiLo-VLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2172,6 +2275,7 @@
   {
    "id": "arxiv:2602.22809",
    "title": "PhotoAgent - Exploratory Visual Aesthetic Planning with Large Vision Models",
+   "short": "PhotoAgent - Exploratory Visual Aesthetic Planning with Large Vision Models",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2197,6 +2301,7 @@
   {
    "id": "arxiv:2602.23721",
    "title": "StemVLA: An Open-Source Vision-Language-Action Model with Future 3D Spatial Geometry Knowledge and 4D Historical Representation",
+   "short": "StemVLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2220,6 +2325,7 @@
   {
    "id": "arxiv:2603.01070",
    "title": "How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning",
+   "short": "How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2240,6 +2346,7 @@
   {
    "id": "arxiv:2603.01465",
    "title": "Non-Markovian Long-Horizon Robot Manipulation via Keyframe Chaining",
+   "short": "Non-Markovian Long-Horizon Robot Manipulation via Keyframe Chaining",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2263,6 +2370,7 @@
   {
    "id": "arxiv:2603.01641",
    "title": "Learning Structured Reasoning via Tractable Trajectory Control",
+   "short": "Learning Structured Reasoning via Tractable Trajectory Control",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2283,6 +2391,7 @@
   {
    "id": "arxiv:2603.01761",
    "title": "Position: Modular Memory is the Key to Continual Learning Agents",
+   "short": "Position: Modular Memory is the Key to Continual Learning Agents",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2303,6 +2412,7 @@
   {
    "id": "arxiv:2603.02277",
    "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+   "short": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2323,6 +2433,7 @@
   {
    "id": "arxiv:2603.02630",
    "title": "MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks",
+   "short": "MASPOB",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2343,6 +2454,7 @@
   {
    "id": "arxiv:2603.03741",
    "title": "HALO - Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization",
+   "short": "HALO - Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2366,6 +2478,7 @@
   {
    "id": "arxiv:2603.03818",
    "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+   "short": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2386,6 +2499,7 @@
   {
    "id": "arxiv:2603.04257",
    "title": "Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory",
+   "short": "Memex(RL)",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2407,6 +2521,7 @@
   {
    "id": "arxiv:2603.04639",
    "title": "RoboMME - Benchmarking Memory for Robotic Generalist Policies",
+   "short": "RoboMME - Benchmarking Memory for Robotic Generalist Policies",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2433,6 +2548,7 @@
   {
    "id": "arxiv:2603.04956",
    "title": "WaterSIC: information-theoretically (near) optimal linear layer quantization",
+   "short": "WaterSIC",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2453,6 +2569,7 @@
   {
    "id": "arxiv:2603.05425",
    "title": "RelaxFlow: Text-Driven Amodal 3D Generation",
+   "short": "RelaxFlow",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2473,6 +2590,7 @@
   {
    "id": "arxiv:2603.05500",
    "title": "POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation",
+   "short": "POET-X",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2493,6 +2611,7 @@
   {
    "id": "arxiv:2603.07660",
    "title": "Holi-Spatial: Evolving Video Streams into Holistic 3D Spatial Intelligence",
+   "short": "Holi-Spatial",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2514,6 +2633,7 @@
   {
    "id": "arxiv:2603.09513",
    "title": "Beyond Short-Horizon: VQ-Memory for Robust Long-Horizon Manipulation in Non-Markovian Simulation Benchmarks",
+   "short": "Beyond Short-Horizon",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2537,6 +2657,7 @@
   {
    "id": "arxiv:2603.09652",
    "title": "MiniAppBench: Evaluating the Shift from Text to Interactive HTML Responses in LLM-Powered Assistants",
+   "short": "MiniAppBench",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2557,6 +2678,7 @@
   {
    "id": "arxiv:2603.12180",
    "title": "Strategic Navigation or Stochastic Search - Agents and Humans over Documents",
+   "short": "Strategic Navigation or Stochastic Search - Agents and Humans over Documents",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2577,6 +2699,7 @@
   {
    "id": "arxiv:2603.17312",
    "title": "Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress",
+   "short": "Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2598,6 +2721,7 @@
   {
    "id": "arxiv:2603.17652",
    "title": "VectorWorld: Efficient Streaming World Model via Diffusion Flow on Vector Graphs",
+   "short": "VectorWorld",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2618,6 +2742,7 @@
   {
    "id": "arxiv:2603.17670",
    "title": "AgentVLN: Towards Agentic Vision-and-Language Navigation",
+   "short": "AgentVLN",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2639,6 +2764,7 @@
   {
    "id": "arxiv:2603.19685",
    "title": "A Subgoal-driven Framework for Improving Long-Horizon LLM Agents",
+   "short": "A Subgoal-driven Framework for Improving Long-Horizon LLM Agents",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2660,6 +2786,7 @@
   {
    "id": "arxiv:2603.20105",
    "title": "The Y-Combinator for LLMs: Solving Long-Context Rot with Lambda-Calculus",
+   "short": "The Y-Combinator for LLMs",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2681,6 +2808,7 @@
   {
    "id": "arxiv:2603.21901",
    "title": "CLEAR - Mask-Free Adaptive Subtitle Removal",
+   "short": "CLEAR - Mask-Free Adaptive Subtitle Removal",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2701,6 +2829,7 @@
   {
    "id": "arxiv:2603.22078",
    "title": "Do World Action Models Generalize Better than VLAs? A Robustness Study",
+   "short": "Do World Action Models Generalize Better than VLAs? A Robustness Study",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2723,6 +2852,7 @@
   {
    "id": "arxiv:2603.29231",
    "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+   "short": "Beyond pass@1",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2744,6 +2874,7 @@
   {
    "id": "arxiv:2604.01212",
    "title": "YC-Bench: Benchmarking AI Agents for Long-Term Planning and Consistent Execution",
+   "short": "YC-Bench",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2765,6 +2896,7 @@
   {
    "id": "arxiv:2604.02338",
    "title": "LiME: Lightweight Mixture of Experts for Efficient Multimodal Multi-task Learning",
+   "short": "LiME",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2785,6 +2917,7 @@
   {
    "id": "arxiv:2604.06182",
    "title": "VenusBench-Mobile - User-Centric Benchmark for Mobile GUI Agents",
+   "short": "VenusBench-Mobile - User-Centric Benchmark for Mobile GUI Agents",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -2805,6 +2938,7 @@
   {
    "id": "arxiv:2604.12887",
    "title": "VideoFlexTok: Flexible-Length Coarse-to-Fine Video Tokenization",
+   "short": "VideoFlexTok",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2825,6 +2959,7 @@
   {
    "id": "arxiv:2604.13942",
    "title": "Goal2Skill: Long-Horizon Manipulation with Adaptive Planning and Reflection",
+   "short": "Goal2Skill",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2846,6 +2981,7 @@
   {
    "id": "arxiv:2604.16788",
    "title": "LongBench: Evaluating Robotic Manipulation Policies on Real-World Long-Horizon Tasks",
+   "short": "LongBench",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2869,6 +3005,7 @@
   {
    "id": "arxiv:2604.18791",
    "title": "HELM: Harness-Enhanced Long-horizon Memory for Vision-Language-Action Manipulation",
+   "short": "HELM",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2892,6 +3029,7 @@
   {
    "id": "arxiv:2604.21924",
    "title": "Long-Horizon Manipulation via Trace-Conditioned VLA Planning (LoHo-Manip)",
+   "short": "Long-Horizon Manipulation via Trace-Conditioned VLA Planning (LoHo-Manip)",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2915,6 +3053,7 @@
   {
    "id": "arxiv:2604.22167",
    "title": "Estimating Tail Risks in Language Model Output Distributions",
+   "short": "Estimating Tail Risks in Language Model Output Distributions",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2935,6 +3074,7 @@
   {
    "id": "arxiv:2604.22951",
    "title": "The Power of Power Law: Asymmetry Enables Compositional Reasoning",
+   "short": "The Power of Power Law",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2955,6 +3095,7 @@
   {
    "id": "arxiv:2604.23557",
    "title": "DLM: Unified Decision Language Models for Offline Multi-Agent Sequential Decision Making",
+   "short": "DLM",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -2975,6 +3116,7 @@
   {
    "id": "arxiv:2604.27859",
    "title": "Rethinking Agentic Reinforcement Learning in Large Language Models",
+   "short": "Rethinking Agentic Reinforcement Learning in Large Language Models",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -2996,6 +3138,7 @@
   {
    "id": "arxiv:2605.00080",
    "title": "World Model for Robot Learning: A Comprehensive Survey",
+   "short": "World Model for Robot Learning",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3018,6 +3161,7 @@
   {
    "id": "arxiv:2605.00419",
    "title": "Rethinking LLM Ensembling from the Perspective of Mixture Models",
+   "short": "Rethinking LLM Ensembling from the Perspective of Mixture Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3038,6 +3182,7 @@
   {
    "id": "arxiv:2605.00434",
    "title": "LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations",
+   "short": "LIMSSR",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3058,6 +3203,7 @@
   {
    "id": "arxiv:2605.00503",
    "title": "End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer",
+   "short": "End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3078,6 +3224,7 @@
   {
    "id": "arxiv:2605.00751",
    "title": "NonZero: Interaction-Guided Exploration for Multi-Agent Monte Carlo Tree Search",
+   "short": "NonZero",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3098,6 +3245,7 @@
   {
    "id": "arxiv:2605.01772",
    "title": "Anticipation-VLA: Solving Long-Horizon Embodied Tasks via Anticipation-based Subgoal Generation",
+   "short": "Anticipation-VLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3121,6 +3269,7 @@
   {
    "id": "arxiv:2605.02178",
    "title": "T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning",
+   "short": "T$^2$PO",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3141,6 +3290,7 @@
   {
    "id": "arxiv:2605.03782",
    "title": "What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity",
+   "short": "What You Think is What You See",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3161,6 +3311,7 @@
   {
    "id": "arxiv:2605.03907",
    "title": "Steer Like the LLM: Activation Steering that Mimics Prompting",
+   "short": "Steer Like the LLM",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3181,6 +3332,7 @@
   {
    "id": "arxiv:2605.04970",
    "title": "Skill Neologisms: Towards Skill-based Continual Learning",
+   "short": "Skill Neologisms",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3201,6 +3353,7 @@
   {
    "id": "arxiv:2605.11712",
    "title": "Toward Stable Value Alignment: Introducing Independent Modules for Consistent Value Guidance",
+   "short": "Toward Stable Value Alignment",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3221,6 +3374,7 @@
   {
    "id": "arxiv:2605.13119",
    "title": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
+   "short": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3244,6 +3398,7 @@
   {
    "id": "arxiv:2605.13579",
    "title": "Position: Assistive Agents Need Accessibility Alignment",
+   "short": "Position: Assistive Agents Need Accessibility Alignment",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3264,6 +3419,7 @@
   {
    "id": "arxiv:2605.14054",
    "title": "Bad Seeing or Bad Thinking - Rewarding Perception for Multimodal Reasoning",
+   "short": "Bad Seeing or Bad Thinking - Rewarding Perception for Multimodal Reasoning",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -3287,6 +3443,7 @@
   {
    "id": "arxiv:2605.15864",
    "title": "Are VLMs Seeing or Just Saying - Illusion of Visual Re-examination",
+   "short": "Are VLMs Seeing or Just Saying - Illusion of Visual Re-examination",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -3307,6 +3464,7 @@
   {
    "id": "arxiv:2605.20766",
    "title": "Diffuse to Detect: Bi-Level Sample Rebalancing with Pseudo-Label Diffusion for Point-Supervised Infrared Small-Target Detection",
+   "short": "Diffuse to Detect",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3327,6 +3485,7 @@
   {
    "id": "arxiv:2605.22671",
    "title": "From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model",
+   "short": "From Abstraction to Instantiation",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3347,6 +3506,7 @@
   {
    "id": "arxiv:2605.24024",
    "title": "Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating",
+   "short": "Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3367,6 +3527,7 @@
   {
    "id": "arxiv:2605.24550",
    "title": "Jailbreak to Protect: Buffering Harmful Fine-Tuning via Temporary Jailbreaking LoRA in Large Language Models",
+   "short": "Jailbreak to Protect",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3387,6 +3548,7 @@
   {
    "id": "arxiv:2605.25461",
    "title": "MetaphorVU: Towards Metaphorical Video Understanding",
+   "short": "MetaphorVU",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3407,6 +3569,7 @@
   {
    "id": "arxiv:2605.30038",
    "title": "Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models",
+   "short": "Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3427,6 +3590,7 @@
   {
    "id": "arxiv:2605.30159",
    "title": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
+   "short": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3448,6 +3612,7 @@
   {
    "id": "arxiv:2605.30813",
    "title": "Incremental BPE Tokenization",
+   "short": "Incremental BPE Tokenization",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3468,6 +3633,7 @@
   {
    "id": "arxiv:2605.31175",
    "title": "Towards Efficient LLMs Annealing with Principled Sample Selection",
+   "short": "Towards Efficient LLMs Annealing with Principled Sample Selection",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3488,6 +3654,7 @@
   {
    "id": "arxiv:2606.00564",
    "title": "Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding",
+   "short": "Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3508,6 +3675,7 @@
   {
    "id": "arxiv:2606.01036",
    "title": "Position: Good Embodied Reward Models Need Bad Behavior Data",
+   "short": "Position: Good Embodied Reward Models Need Bad Behavior Data",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -3528,6 +3696,7 @@
   {
    "id": "arxiv:2606.02800",
    "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+   "short": "Cosmos 3",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3550,6 +3719,7 @@
   {
    "id": "arxiv:2606.06448",
    "title": "Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads",
+   "short": "Agent Memory",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3571,6 +3741,7 @@
   {
    "id": "arxiv:2606.07723",
    "title": "VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation",
+   "short": "VoLo",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3594,6 +3765,7 @@
   {
    "id": "arxiv:2606.10267",
    "title": "What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents",
+   "short": "What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3617,6 +3789,7 @@
   {
    "id": "arxiv:2606.12497",
    "title": "muVLA: On Recurrent Memory for Partially Observable Manipulation in VLA Models",
+   "short": "muVLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3640,6 +3813,7 @@
   {
    "id": "arxiv:2606.19980",
    "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
+   "short": "ENPIRE",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3662,6 +3836,7 @@
   {
    "id": "arxiv:2606.20092",
    "title": "EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies",
+   "short": "EventVLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3685,6 +3860,7 @@
   {
    "id": "arxiv:2606.23085",
    "title": "Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents",
+   "short": "Foresight",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3707,6 +3883,7 @@
   {
    "id": "arxiv:2606.27146",
    "title": "PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation for Reliable Vision-Language-Action Policies",
+   "short": "PhysReflect-VLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3730,6 +3907,7 @@
   {
    "id": "arxiv:2606.27163",
    "title": "Learning to Fold: prizewinning solution at LeHome Challenge 2026 (1st place online, 2nd offline)",
+   "short": "Learning to Fold",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3755,6 +3933,7 @@
   {
    "id": "arxiv:2606.27872",
    "title": "S^2-VLA: State-Space Guided Vision-Language-Action Models for Long-Horizon Manipulation",
+   "short": "S^2-VLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3778,6 +3957,7 @@
   {
    "id": "arxiv:2606.30318",
    "title": "Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation",
+   "short": "Chronos",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3801,6 +3981,7 @@
   {
    "id": "arxiv:2607.01804",
    "title": "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon",
+   "short": "VLA-Corrector",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3824,6 +4005,7 @@
   {
    "id": "arxiv:2607.03449",
    "title": "HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control",
+   "short": "HiMe",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3847,6 +4029,7 @@
   {
    "id": "arxiv:2607.04434",
    "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+   "short": "RoboDojo",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3870,6 +4053,7 @@
   {
    "id": "arxiv:2607.05377",
    "title": "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation",
+   "short": "Cortex",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3893,6 +4077,7 @@
   {
    "id": "arxiv:2607.05966",
    "title": "Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure",
+   "short": "Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3915,6 +4100,7 @@
   {
    "id": "arxiv:2607.06256",
    "title": "Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition",
+   "short": "Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3938,6 +4124,7 @@
   {
    "id": "arxiv:2607.06678",
    "title": "NativeMEM: Native Memory Compression for Long-Horizon Robotic Manipulation",
+   "short": "NativeMEM",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3961,6 +4148,7 @@
   {
    "id": "arxiv:2607.08448",
    "title": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+   "short": "Harness VLA",
    "venue": "arXiv",
    "year": 2026,
    "track": null,
@@ -3984,6 +4172,7 @@
   {
    "id": "openreview:01caH9oj7C",
    "title": "Understanding Reasoning Collapse in LLM Agent Reinforcement Learning",
+   "short": "Understanding Reasoning Collapse in LLM Agent Reinforcement Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -4008,6 +4197,7 @@
   {
    "id": "openreview:03ZTlJuX0y",
    "title": "The Tell-Tale Norm: $\\ell_2$ Magnitude as a Signal for Reasoning Dynamics in Large Language Models",
+   "short": "The Tell-Tale Norm",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4030,6 +4220,7 @@
   {
    "id": "openreview:097IlaUfQY",
    "title": "Catch-22: On the Fundamental Tradeoff Between Detectability and Robustness in LLM Watermarking",
+   "short": "Catch-22",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4052,6 +4243,7 @@
   {
    "id": "openreview:15Gs65kvHS",
    "title": "ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education",
+   "short": "ClinTutor-R1",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4074,6 +4266,7 @@
   {
    "id": "openreview:1GvXUhLIMP",
    "title": "LiftQuant: Continuous Bit-Width Control for Pareto-Optimal LLM Deployment",
+   "short": "LiftQuant",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4096,6 +4289,7 @@
   {
    "id": "openreview:2RJN5vDHG0",
    "title": "Rare Event Analysis of Large Language Models",
+   "short": "Rare Event Analysis of Large Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4118,6 +4312,7 @@
   {
    "id": "openreview:2kSBDoP1rE",
    "title": "Why Deep Jacobian Spectra Separate: Depth-Induced Scaling and Singular-Vector Alignment",
+   "short": "Why Deep Jacobian Spectra Separate",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4140,6 +4335,7 @@
   {
    "id": "openreview:3SgRoBn3XM",
    "title": "FOCUS & RePAIR: Mitigating Text Degeneration via Token-Level Guidance For Pruned Large Language Models",
+   "short": "FOCUS & RePAIR",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4162,6 +4358,7 @@
   {
    "id": "openreview:3gCdh3u2GK",
    "title": "Mind-Omni: A Unified Multi-Task Framework for Brain-Vision-Language Modeling via Discrete Diffusion",
+   "short": "Mind-Omni",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4184,6 +4381,7 @@
   {
    "id": "openreview:5W30WwL8wt",
    "title": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
+   "short": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4206,6 +4404,7 @@
   {
    "id": "openreview:5l1pca4KhM",
    "title": "Position: Measuring Human Preferences in RLHF is a Social Science Problem",
+   "short": "Position: Measuring Human Preferences in RLHF is a Social Science Problem",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4228,6 +4427,7 @@
   {
    "id": "openreview:6C4YQcq8YX",
    "title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration",
+   "short": "OMAC",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4250,6 +4450,7 @@
   {
    "id": "openreview:6VEqdKmfKh",
    "title": "Efficient Diffusion Models under Nonconvex Equality and Inequality constraints via Landing",
+   "short": "Efficient Diffusion Models under Nonconvex Equality and Inequality constraints via Landing",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4272,6 +4473,7 @@
   {
    "id": "openreview:6up1qGJwYZ",
    "title": "Uncovering the Latent Potential of Deep Intermediate Representations",
+   "short": "Uncovering the Latent Potential of Deep Intermediate Representations",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4294,6 +4496,7 @@
   {
    "id": "openreview:6zVV84vnCJ",
    "title": "VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models",
+   "short": "VALUEFLOW",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4316,6 +4519,7 @@
   {
    "id": "openreview:7MlfE2Da2W",
    "title": "SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models",
+   "short": "SCALE",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4338,6 +4542,7 @@
   {
    "id": "openreview:7UEBX1KU1y",
    "title": "Conditional Equivalence of DPO and RLHF: Assumptions, Failure Modes, and Provable Alignment",
+   "short": "Conditional Equivalence of DPO and RLHF",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4360,6 +4565,7 @@
   {
    "id": "openreview:8XOncDWc5j",
    "title": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
+   "short": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4382,6 +4588,7 @@
   {
    "id": "openreview:8m30ogkPk2",
    "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+   "short": "RoboMME",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4404,6 +4611,7 @@
   {
    "id": "openreview:93uNlQ1Qp0",
    "title": "Scaling Real-World Robot Policy Evaluation via Discrete Diffusion World Model",
+   "short": "Scaling Real-World Robot Policy Evaluation via Discrete Diffusion World Model",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4426,6 +4634,7 @@
   {
    "id": "openreview:9IQpUEKOGM",
    "title": "Thinking in Flow: A Dissipative Stabilization Operator for Robust Autoregressive Reasoning",
+   "short": "Thinking in Flow",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4448,6 +4657,7 @@
   {
    "id": "openreview:9kJQjx2B80",
    "title": "ProcMEM: Learning Reusable Procedural Memory from Experience via Non-Parametric PPO for LLM Agents",
+   "short": "ProcMEM",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4470,6 +4680,7 @@
   {
    "id": "openreview:9uZJLXt7fq",
    "title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+   "short": "CAT-Q",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4492,6 +4703,7 @@
   {
    "id": "openreview:AfqsNFzJcs",
    "title": "Reward and Guidance through Rubrics: Promoting Exploration to Improve Multi-Domain Reasoning",
+   "short": "Reward and Guidance through Rubrics",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4514,6 +4726,7 @@
   {
    "id": "openreview:Ai3a79cTvr",
    "title": "SVL: Empowering Spiking Neural Networks for Efficient 3D Open-World Understanding",
+   "short": "SVL",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4536,6 +4749,7 @@
   {
    "id": "openreview:BSDvEh7oqy",
    "title": "Inference Time Concept Removal Guidance for Text-to-Image Diffusion Models",
+   "short": "Inference Time Concept Removal Guidance for Text-to-Image Diffusion Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4558,6 +4772,7 @@
   {
    "id": "openreview:C9AhjL8aUZ",
    "title": "Shared Semantics, Divergent Mechanisms: Unsupervised Feature Discovery by Aligning Semantics and Mechanisms",
+   "short": "Shared Semantics, Divergent Mechanisms",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4580,6 +4795,7 @@
   {
    "id": "openreview:CHavqrN1X9",
    "title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+   "short": "SpatioLM",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4602,6 +4818,7 @@
   {
    "id": "openreview:COGc3MSR7n",
    "title": "Flex-Forcing: Towards a Unified Autoregressive and Bidirectional Video Diffusion Model",
+   "short": "Flex-Forcing",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4624,6 +4841,7 @@
   {
    "id": "openreview:DyA4KHj1wy",
    "title": "Universal Redundancies in Time Series Foundation Models",
+   "short": "Universal Redundancies in Time Series Foundation Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4646,6 +4864,7 @@
   {
    "id": "openreview:EeuLO2BjFN",
    "title": "Maximum Likelihood Reinforcement Learning",
+   "short": "Maximum Likelihood Reinforcement Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4668,6 +4887,7 @@
   {
    "id": "openreview:FuvU7PTyED",
    "title": "DreamDojo: A Real-Time Robot World Model from Large-Scale Human Videos",
+   "short": "DreamDojo",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4690,6 +4910,7 @@
   {
    "id": "openreview:G8LVO5easu",
    "title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+   "short": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -4712,6 +4933,7 @@
   {
    "id": "openreview:GEzZIUmEqE",
    "title": "Securing Multimodal AI through Internal Information Decomposition",
+   "short": "Securing Multimodal AI through Internal Information Decomposition",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4734,6 +4956,7 @@
   {
    "id": "openreview:GnqHK8Ww98",
    "title": "Teaching Models to Teach Themselves: Reasoning at the Edge of Learnability",
+   "short": "Teaching Models to Teach Themselves",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4756,6 +4979,7 @@
   {
    "id": "openreview:GrIs035ec3",
    "title": "When Attributes Disagree:  Gradient Conflict in Image Aesthetic Assessment",
+   "short": "When Attributes Disagree",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4778,6 +5002,7 @@
   {
    "id": "openreview:HSuU4xBmAv",
    "title": "Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for Large Language Models",
+   "short": "Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for Large Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4800,6 +5025,7 @@
   {
    "id": "openreview:HdsEUNo4C4",
    "title": "Don't Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly",
+   "short": "Don't Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4822,6 +5048,7 @@
   {
    "id": "openreview:Hm8OEDKpiO",
    "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+   "short": "3ViewSense",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4844,6 +5071,7 @@
   {
    "id": "openreview:IMFgiWw4jd",
    "title": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
+   "short": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4866,6 +5094,7 @@
   {
    "id": "openreview:If4X4W2HWx",
    "title": "MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+   "short": "MemoryBench",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4888,6 +5117,7 @@
   {
    "id": "openreview:ItJEC1Mk0V",
    "title": "Adaptive Testing for LLM Evaluation: A Psychometric Alternative to Static Benchmarks",
+   "short": "Adaptive Testing for LLM Evaluation",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4910,6 +5140,7 @@
   {
    "id": "openreview:KY5Q9V9F5C",
    "title": "Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs",
+   "short": "Towards Long-Horizon Interpretability",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4932,6 +5163,7 @@
   {
    "id": "openreview:LcswwEzzX7",
    "title": "OXE-AugE: A Large-Scale Robot Augmentation of OXE for Scaling Cross-Embodiment Policy Learning",
+   "short": "OXE-AugE",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4954,6 +5186,7 @@
   {
    "id": "openreview:MyorUlHKVc",
    "title": "Seizure-Semiology-Suite($S^3$): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding",
+   "short": "Seizure-Semiology-Suite($S^3$)",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4976,6 +5209,7 @@
   {
    "id": "openreview:N44P3zrrgO",
    "title": "Modeling Hierarchical Thinking in Large Reasoning Models",
+   "short": "Modeling Hierarchical Thinking in Large Reasoning Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -4998,6 +5232,7 @@
   {
    "id": "openreview:NmiiK9yQMM",
    "title": "Position: VLM Causal Reasoning Benchmarks Should Probe Temporal Understanding, Not Presume It",
+   "short": "Position: VLM Causal Reasoning Benchmarks Should Probe Temporal Understanding, Not Presume It",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5020,6 +5255,7 @@
   {
    "id": "openreview:OC2z7iSQKa",
    "title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+   "short": "$\\tau^2$-Bench",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -5042,6 +5278,7 @@
   {
    "id": "openreview:OyPE1ganBR",
    "title": "Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance",
+   "short": "Stable-GFlowNet",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5064,6 +5301,7 @@
   {
    "id": "openreview:PN7l7mBPDO",
    "title": "Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with  Disentangled Alignment and Structure-aware Guidance",
+   "short": "Decoupling Skeleton and Flesh",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5086,6 +5324,7 @@
   {
    "id": "openreview:QMf9CBpEIf",
    "title": "DOUBT: Decoupled Object-level Understanding and Bridging via vMF-based Trustworthiness for Hallucination Detection in MLLMs",
+   "short": "DOUBT",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -5108,6 +5347,7 @@
   {
    "id": "openreview:QZO3oby12w",
    "title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+   "short": "AI Engram",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -5130,6 +5370,7 @@
   {
    "id": "openreview:QpjtK65JHO",
    "title": "HypoSpace: A Diagnostic Benchmark for Set-Valued Hypothesis Generation under Underdetermination and Sublinear Coverage Bounds",
+   "short": "HypoSpace",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5152,6 +5393,7 @@
   {
    "id": "openreview:SFWWUr9V7c",
    "title": "Dual-Latent Memory Routing for Vision-Language Reasoning",
+   "short": "Dual-Latent Memory Routing for Vision-Language Reasoning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5174,6 +5416,7 @@
   {
    "id": "openreview:TBaUfO9znF",
    "title": "On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models",
+   "short": "On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5196,6 +5439,7 @@
   {
    "id": "openreview:VMsumctGvg",
    "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+   "short": "From Pixels to Tokens",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5218,6 +5462,7 @@
   {
    "id": "openreview:ViQO8FlRFR",
    "title": "World-Model Inspired Emotion-aware Token Refinement for Training-Free Multimodal Emotion Recognition",
+   "short": "World-Model Inspired Emotion-aware Token Refinement for Training-Free Multimodal Emotion Recognition",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5240,6 +5485,7 @@
   {
    "id": "openreview:W34UyCRQel",
    "title": "TG-RAG: A Retrieval-Augmented Framework for Reasoning Guidance in Specialized Domains",
+   "short": "TG-RAG",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5262,6 +5508,7 @@
   {
    "id": "openreview:WNqIX3IFZU",
    "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+   "short": "CausalGame",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5284,6 +5531,7 @@
   {
    "id": "openreview:Wm3XgP6xQ8",
    "title": "Information-Theoretic Disentangled Latent Modeling with Conditional Diffusion for Incomplete Multi-View Clustering",
+   "short": "Information-Theoretic Disentangled Latent Modeling with Conditional Diffusion for Incomplete Multi-View Clustering",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5306,6 +5554,7 @@
   {
    "id": "openreview:XBUHoiAGDE",
    "title": "Diffract: Spectral View of LLM Domain Adaptation",
+   "short": "Diffract",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5328,6 +5577,7 @@
   {
    "id": "openreview:Z7wI0sor6i",
    "title": "Training Diffusion Language Models for Black-Box Optimization",
+   "short": "Training Diffusion Language Models for Black-Box Optimization",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5350,6 +5600,7 @@
   {
    "id": "openreview:ZEWN40uNEh",
    "title": "FedPissa: Towards Federated Personalized Adaptation of Foundation Models via LoRA Subspace Mapping",
+   "short": "FedPissa",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5372,6 +5623,7 @@
   {
    "id": "openreview:aGaBFE9pta",
    "title": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
+   "short": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5394,6 +5646,7 @@
   {
    "id": "openreview:aKY52fnzgc",
    "title": "ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training",
+   "short": "ReQAT",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5416,6 +5669,7 @@
   {
    "id": "openreview:aNgkaEagBG",
    "title": "Prototype-guided Bilateral Alignment Multimodal Federated Learning",
+   "short": "Prototype-guided Bilateral Alignment Multimodal Federated Learning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5438,6 +5692,7 @@
   {
    "id": "openreview:bQkKVGuHZA",
    "title": "UniMapping: Unified SLAM Framework for Map-Centric Embodied Perception",
+   "short": "UniMapping",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5460,6 +5715,7 @@
   {
    "id": "openreview:coHiGZOFtS",
    "title": "VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics",
+   "short": "VenusBench-Mobile",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5482,6 +5738,7 @@
   {
    "id": "openreview:dQA4Gjt4KU",
    "title": "Tilt Matching for Scalable Sampling and Fine-Tuning",
+   "short": "Tilt Matching for Scalable Sampling and Fine-Tuning",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5504,6 +5761,7 @@
   {
    "id": "openreview:dfN4HMZbc9",
    "title": "When to Trust the Cheap Check: Weak and Strong Verification for Reasoning",
+   "short": "When to Trust the Cheap Check",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5526,6 +5784,7 @@
   {
    "id": "openreview:dy2HwmOvFX",
    "title": "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit",
+   "short": "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5548,6 +5807,7 @@
   {
    "id": "openreview:ePFvXPdvhM",
    "title": "PACT: Self-Evolving Physical Safety Alignment for Diffusion Policies in Embodied Manipulation",
+   "short": "PACT",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5570,6 +5830,7 @@
   {
    "id": "openreview:fDMizWsNoG",
    "title": "Symmetry Reveals the In-Context Classifier: Transformers Implement Mean-Shift Dynamics",
+   "short": "Symmetry Reveals the In-Context Classifier: Transformers Implement Mean-Shift Dynamics",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5592,6 +5853,7 @@
   {
    "id": "openreview:ff4b0ELdU0",
    "title": "Hista and Numca: Estimate State Value Effectively for Large Language Model Reinforcement Learning",
+   "short": "Hista and Numca",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5614,6 +5876,7 @@
   {
    "id": "openreview:fhPu6dCiwt",
    "title": "Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers",
+   "short": "Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5636,6 +5899,7 @@
   {
    "id": "openreview:genVnYBAV7",
    "title": "A Regret Minimization Framework on Preference Learning  in Large Language Models",
+   "short": "A Regret Minimization Framework on Preference Learning  in Large Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5658,6 +5922,7 @@
   {
    "id": "openreview:giNBsVVFGt",
    "title": "PRISM: Demystifying Retention and Interaction in Mid-Training",
+   "short": "PRISM",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5680,6 +5945,7 @@
   {
    "id": "openreview:gnLZWOubWa",
    "title": "Evaluating Robustness of Reasoning Models on Parameterized Logical Problems",
+   "short": "Evaluating Robustness of Reasoning Models on Parameterized Logical Problems",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5702,6 +5968,7 @@
   {
    "id": "openreview:gz7hVnrRWq",
    "title": "Advancing LLM Reasoning with Natural Language and Numerical Feedback",
+   "short": "Advancing LLM Reasoning with Natural Language and Numerical Feedback",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5724,6 +5991,7 @@
   {
    "id": "openreview:hCAEcqig2C",
    "title": "Learning Randomized Reductions",
+   "short": "Learning Randomized Reductions",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5746,6 +6014,7 @@
   {
    "id": "openreview:hq2MPYXAko",
    "title": "Demystifying Entropy Control in LLM RL Training: Theoretical Analysis and Dynamic Scheduling",
+   "short": "Demystifying Entropy Control in LLM RL Training: Theoretical Analysis and Dynamic Scheduling",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5768,6 +6037,7 @@
   {
    "id": "openreview:jdbQzlnYll",
    "title": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
+   "short": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -5790,6 +6060,7 @@
   {
    "id": "openreview:jfOhTGs5G5",
    "title": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
+   "short": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5812,6 +6083,7 @@
   {
    "id": "openreview:jqLPUccarO",
    "title": "Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment",
+   "short": "Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5834,6 +6106,7 @@
   {
    "id": "openreview:kNb6NNhKgE",
    "title": "Disentangling Geometry, Performance, and Training in Language Models",
+   "short": "Disentangling Geometry, Performance, and Training in Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5856,6 +6129,7 @@
   {
    "id": "openreview:kpgURPRMGf",
    "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+   "short": "The Flexibility Trap",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5878,6 +6152,7 @@
   {
    "id": "openreview:lJpXXwhRRF",
    "title": "VisionWebDev: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
+   "short": "VisionWebDev",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5900,6 +6175,7 @@
   {
    "id": "openreview:lcLxGrk5N9",
    "title": "OPUS: Towards Efficient and Principled Data Selection in Large Language Model Pre-training in Every Iteration",
+   "short": "OPUS",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5922,6 +6198,7 @@
   {
    "id": "openreview:mTMA9yvsnx",
    "title": "Don't Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models",
+   "short": "Don't Force the Fit",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5944,6 +6221,7 @@
   {
    "id": "openreview:ncRRCG4BfP",
    "title": "WestWorld: A Knowledge-Encoded Scalable Trajectory World Model for Diverse Robotic Systems",
+   "short": "WestWorld",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5966,6 +6244,7 @@
   {
    "id": "openreview:oTv2bKG5Qg",
    "title": "On the Limits of LLM Adaptability: Impact of LLM Pre-Training on Annotation Task Performance",
+   "short": "On the Limits of LLM Adaptability",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -5988,6 +6267,7 @@
   {
    "id": "openreview:oZWE7mSqlk",
    "title": "Wait, Wait, Wait... Why Do Reasoning Models Loop?",
+   "short": "Wait, Wait, Wait... Why Do Reasoning Models Loop?",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6010,6 +6290,7 @@
   {
    "id": "openreview:pZNo1YWT5x",
    "title": "Balancing Understanding and Generation in Discrete Diffusion Models",
+   "short": "Balancing Understanding and Generation in Discrete Diffusion Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6032,6 +6313,7 @@
   {
    "id": "openreview:qI2eHwfNfh",
    "title": "Joint-Space Empowerment as a Theory of Dexterous Motor Coordination",
+   "short": "Joint-Space Empowerment as a Theory of Dexterous Motor Coordination",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6054,6 +6336,7 @@
   {
    "id": "openreview:rLFIOikFR2",
    "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+   "short": "Sycophancy Towards Researchers Drives Performative Misalignment",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6076,6 +6359,7 @@
   {
    "id": "openreview:sEYoG3tAXN",
    "title": "Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture",
+   "short": "Any-Order GPT as Masked Diffusion Model",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6098,6 +6382,7 @@
   {
    "id": "openreview:syG9I9ofd8",
    "title": "Latent Collaboration in Multi-Agent Systems",
+   "short": "Latent Collaboration in Multi-Agent Systems",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6120,6 +6405,7 @@
   {
    "id": "openreview:txdOohIkYJ",
    "title": "DecodeShare: Tracing the Shared Pathways of LLM Decode-Time Decisions",
+   "short": "DecodeShare",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6142,6 +6428,7 @@
   {
    "id": "openreview:vPGmYeL1rG",
    "title": "DroneDINO: Towards Heterogeneous Routed Mixture of Experts for Drone-based Unified Object Detection",
+   "short": "DroneDINO",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6164,6 +6451,7 @@
   {
    "id": "openreview:vTJmIhNvC3",
    "title": "Security–Fidelity Tradeoffs: No Universal Defense Against Prompt Injection",
+   "short": "Security–Fidelity Tradeoffs",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6186,6 +6474,7 @@
   {
    "id": "openreview:vTp9JToZl9",
    "title": "SplAttN: Bridging 2D and 3D with Gaussian Soft Splatting and Attention for Point Cloud Completion",
+   "short": "SplAttN",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6208,6 +6497,7 @@
   {
    "id": "openreview:vd8HzoFZ7v",
    "title": "Information Flow Reveals When to Trust Language Models",
+   "short": "Information Flow Reveals When to Trust Language Models",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6230,6 +6520,7 @@
   {
    "id": "openreview:wsA8LgHU5U",
    "title": "Learning to Theorize the World from Observation",
+   "short": "Learning to Theorize the World from Observation",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -6252,6 +6543,7 @@
   {
    "id": "openreview:xAKrRYm6pc",
    "title": "Towards Unified Multimodal Pretraining",
+   "short": "Towards Unified Multimodal Pretraining",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6274,6 +6566,7 @@
   {
    "id": "openreview:xBkLTpOu2V",
    "title": "EgoTactile: Learning Grasp Pressure for Everyday Objects from Egocentric Video",
+   "short": "EgoTactile",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6296,6 +6589,7 @@
   {
    "id": "openreview:yIubI9l3IT",
    "title": "Modular Pretraining Enables Access Control",
+   "short": "Modular Pretraining Enables Access Control",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6318,6 +6612,7 @@
   {
    "id": "openreview:zRMK32N6t6",
    "title": "Stop When Further Reasoning Won’t Help: Attention-State Adaptive Generation in Reasoning Models",
+   "short": "Stop When Further Reasoning Won’t Help",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6340,6 +6635,7 @@
   {
    "id": "openreview:zqjKnzyRo4",
    "title": "MSP: Probabilistically Consistent Multi-Scale Action Generation",
+   "short": "MSP",
    "venue": "ICML",
    "year": 2026,
    "track": "spotlight",
@@ -6362,6 +6658,7 @@
   {
    "id": "slug:Benchmarking_at_the_Edge_of_Comprehension",
    "title": "Benchmarking at the Edge of Comprehension",
+   "short": "Benchmarking at the Edge of Comprehension",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -6382,6 +6679,7 @@
   {
    "id": "slug:TG-RAG_-_Retrieval-Augmented_Reasoning_Guidance_in_Specialized_Domains",
    "title": "TG-RAG - Retrieval-Augmented Reasoning Guidance in Specialized Domains",
+   "short": "TG-RAG - Retrieval-Augmented Reasoning Guidance in Specialized Domains",
    "venue": "ICML",
    "year": 2026,
    "track": "oral",
@@ -6398,6 +6696,92 @@
     "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
    ],
    "path": "papers/ICML2026/TG-RAG_-_Retrieval-Augmented_Reasoning_Guidance_in_Specialized_Domains"
+  }
+ ],
+ "edges": [
+  {
+   "from": "arxiv:2307.15818",
+   "to": "arxiv:2212.06817",
+   "says": "Keeps RT-1's discretized action tokens but generates them from a co-fine-tuned web-scale VLM instead of a from-scratch transformer.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2405.12213",
+   "to": "arxiv:2310.08864",
+   "says": "Pretrains its transformer diffusion policy on 800k trajectories from the Open X-Embodiment mixture.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2406.09246",
+   "to": "arxiv:2307.15818",
+   "says": "Reproduces RT-2's recipe, a pretrained VLM that emits robot actions as text tokens, as an open 7B model.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2406.09246",
+   "to": "arxiv:2310.08864",
+   "says": "Is trained on robot episodes from the Open X-Embodiment dataset.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2409.12514",
+   "to": "arxiv:2303.04137",
+   "says": "Attaches a diffusion policy head to a compact VLM backbone instead of decoding actions as tokens.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2410.24164",
+   "to": "arxiv:2307.15818",
+   "says": "Replaces RT-2's discrete action tokens with a continuous flow-matching action expert on the VLM backbone, reaching 50 Hz dexterous control.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2411.19650",
+   "to": "arxiv:2303.04137",
+   "says": "Bolts a dedicated diffusion-transformer action module onto a VLM, the action-decoder pattern that grew out of Diffusion Policy.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2501.09747",
+   "to": "arxiv:2307.15818",
+   "says": "Replaces RT-2-style per-dimension action binning with a DCT frequency-space tokenizer, so autoregressive VLAs can handle high-frequency dexterous control.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2502.19645",
+   "to": "arxiv:2406.09246",
+   "says": "Fine-tunes OpenVLA with parallel decoding, action chunking and L1 regression instead of autoregressive tokens, for 26x higher throughput.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2504.16054",
+   "to": "arxiv:2410.24164",
+   "says": "Extends pi-0 with heterogeneous co-training and high-level subtask prediction to generalize to entirely unseen homes.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2510.03342",
+   "to": "arxiv:2503.20020",
+   "says": "Extends Gemini Robotics with motion transfer across embodiments and explicit embodied reasoning before acting.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2511.14759",
+   "to": "arxiv:1910.00177",
+   "says": "Builds RECAP, its advantage-conditioned RL method for VLAs, on top of AWR.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2606.27163",
+   "to": "arxiv:1910.00177",
+   "says": "Uses AWR's advantage-weighted regression in its RL fine-tuning of a flow-matching VLA.",
+   "by": "claude"
+  },
+  {
+   "from": "arxiv:2606.27163",
+   "to": "arxiv:2511.14759",
+   "says": "Adopts RECAP's advantage conditioning from pi*0.6 in its RL fine-tuning of a flow-matching VLA.",
+   "by": "claude"
   }
  ]
 }

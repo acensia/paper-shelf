@@ -41,12 +41,16 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2406.09246
   pdf: https://arxiv.org/pdf/2406.09246
+edges:
+  - to: RT-2
+    says: Reproduces RT-2's recipe, a pretrained VLM that emits robot actions as text tokens, as an open 7B model.
 ```
 
 | Field | Required | Meaning |
 |---|---|---|
 | `id` | yes | Stable key that survives moves: `arxiv:<id>`, else `openreview:<id>`, else `slug:<folder>` |
 | `title` | yes | Full paper title |
+| `short` | | Name used in the map and in edges. Defaults to the title before `:` (`OpenVLA`); set it when a paper is known by another name (`OpenVLA-OFT`) |
 | `venue`, `year` | yes | `ICML`, `CoRL`, `RSS`, `ICRA`, `ICLR`, `CVPR`, `RA-L`, … or `arXiv`. Must match the folder (`papers/CoRL2024/`) |
 | `track` | | `oral`, `spotlight` or `poster` |
 | `domains` | | Topics → `domains/<name>/` |
@@ -55,12 +59,30 @@ links:
 | `tags` | | Finer labels (e.g. `memory`, `hierarchical`); no folders, but paper-map shows them |
 | `pdf_available` | | `false` when no public preprint exists yet |
 | `links` | | `arxiv`, `pdf`, `openreview`, `icml`, `project`, `code`, `blog`, … |
+| `edges` | | Connections from this paper to others — see below |
 | `notes` | | Free text, e.g. the original venue line when it carried extra detail |
+
+## Edges
+
+An edge is the most atomic connection between two papers: **one sentence, one claim**, written by
+a person or an agent. Edges are what [paper-map](https://github.com/acensia/paper-map) draws; domains
+and tags only color and filter.
+
+- An edge lives in the `paper.yaml` of the paper the sentence is about and points `to` another paper.
+  Read it as *"this paper → `to`: `says`"*.
+- `to` can be the short name (`RT-2`), the title, the folder name or the id. Case and punctuation don't
+  matter, and `check` fails if it doesn't match exactly one paper — so edges survive moves and renames.
+- Two different relations between the same pair are two edges.
+- `by` records who wrote it when that wasn't you, e.g. `by: claude`. paper-map draws those dashed
+  until you've reviewed them (delete the `by` line to confirm one).
 
 ## Everyday use
 
 ```sh
 pip install pyyaml                                          # the only dependency
+
+python3 scripts/shelf.py edge OpenVLA RT-2 "Reproduces RT-2's recipe as an open 7B model."
+python3 scripts/shelf.py edge OpenVLA RT-2 "…" --by claude  # an agent records itself as the author
 
 python3 scripts/shelf.py add 2501.01234 --domains VLA --pdf # new preprint: title from arXiv, year from the id
 python3 scripts/shelf.py add 2501.01234 --venue CoRL --year 2025 --domains VLA   # already accepted
@@ -71,7 +93,7 @@ python3 scripts/shelf.py index    # after editing any paper.yaml by hand
 python3 scripts/shelf.py check    # validate everything; also runs in CI on every push and PR
 ```
 
-`add` and `move` refresh the links and `index.json` themselves; commit everything they change.
+`edge`, `add` and `move` refresh the links and `index.json` themselves; commit everything they change.
 `move` keeps the folder name, uses `git mv`, and the gitignored PDF travels with the folder.
 
 ## Conventions

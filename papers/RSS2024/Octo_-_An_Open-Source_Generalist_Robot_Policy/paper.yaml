@@ -6,3 +6,7 @@ domains: [VLA]
 links:
   arxiv: https://arxiv.org/abs/2405.12213
   pdf: https://arxiv.org/pdf/2405.12213
+edges:
+  - to: Open X-Embodiment
+    says: Pretrains its transformer diffusion policy on 800k trajectories from the Open X-Embodiment mixture.
+    by: claude

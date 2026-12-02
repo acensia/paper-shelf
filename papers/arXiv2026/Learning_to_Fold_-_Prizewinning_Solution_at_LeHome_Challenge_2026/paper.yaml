@@ -7,5 +7,12 @@ collections: [VLA_RL]
 links:
   arxiv: https://arxiv.org/abs/2606.27163
   pdf: https://arxiv.org/pdf/2606.27163
+edges:
+  - to: Advantage-Weighted Regression
+    says: Uses AWR's advantage-weighted regression in its RL fine-tuning of a flow-matching VLA.
+    by: claude
+  - to: pi*0.6
+    says: Adopts RECAP's advantage conditioning from pi*0.6 in its RL fine-tuning of a flow-matching VLA.
+    by: claude
 notes:
   - 'venue: LeHome Challenge @ ICRA 2026 (arXiv v2, Jul 2026; Ilia Larchenko)'
