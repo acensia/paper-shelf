@@ -1,4 +1,0 @@
-EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data
-arXiv preprint (Feb 2026)
-arXiv: https://arxiv.org/abs/2602.16710
-PDF: https://arxiv.org/pdf/2602.16710

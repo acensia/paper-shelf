@@ -1,4 +1,0 @@
-OpenVLA: An Open-Source Vision-Language-Action Model
-CoRL 2024
-arXiv: https://arxiv.org/abs/2406.09246
-PDF: https://arxiv.org/pdf/2406.09246

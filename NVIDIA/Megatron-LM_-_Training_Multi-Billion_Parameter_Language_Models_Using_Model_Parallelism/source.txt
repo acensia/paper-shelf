@@ -1,4 +1,0 @@
-Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism
-arXiv preprint (Sep 2019)
-arXiv: https://arxiv.org/abs/1909.08053
-PDF: https://arxiv.org/pdf/1909.08053

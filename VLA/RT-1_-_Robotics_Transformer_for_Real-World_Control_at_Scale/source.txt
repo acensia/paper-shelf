@@ -1,4 +1,0 @@
-RT-1: Robotics Transformer for Real-World Control at Scale
-RSS 2023
-arXiv: https://arxiv.org/abs/2212.06817
-PDF: https://arxiv.org/pdf/2212.06817

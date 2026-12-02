@@ -1,4 +1,0 @@
-MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations
-CoRL 2023
-arXiv: https://arxiv.org/abs/2310.17596
-PDF: https://arxiv.org/pdf/2310.17596

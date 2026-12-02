@@ -1,4 +1,0 @@
-Eureka: Human-Level Reward Design via Coding Large Language Models
-ICLR 2024
-arXiv: https://arxiv.org/abs/2310.12931
-PDF: https://arxiv.org/pdf/2310.12931

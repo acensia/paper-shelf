@@ -1,4 +1,0 @@
-Open X-Embodiment: Robotic Learning Datasets and RT-X Models
-ICRA 2024
-arXiv: https://arxiv.org/abs/2310.08864
-PDF: https://arxiv.org/pdf/2310.08864

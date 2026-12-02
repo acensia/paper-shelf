@@ -1,4 +1,0 @@
-Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement
-arXiv preprint (Feb 2026)
-arXiv: https://arxiv.org/abs/2602.03983
-PDF: https://arxiv.org/pdf/2602.03983

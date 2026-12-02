@@ -1,0 +1,9 @@
+id: arxiv:2605.00434
+title: 'LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [Multimodal]
+links:
+  arxiv: https://arxiv.org/abs/2605.00434
+  openreview: https://openreview.net/forum?id=0RLF7Sj2Fg

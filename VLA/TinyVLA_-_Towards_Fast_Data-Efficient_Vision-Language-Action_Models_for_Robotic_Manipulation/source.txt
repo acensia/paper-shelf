@@ -1,4 +1,0 @@
-TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation
-IEEE RA-L 2025
-arXiv: https://arxiv.org/abs/2409.12514
-PDF: https://arxiv.org/pdf/2409.12514

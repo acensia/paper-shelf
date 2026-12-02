@@ -1,4 +1,0 @@
-What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents
-arXiv preprint (Jun 2026)
-arXiv: https://arxiv.org/abs/2606.10267
-PDF: https://arxiv.org/pdf/2606.10267

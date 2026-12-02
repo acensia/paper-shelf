@@ -1,4 +1,0 @@
-Cosmos 3: Omnimodal World Models for Physical AI
-arXiv preprint (Jun 2026)
-arXiv: https://arxiv.org/abs/2606.02800
-PDF: https://arxiv.org/pdf/2606.02800

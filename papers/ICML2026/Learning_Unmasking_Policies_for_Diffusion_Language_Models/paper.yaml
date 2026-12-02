@@ -1,0 +1,12 @@
+id: arxiv:2512.09106
+title: Learning Unmasking Policies for Diffusion Language Models
+venue: ICML
+year: 2026
+track: oral
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2512.09106
+  pdf: https://arxiv.org/pdf/2512.09106
+  openreview: https://openreview.net/forum?id=F9NDKf5oPy
+notes:
+  - 'also listed as: ICML 2026 Spotlight'

@@ -1,0 +1,9 @@
+id: arxiv:2605.03907
+title: 'Steer Like the LLM: Activation Steering that Mimics Prompting'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2605.03907
+  openreview: https://openreview.net/forum?id=06Nk3dJDMq

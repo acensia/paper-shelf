@@ -1,0 +1,9 @@
+id: arxiv:2602.07729
+title: Do We Need Adam - Surprisingly Strong and Sparse RL with SGD in LLMs
+venue: ICML
+year: 2026
+track: oral
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2602.07729
+  pdf: https://arxiv.org/pdf/2602.07729

@@ -1,4 +1,0 @@
-Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning
-arXiv preprint (Nov 2025)
-arXiv: https://arxiv.org/abs/2511.04831
-PDF: https://arxiv.org/pdf/2511.04831

@@ -1,4 +1,0 @@
-Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation
-arXiv preprint (Jul 2026)
-arXiv: https://arxiv.org/abs/2607.05377
-PDF: https://arxiv.org/pdf/2607.05377

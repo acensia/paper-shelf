@@ -1,0 +1,9 @@
+id: arxiv:2603.09652
+title: 'MiniAppBench: Evaluating the Shift from Text to Interactive HTML Responses in LLM-Powered Assistants'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2603.09652
+  openreview: https://openreview.net/forum?id=pwbLmew1aq

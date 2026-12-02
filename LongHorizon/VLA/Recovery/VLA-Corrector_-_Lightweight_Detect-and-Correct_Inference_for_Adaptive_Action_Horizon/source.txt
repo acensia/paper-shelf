@@ -1,4 +1,0 @@
-VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
-arXiv preprint (Jul 2026)
-arXiv: https://arxiv.org/abs/2607.01804
-PDF: https://arxiv.org/pdf/2607.01804

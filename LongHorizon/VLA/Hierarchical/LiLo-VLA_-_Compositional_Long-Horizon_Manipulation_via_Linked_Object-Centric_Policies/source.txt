@@ -1,4 +1,0 @@
-LiLo-VLA: Compositional Long-Horizon Manipulation via Linked Object-Centric Policies
-arXiv preprint (Feb 2026)
-arXiv: https://arxiv.org/abs/2602.21531
-PDF: https://arxiv.org/pdf/2602.21531

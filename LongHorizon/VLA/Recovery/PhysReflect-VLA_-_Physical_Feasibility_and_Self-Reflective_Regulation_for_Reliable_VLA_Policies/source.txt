@@ -1,4 +1,0 @@
-PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation for Reliable Vision-Language-Action Policies
-arXiv preprint (Jun 2026)
-arXiv: https://arxiv.org/abs/2606.27146
-PDF: https://arxiv.org/pdf/2606.27146

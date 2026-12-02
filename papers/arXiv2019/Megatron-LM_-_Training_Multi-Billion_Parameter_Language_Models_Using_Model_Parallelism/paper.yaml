@@ -1,0 +1,9 @@
+id: arxiv:1909.08053
+title: 'Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism'
+venue: arXiv
+year: 2019
+domains: [LLM]
+orgs: [NVIDIA]
+links:
+  arxiv: https://arxiv.org/abs/1909.08053
+  pdf: https://arxiv.org/pdf/1909.08053

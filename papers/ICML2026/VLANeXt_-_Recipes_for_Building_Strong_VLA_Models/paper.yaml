@@ -1,0 +1,13 @@
+id: arxiv:2602.18532
+title: 'VLANeXt: Recipes for Building Strong VLA Models'
+venue: ICML
+year: 2026
+domains: [VLA]
+collections: [VLAStudy]
+links:
+  arxiv: https://arxiv.org/abs/2602.18532
+  pdf: https://arxiv.org/pdf/2602.18532
+  project: https://dravenalg.github.io/VLANeXt/
+  code: https://github.com/DravenALG/VLANeXt
+notes:
+  - 'venue: ICML 2026 (arXiv v2, May 2026)'

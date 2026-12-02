@@ -1,4 +1,0 @@
-CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation
-arXiv preprint (Nov 2024)
-arXiv: https://arxiv.org/abs/2411.19650
-PDF: https://arxiv.org/pdf/2411.19650

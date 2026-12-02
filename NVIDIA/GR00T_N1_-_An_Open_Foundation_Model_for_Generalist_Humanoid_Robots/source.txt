@@ -1,4 +1,0 @@
-GR00T N1: An Open Foundation Model for Generalist Humanoid Robots
-arXiv preprint (Mar 2025)
-arXiv: https://arxiv.org/abs/2503.14734
-PDF: https://arxiv.org/pdf/2503.14734

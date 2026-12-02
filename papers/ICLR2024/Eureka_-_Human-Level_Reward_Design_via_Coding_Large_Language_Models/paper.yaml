@@ -1,0 +1,9 @@
+id: arxiv:2310.12931
+title: 'Eureka: Human-Level Reward Design via Coding Large Language Models'
+venue: ICLR
+year: 2024
+domains: [RL]
+orgs: [NVIDIA]
+links:
+  arxiv: https://arxiv.org/abs/2310.12931
+  pdf: https://arxiv.org/pdf/2310.12931

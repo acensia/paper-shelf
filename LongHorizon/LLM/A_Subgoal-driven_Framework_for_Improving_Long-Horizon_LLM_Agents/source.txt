@@ -1,4 +1,0 @@
-A Subgoal-driven Framework for Improving Long-Horizon LLM Agents
-arXiv preprint (Mar 2026)
-arXiv: https://arxiv.org/abs/2603.19685
-PDF: https://arxiv.org/pdf/2603.19685

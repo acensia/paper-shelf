@@ -1,4 +1,0 @@
-Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
-arXiv preprint (Jul 2026)
-arXiv: https://arxiv.org/abs/2607.08448
-PDF: https://arxiv.org/pdf/2607.08448

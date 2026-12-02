@@ -1,4 +1,0 @@
-Octo: An Open-Source Generalist Robot Policy
-RSS 2024
-arXiv: https://arxiv.org/abs/2405.12213
-PDF: https://arxiv.org/pdf/2405.12213

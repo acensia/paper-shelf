@@ -1,4 +1,0 @@
-EchoVLA: Synergistic Declarative Memory for VLA-Driven Mobile Manipulation
-arXiv preprint (Nov 2025)
-arXiv: https://arxiv.org/abs/2511.18112
-PDF: https://arxiv.org/pdf/2511.18112

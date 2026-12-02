@@ -1,4 +1,0 @@
-World Action Models are Zero-shot Policies (DreamZero)
-arXiv preprint (Feb 2026)
-arXiv: https://arxiv.org/abs/2602.15922
-PDF: https://arxiv.org/pdf/2602.15922

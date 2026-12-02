@@ -1,4 +1,0 @@
-Recursive Belief Vision Language Action Models
-arXiv preprint (Feb 2026)
-arXiv: https://arxiv.org/abs/2602.20659
-PDF: https://arxiv.org/pdf/2602.20659

@@ -1,6 +1,0 @@
-VLANeXt: Recipes for Building Strong VLA Models
-ICML 2026 (arXiv v2, May 2026)
-arXiv: https://arxiv.org/abs/2602.18532
-PDF: https://arxiv.org/pdf/2602.18532
-Project: https://dravenalg.github.io/VLANeXt/
-Code: https://github.com/DravenALG/VLANeXt

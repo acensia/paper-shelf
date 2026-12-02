@@ -1,4 +1,0 @@
-HOVER: Versatile Neural Whole-Body Controller for Humanoid Robots
-ICRA 2025
-arXiv: https://arxiv.org/abs/2410.21229
-PDF: https://arxiv.org/pdf/2410.21229

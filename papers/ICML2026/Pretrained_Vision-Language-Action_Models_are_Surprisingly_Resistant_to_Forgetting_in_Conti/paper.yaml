@@ -1,0 +1,9 @@
+id: arxiv:2603.03818
+title: Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning
+venue: ICML
+year: 2026
+track: spotlight
+domains: [Robotics]
+links:
+  arxiv: https://arxiv.org/abs/2603.03818
+  openreview: https://openreview.net/forum?id=VzdSHEab4G

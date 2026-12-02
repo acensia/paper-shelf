@@ -1,4 +1,0 @@
-Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation (introduces L-CALVIN)
-arXiv preprint (Aug 2025)
-arXiv: https://arxiv.org/abs/2508.19958
-PDF: https://arxiv.org/pdf/2508.19958

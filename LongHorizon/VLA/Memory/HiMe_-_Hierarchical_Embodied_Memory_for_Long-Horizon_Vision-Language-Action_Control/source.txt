@@ -1,4 +1,0 @@
-HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control
-arXiv preprint (Jul 2026)
-arXiv: https://arxiv.org/abs/2607.03449
-PDF: https://arxiv.org/pdf/2607.03449

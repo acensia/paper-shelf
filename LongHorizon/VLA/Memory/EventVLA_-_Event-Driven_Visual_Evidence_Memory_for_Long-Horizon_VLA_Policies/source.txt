@@ -1,4 +1,0 @@
-EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies
-arXiv preprint (Jun 2026)
-arXiv: https://arxiv.org/abs/2606.20092
-PDF: https://arxiv.org/pdf/2606.20092

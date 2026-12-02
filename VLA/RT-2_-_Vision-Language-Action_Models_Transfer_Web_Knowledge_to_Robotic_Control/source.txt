@@ -1,4 +1,0 @@
-RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control
-CoRL 2023
-arXiv: https://arxiv.org/abs/2307.15818
-PDF: https://arxiv.org/pdf/2307.15818

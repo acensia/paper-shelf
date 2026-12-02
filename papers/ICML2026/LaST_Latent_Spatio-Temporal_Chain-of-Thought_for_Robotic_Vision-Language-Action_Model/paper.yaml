@@ -1,0 +1,9 @@
+id: arxiv:2601.05248
+title: 'LaST$_{0}$: Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [Robotics]
+links:
+  arxiv: https://arxiv.org/abs/2601.05248
+  openreview: https://openreview.net/forum?id=lwOoBzJykL

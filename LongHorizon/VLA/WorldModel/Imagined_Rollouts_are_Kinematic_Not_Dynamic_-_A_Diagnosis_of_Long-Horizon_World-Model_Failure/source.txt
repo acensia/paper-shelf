@@ -1,4 +1,0 @@
-Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure
-arXiv preprint (Jul 2026)
-arXiv: https://arxiv.org/abs/2607.05966
-PDF: https://arxiv.org/pdf/2607.05966

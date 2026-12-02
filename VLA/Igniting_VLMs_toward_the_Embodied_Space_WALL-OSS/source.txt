@@ -1,4 +1,0 @@
-Igniting VLMs toward the Embodied Space (WALL-OSS)
-arXiv preprint (Sep 2025)
-arXiv: https://arxiv.org/abs/2509.11766
-PDF: https://arxiv.org/pdf/2509.11766

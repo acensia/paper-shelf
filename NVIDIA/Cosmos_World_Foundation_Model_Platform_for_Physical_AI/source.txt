@@ -1,4 +1,0 @@
-Cosmos World Foundation Model Platform for Physical AI
-arXiv preprint (Jan 2025)
-arXiv: https://arxiv.org/abs/2501.03575
-PDF: https://arxiv.org/pdf/2501.03575

@@ -1,4 +1,0 @@
-AgentVLN: Towards Agentic Vision-and-Language Navigation
-arXiv preprint (Mar 2026)
-arXiv: https://arxiv.org/abs/2603.17670
-PDF: https://arxiv.org/pdf/2603.17670

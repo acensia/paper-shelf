@@ -1,4 +1,0 @@
-YC-Bench: Benchmarking AI Agents for Long-Term Planning and Consistent Execution
-arXiv preprint (Apr 2026)
-arXiv: https://arxiv.org/abs/2604.01212
-PDF: https://arxiv.org/pdf/2604.01212

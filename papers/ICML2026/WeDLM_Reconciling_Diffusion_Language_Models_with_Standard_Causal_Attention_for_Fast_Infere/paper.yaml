@@ -1,0 +1,9 @@
+id: arxiv:2512.22737
+title: 'WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference'
+venue: ICML
+year: 2026
+track: spotlight
+domains: [LLM]
+links:
+  arxiv: https://arxiv.org/abs/2512.22737
+  openreview: https://openreview.net/forum?id=QwtmbKAOZU
