@@ -1,0 +1,13 @@
+id: arxiv:2605.00078
+title: 'Being-H0.7: A Latent World-Action Model from Egocentric Videos'
+venue: NeurIPS
+year: 2026
+domains: [WM, VLA]
+collections: [WAM]
+tags: [wam, latent-action, human-video]
+links:
+  arxiv: https://arxiv.org/abs/2605.00078
+  pdf: https://arxiv.org/pdf/2605.00078
+  neurips: https://neurips.cc/virtual/2026/poster/149267
+notes:
+  - 'NeurIPS 2026 title: ''A Latent World-Action Model with Jointly Aligned Reasoning'''

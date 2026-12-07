@@ -695,6 +695,32 @@
    "path": "papers/arXiv2025/DreamVLA_-_A_Vision-Language-Action_Model_Dreamed_with_Comprehensive_World_Knowledge"
   },
   {
+   "id": "arxiv:2508.00795",
+   "title": "Video Generators are Robot Policies (Video Policy)",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "joint-denoising"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2508.00795",
+    "pdf": "https://arxiv.org/pdf/2508.00795"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Video_Generators_are_Robot_Policies_Video_Policy"
+  },
+  {
    "id": "arxiv:2508.06336",
    "title": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
    "venue": "ICML",
@@ -785,6 +811,32 @@
    },
    "notes": [],
    "path": "papers/arXiv2025/Igniting_VLMs_toward_the_Embodied_Space_WALL-OSS"
+  },
+  {
+   "id": "arxiv:2509.18428",
+   "title": "Latent Action Pretraining Through World Modeling (LAWM)",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "latent-action"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2509.18428",
+    "pdf": "https://arxiv.org/pdf/2509.18428"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/Latent_Action_Pretraining_Through_World_Modeling_LAWM"
   },
   {
    "id": "arxiv:2509.20294",
@@ -967,6 +1019,30 @@
    "path": "papers/ICML2026/Efficient_Parallel_Samplers_for_Recurrent-Depth_Models"
   },
   {
+   "id": "arxiv:2510.16732",
+   "title": "A Comprehensive Survey on World Models for Embodied AI",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "survey"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2510.16732",
+    "pdf": "https://arxiv.org/pdf/2510.16732"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/A_Comprehensive_Survey_on_World_Models_for_Embodied_AI"
+  },
+  {
    "id": "arxiv:2510.24606",
    "title": "Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference",
    "venue": "ICML",
@@ -998,7 +1074,9 @@
    "orgs": [
     "NVIDIA"
    ],
-   "collections": [],
+   "collections": [
+    "WAM"
+   ],
    "tags": [],
    "pdf_available": true,
    "links": {
@@ -1007,6 +1085,30 @@
    },
    "notes": [],
    "path": "papers/arXiv2025/World_Simulation_with_Video_Foundation_Models_for_Physical_AI_Cosmos-Predict25"
+  },
+  {
+   "id": "arxiv:2511.02097",
+   "title": "A Step Toward World Models: A Survey on Robotic Manipulation",
+   "venue": "arXiv",
+   "year": 2025,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "survey"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2511.02097",
+    "pdf": "https://arxiv.org/pdf/2511.02097"
+   },
+   "notes": [],
+   "path": "papers/arXiv2025/A_Step_Toward_World_Models_-_A_Survey_on_Robotic_Manipulation"
   },
   {
    "id": "arxiv:2511.02776",
@@ -1221,6 +1323,33 @@
    },
    "notes": [],
    "path": "papers/ICML2026/Position_Universal_Aesthetic_Alignment_Narrows_Artistic_Expression"
+  },
+  {
+   "id": "arxiv:2512.15692",
+   "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+   "venue": "RSS",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "action-decoder"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2512.15692",
+    "pdf": "https://arxiv.org/pdf/2512.15692",
+    "rss": "https://www.roboticsproceedings.org/rss22/p077.html"
+   },
+   "notes": [],
+   "path": "papers/RSS2026/mimic-video_-_Video-Action_Models_for_Generalizable_Robot_Control_Beyond_VLAs"
   },
   {
    "id": "arxiv:2512.20757",
@@ -1478,6 +1607,30 @@
    "path": "papers/ICML2026/Just-In-Time_Reinforcement_Learning_Continual_Learning_in_LLM_Agents_Without_Gradient_Upda"
   },
   {
+   "id": "arxiv:2601.18692",
+   "title": "A Pragmatic VLA Foundation Model (LingBot-VLA)",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [
+    "Robbyant"
+   ],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.18692",
+    "pdf": "https://arxiv.org/pdf/2601.18692"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/A_Pragmatic_VLA_Foundation_Model_LingBot-VLA"
+  },
+  {
    "id": "arxiv:2601.21725",
    "title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
    "venue": "ICML",
@@ -1536,6 +1689,38 @@
    },
    "notes": [],
    "path": "papers/ICML2026/Mechanistic_Data_Attribution_Tracing_the_Training_Origins_of_Interpretable_LLM_Units"
+  },
+  {
+   "id": "arxiv:2601.21998",
+   "title": "Causal World Modeling for Robot Control (LingBot-VA)",
+   "venue": "RSS",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [
+    "Robbyant"
+   ],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "joint-denoising"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2601.21998",
+    "pdf": "https://arxiv.org/pdf/2601.21998",
+    "code": "https://github.com/robbyant/lingbot-va",
+    "rss": "https://www.roboticsproceedings.org/rss22/p016.html"
+   },
+   "notes": [
+    "RSS 2026 proceedings abstract calls the method CauVA"
+   ],
+   "path": "papers/RSS2026/Causal_World_Modeling_for_Robot_Control_LingBot-VA"
   },
   {
    "id": "arxiv:2601.22371",
@@ -1739,6 +1924,40 @@
    },
    "notes": [],
    "path": "papers/ICML2026/End-to-End_Compression_for_Tabular_Foundation_Models"
+  },
+  {
+   "id": "arxiv:2602.06949",
+   "title": "DreamDojo: A Real-Time Robot World Model from Large-Scale Human Videos",
+   "venue": "ICML",
+   "year": 2026,
+   "track": "spotlight",
+   "domains": [
+    "Robotics",
+    "WM"
+   ],
+   "orgs": [
+    "NVIDIA"
+   ],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "latent-action",
+    "human-video"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2602.06949",
+    "pdf": "https://arxiv.org/pdf/2602.06949",
+    "openreview": "https://openreview.net/forum?id=FuvU7PTyED",
+    "icml": "https://icml.cc/virtual/2026/poster/65193",
+    "pmlr": "https://proceedings.mlr.press/v306/gao26q.html"
+   },
+   "notes": [
+    "arXiv and PMLR title: 'DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos'"
+   ],
+   "path": "papers/ICML2026/DreamDojo_A_Real-Time_Robot_World_Model_from_Large-Scale_Human_Videos"
   },
   {
    "id": "arxiv:2602.07186",
@@ -2000,8 +2219,13 @@
    "orgs": [
     "NVIDIA"
    ],
-   "collections": [],
-   "tags": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "joint-denoising"
+   ],
    "pdf_available": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.15922",
@@ -2555,6 +2779,34 @@
    "path": "papers/ICML2026/MiniAppBench_Evaluating_the_Shift_from_Text_to_Interactive_HTML_Responses_in_LLM-Powered_A"
   },
   {
+   "id": "arxiv:2603.10448",
+   "title": "DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "action-decoder"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2603.10448",
+    "pdf": "https://arxiv.org/pdf/2603.10448",
+    "neurips": "https://neurips.cc/virtual/2026/poster/153594",
+    "project": "https://dit4dit.github.io/"
+   },
+   "notes": [],
+   "path": "papers/NeurIPS2026/DiT4DiT_-_Jointly_Modeling_Video_Dynamics_and_Actions_for_Generalizable_Robot_Control"
+  },
+  {
    "id": "arxiv:2603.12180",
    "title": "Strategic Navigation or Stochastic Search - Agents and Humans over Documents",
    "venue": "ICML",
@@ -2710,8 +2962,12 @@
     "WM"
    ],
    "orgs": [],
-   "collections": [],
-   "tags": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam"
+   ],
    "pdf_available": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.22078",
@@ -2801,6 +3057,30 @@
    },
    "notes": [],
    "path": "papers/ICML2026/VenusBench-Mobile_-_User-Centric_Benchmark_for_Mobile_GUI_Agents"
+  },
+  {
+   "id": "arxiv:2604.09330",
+   "title": "VAG: Dual-Stream Video-Action Generation for Embodied Data Synthesis",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2604.09330",
+    "pdf": "https://arxiv.org/pdf/2604.09330"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/VAG_-_Dual-Stream_Video-Action_Generation_for_Embodied_Data_Synthesis"
   },
   {
    "id": "arxiv:2604.12887",
@@ -2994,6 +3274,36 @@
    "path": "papers/arXiv2026/Rethinking_Agentic_Reinforcement_Learning_in_Large_Language_Models"
   },
   {
+   "id": "arxiv:2605.00078",
+   "title": "Being-H0.7: A Latent World-Action Model from Egocentric Videos",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "latent-action",
+    "human-video"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.00078",
+    "pdf": "https://arxiv.org/pdf/2605.00078",
+    "neurips": "https://neurips.cc/virtual/2026/poster/149267"
+   },
+   "notes": [
+    "NeurIPS 2026 title: 'A Latent World-Action Model with Jointly Aligned Reasoning'"
+   ],
+   "path": "papers/NeurIPS2026/Being-H0.7_-_A_Latent_World-Action_Model_from_Egocentric_Videos"
+  },
+  {
    "id": "arxiv:2605.00080",
    "title": "World Model for Robot Learning: A Comprehensive Survey",
    "venue": "arXiv",
@@ -3005,8 +3315,12 @@
     "WM"
    ],
    "orgs": [],
-   "collections": [],
-   "tags": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "survey"
+   ],
    "pdf_available": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.00080",
@@ -3343,6 +3657,33 @@
    },
    "notes": [],
    "path": "papers/ICML2026/From_Abstraction_to_Instantiation_Learning_Behavioral_Representation_for_Vision-Language-A"
+  },
+  {
+   "id": "arxiv:2605.23856",
+   "title": "Point Tracking Improves World Action Models (JOPAT)",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "joint-denoising"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2605.23856",
+    "pdf": "https://arxiv.org/pdf/2605.23856",
+    "neurips": "https://neurips.cc/virtual/2026/poster/149146"
+   },
+   "notes": [],
+   "path": "papers/NeurIPS2026/Point_Tracking_Improves_World_Action_Models_JOPAT"
   },
   {
    "id": "arxiv:2605.24024",
@@ -3936,6 +4277,32 @@
    "path": "papers/arXiv2026/Diagnosing_Semantic_Handoff_Failures_in_Agent-Orchestrated_VLA_Skill_Composition"
   },
   {
+   "id": "arxiv:2607.06403",
+   "title": "From Foundation to Application: Improving VLA Models in Practice (LingBot-VLA 2.0)",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "VLA"
+   ],
+   "orgs": [
+    "Robbyant"
+   ],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "human-video"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.06403",
+    "pdf": "https://arxiv.org/pdf/2607.06403"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/From_Foundation_to_Application_-_Improving_VLA_Models_in_Practice_LingBot-VLA_2.0"
+  },
+  {
    "id": "arxiv:2607.06678",
    "title": "NativeMEM: Native Memory Compression for Long-Horizon Robotic Manipulation",
    "venue": "arXiv",
@@ -3980,6 +4347,140 @@
    },
    "notes": [],
    "path": "papers/arXiv2026/Harness_VLA_-_Steering_Frozen_VLAs_into_Reliable_Manipulation_Primitives_via_Memory-Guided_Agents"
+  },
+  {
+   "id": "arxiv:2607.08639",
+   "title": "Native Video-Action Pretraining for Generalizable Robot Control (LingBot-VA 2.0)",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [
+    "Robbyant"
+   ],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "human-video"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2607.08639",
+    "pdf": "https://arxiv.org/pdf/2607.08639"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Native_Video-Action_Pretraining_for_Generalizable_Robot_Control_LingBot-VA_2.0"
+  },
+  {
+   "id": "arxiv:2609.29669",
+   "title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "survey",
+    "benchmark"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2609.29669",
+    "pdf": "https://arxiv.org/pdf/2609.29669"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Do_World_Models_Make_Better_Robots_A_Survey_of_Evaluation_Benchmarks_for_Predictive_Embodied_Intelligence"
+  },
+  {
+   "id": "arxiv:2610.36791",
+   "title": "RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "latent-action",
+    "human-video"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2610.36791",
+    "pdf": "https://arxiv.org/pdf/2610.36791"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/RynnWorld-Latent_-_A_Cross-Embodiment_World_Model_Conditioned_on_Universal_Latent_Actions"
+  },
+  {
+   "id": "arxiv:2610.36823",
+   "title": "TAPESTRY: A Single Backbone for Video Generation and Robot Control",
+   "venue": "CoRL",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "action-decoder"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2610.36823",
+    "pdf": "https://arxiv.org/pdf/2610.36823",
+    "project": "https://tapestry-wam.github.io/"
+   },
+   "notes": [
+    "CoRL 2026 acceptance is from the arXiv comments field"
+   ],
+   "path": "papers/CoRL2026/TAPESTRY_-_A_Single_Backbone_for_Video_Generation_and_Robot_Control"
+  },
+  {
+   "id": "arxiv:2611.06817",
+   "title": "Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models",
+   "venue": "arXiv",
+   "year": 2026,
+   "track": null,
+   "domains": [
+    "WM",
+    "VLA"
+   ],
+   "orgs": [],
+   "collections": [
+    "WAM"
+   ],
+   "tags": [
+    "wam",
+    "human-video"
+   ],
+   "pdf_available": true,
+   "links": {
+    "arxiv": "https://arxiv.org/abs/2611.06817",
+    "pdf": "https://arxiv.org/pdf/2611.06817"
+   },
+   "notes": [],
+   "path": "papers/arXiv2026/Open-HumanWAM_-_An_Open_Recipe_for_Scaling_Human_and_Robot_Experience_for_Embodied_Foundation_Models"
   },
   {
    "id": "openreview:01caH9oj7C",
@@ -4664,28 +5165,6 @@
     "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
    ],
    "path": "papers/ICML2026/Maximum_Likelihood_Reinforcement_Learning"
-  },
-  {
-   "id": "openreview:FuvU7PTyED",
-   "title": "DreamDojo: A Real-Time Robot World Model from Large-Scale Human Videos",
-   "venue": "ICML",
-   "year": 2026,
-   "track": "spotlight",
-   "domains": [
-    "Robotics"
-   ],
-   "orgs": [],
-   "collections": [],
-   "tags": [],
-   "pdf_available": false,
-   "links": {
-    "openreview": "https://openreview.net/forum?id=FuvU7PTyED"
-   },
-   "notes": [
-    "No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).",
-    "Official PDF will appear in PMLR proceedings after the conference (July 2026)."
-   ],
-   "path": "papers/ICML2026/DreamDojo_A_Real-Time_Robot_World_Model_from_Large-Scale_Human_Videos"
   },
   {
    "id": "openreview:G8LVO5easu",

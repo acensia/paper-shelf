@@ -1,0 +1,13 @@
+id: arxiv:2610.36823
+title: 'TAPESTRY: A Single Backbone for Video Generation and Robot Control'
+venue: CoRL
+year: 2026
+domains: [WM, VLA]
+collections: [WAM]
+tags: [wam, action-decoder]
+links:
+  arxiv: https://arxiv.org/abs/2610.36823
+  pdf: https://arxiv.org/pdf/2610.36823
+  project: https://tapestry-wam.github.io/
+notes:
+  - CoRL 2026 acceptance is from the arXiv comments field

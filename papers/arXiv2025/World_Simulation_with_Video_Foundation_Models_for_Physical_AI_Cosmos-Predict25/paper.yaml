@@ -4,6 +4,7 @@ venue: arXiv
 year: 2025
 domains: [WM]
 orgs: [NVIDIA]
+collections: [WAM]
 links:
   arxiv: https://arxiv.org/abs/2511.00062
   pdf: https://arxiv.org/pdf/2511.00062

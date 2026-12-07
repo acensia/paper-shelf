@@ -1,0 +1,12 @@
+id: arxiv:2603.10448
+title: 'DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control'
+venue: NeurIPS
+year: 2026
+domains: [WM, VLA]
+collections: [WAM]
+tags: [wam, action-decoder]
+links:
+  arxiv: https://arxiv.org/abs/2603.10448
+  pdf: https://arxiv.org/pdf/2603.10448
+  neurips: https://neurips.cc/virtual/2026/poster/153594
+  project: https://dit4dit.github.io/

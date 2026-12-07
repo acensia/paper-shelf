@@ -1,12 +1,17 @@
-id: openreview:FuvU7PTyED
+id: arxiv:2602.06949
 title: 'DreamDojo: A Real-Time Robot World Model from Large-Scale Human Videos'
 venue: ICML
 year: 2026
 track: spotlight
-domains: [Robotics]
-pdf_available: false
+domains: [Robotics, WM]
+orgs: [NVIDIA]
+collections: [WAM]
+tags: [wam, latent-action, human-video]
 links:
+  arxiv: https://arxiv.org/abs/2602.06949
+  pdf: https://arxiv.org/pdf/2602.06949
   openreview: https://openreview.net/forum?id=FuvU7PTyED
+  icml: https://icml.cc/virtual/2026/poster/65193
+  pmlr: https://proceedings.mlr.press/v306/gao26q.html
 notes:
-  - No public arXiv PDF matched as of 2026-06-02 (best title match score 0.00).
-  - Official PDF will appear in PMLR proceedings after the conference (July 2026).
+  - 'arXiv and PMLR title: ''DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos'''

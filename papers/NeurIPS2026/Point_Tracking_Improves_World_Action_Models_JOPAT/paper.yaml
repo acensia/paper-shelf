@@ -1,0 +1,11 @@
+id: arxiv:2605.23856
+title: Point Tracking Improves World Action Models (JOPAT)
+venue: NeurIPS
+year: 2026
+domains: [WM, VLA]
+collections: [WAM]
+tags: [wam, joint-denoising]
+links:
+  arxiv: https://arxiv.org/abs/2605.23856
+  pdf: https://arxiv.org/pdf/2605.23856
+  neurips: https://neurips.cc/virtual/2026/poster/149146

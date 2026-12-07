@@ -1,0 +1,15 @@
+id: arxiv:2601.21998
+title: Causal World Modeling for Robot Control (LingBot-VA)
+venue: RSS
+year: 2026
+domains: [WM, VLA]
+orgs: [Robbyant]
+collections: [WAM]
+tags: [wam, joint-denoising]
+links:
+  arxiv: https://arxiv.org/abs/2601.21998
+  pdf: https://arxiv.org/pdf/2601.21998
+  code: https://github.com/robbyant/lingbot-va
+  rss: https://www.roboticsproceedings.org/rss22/p016.html
+notes:
+  - RSS 2026 proceedings abstract calls the method CauVA

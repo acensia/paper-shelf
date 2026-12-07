@@ -3,6 +3,8 @@ title: Do World Action Models Generalize Better than VLAs? A Robustness Study
 venue: arXiv
 year: 2026
 domains: [LongHorizon, VLA, WM]
+collections: [WAM]
+tags: [wam]
 links:
   arxiv: https://arxiv.org/abs/2603.22078
   pdf: https://arxiv.org/pdf/2603.22078

@@ -20,8 +20,8 @@ The shelf is also the data source for [paper-map](https://github.com/acensia/pap
 │   ├── CoRL2024/ · RSS2025/ · ICRA2025/ · RAL2025/ · …
 │   └── arXiv2026/ · arXiv2025/ · …  ← preprints, moved once accepted
 ├── domains/<Topic>/                 ← symlinks: VLA, RL, WM, LLM, VLM, Robotics, LongHorizon, …
-├── orgs/<Org>/                      ← symlinks: NVIDIA
-├── collections/<Set>/               ← symlinks + study material: VLA_RL, VLAStudy
+├── orgs/<Org>/                      ← symlinks: NVIDIA, Robbyant
+├── collections/<Set>/               ← symlinks + study material: VLA_RL, VLAStudy, WAM
 ├── index.json                       ← generated catalogue (read by paper-map)
 └── scripts/shelf.py                 ← add · move · link · index · check
 ```

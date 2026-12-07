@@ -1,0 +1,11 @@
+id: arxiv:2512.15692
+title: 'mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs'
+venue: RSS
+year: 2026
+domains: [WM, VLA]
+collections: [WAM]
+tags: [wam, action-decoder]
+links:
+  arxiv: https://arxiv.org/abs/2512.15692
+  pdf: https://arxiv.org/pdf/2512.15692
+  rss: https://www.roboticsproceedings.org/rss22/p077.html
